@@ -22,5 +22,15 @@ Cliquer sur Genome Assembly and Annotation report
 Levels: Complete Chromosome Scaffold Contig
 
 Privilégier un génome "complete" pour réference
+
+/!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!
 ##### MAGE
 www.genoscope.cns.fr/agc/microscope/home/index.php
+
+choisir une Kp "load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
+
+Klebsiella pneumoniae subsp. pneumoniae MGH 78578
+
+Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
+
+Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
