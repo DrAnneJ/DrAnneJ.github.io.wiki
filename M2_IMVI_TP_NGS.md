@@ -22,3 +22,5 @@ Cliquer sur Genome Assembly and Annotation report
 Levels: Complete Chromosome Scaffold Contig
 
 Privilégier un génome "complete" pour réference
+##### MAGE
+www.genoscope.cns.fr/agc/microscope/home/index.php
