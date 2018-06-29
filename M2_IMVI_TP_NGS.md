@@ -16,6 +16,9 @@ rechercher Klebsiella pneumoniae [organism]
 https://www.ncbi.nlm.nih.gov/genome/815
 
 A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
+
 Cliquer sur Genome Assembly and Annotation report
+
 Levels: Complete Chromosome Scaffold Contig
+
 Privilégier un génome "complete" pour réference
