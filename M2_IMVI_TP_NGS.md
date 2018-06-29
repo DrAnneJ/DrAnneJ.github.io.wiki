@@ -40,4 +40,29 @@ Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
 #### 2. Analyser la qualité des reads bruts
 ouvrir le terminal et taper fastqc puis faire enter
 
+copier/coller dans le terminal: ctrl+shift+c/v
+
 file > open sélectionner les fichiers fastq du dossier Kp
+
+#### 3. Nettoyer les reads
+vérifier avec Kraken
+
+trimmomatic
+
+trimmomatic PE -phred33 /home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_ERR562356_sub_1.fastq.gz /home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30
+
+This will perform the following:
+
+    Remove adapters (ILLUMINACLIP:fichier)
+    Remove leading low quality or N bases (below quality 10) (LEADING:10)
+    Remove trailing low quality or N bases (below quality 10) (TRAILING:10)
+    Drop reads below the 30 bases long (MINLEN:30)
+    /dev/null récupère les orphan reads
+
+vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
+
+#### 4. Assembler avec megahit
+
+#### 5. Déterminer le mlst sur les assemblages
+
+ 
