@@ -57,11 +57,13 @@ This will perform the following:
     Remove leading low quality or N bases (below quality 10) (LEADING:10)
     Remove trailing low quality or N bases (below quality 10) (TRAILING:10)
     Drop reads below the 30 bases long (MINLEN:30)
-    /dev/null récupère les orphan reads
+    /dev/null récupère les orphan reads de la poubelle
 
 vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
 
 #### 4. Assembler avec megahit
+
+megahit --min-count 3 --k-list 21,31,41,53,75,97,111,127 -t $(CPUS) --memory 0.5 -1 BJ-CH1/R1.fq.gz -2 BJ-CH1/R2.fq.gz --out-dir BJ-CH1/megahit --min-contig-len 500
 
 #### 5. Déterminer le mlst sur les assemblages
 
