@@ -24,6 +24,9 @@ Levels: Complete Chromosome Scaffold Contig
 Privilégier un génome "complete" pour réference
 
 /!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!
+
+cliquer sur l'"assembly" GCA_000009885.1 puis download the genbank assembly puis choisir le fichier .gbff.gz
+
 ##### MAGE
 www.genoscope.cns.fr/agc/microscope/home/index.php
 
@@ -34,3 +37,7 @@ Klebsiella pneumoniae subsp. pneumoniae MGH 78578
 Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
 Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
+#### 2. Analyser la qualité des reads bruts
+ouvrir le terminal et taper fastqc puis faire enter
+
+file > open sélectionner les fichiers fastq du dossier Kp
