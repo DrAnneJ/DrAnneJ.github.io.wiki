@@ -59,7 +59,7 @@ file > open sélectionner les fichiers fastq du dossier Kp
 vérifier les reads avec Kraken
 
 * Se mettre dans le dossier de travail qui est sur le bureau:
-** ouvrir le terminal et taper cd puis glisser-deposer le dossier et faire enter
+* * ouvrir le terminal et taper cd puis glisser-deposer le dossier et faire enter
 * copier/coller dans le terminal: ctrl+shift+c/v
 
 kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt
