@@ -58,9 +58,9 @@ file > open sélectionner les fichiers fastq du dossier Kp
 #### 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
 
-* Se mettre dans le dossier de travail qui est sur le bureau:
- * ouvrir le terminal et taper cd puis glisser-deposer le dossier et faire enter
-* copier/coller dans le terminal: ctrl+shift+c/v
+**Pour se mettre dans le dossier de travail qui est sur le bureau:**
+* ouvrir le terminal et taper 'cd' puis glisser-deposer le dossier et faire enter
+**copier/coller dans le terminal les commandes: ctrl+shift+c/v**
 
 kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt
 
@@ -68,7 +68,7 @@ kraken --preload --paired KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.f
 
 kraken --preload --paired  | kraken-report > kraken-report_.txt
 
-analyser le rapport -> plus de 80% classé en Klebsiella = ok !
+**analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
 
 #### 4. Nettoyer les reads
 
