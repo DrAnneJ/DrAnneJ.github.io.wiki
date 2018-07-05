@@ -95,6 +95,7 @@ vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
 Utiliser les reads nettoyés _trim_R1.fq.gz et _trim_R2.fq.gz
 
 avec default settings (k list: 21,41,61,81,99)
+
 `megahit -1 BJ-CH1_trim_R1.fq.gz -2 BJ-CH1_trim_R2.fq.gz --out-dir BJ-CH1_megahit --min-contig-len 500`
 
 
@@ -102,6 +103,7 @@ avec default settings (k list: 21,41,61,81,99)
 Quast
 QUAST: QUality ASsessment Tool for Genome Assemblies
 Version: 4.6.3, 1f2766b
+
 Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
