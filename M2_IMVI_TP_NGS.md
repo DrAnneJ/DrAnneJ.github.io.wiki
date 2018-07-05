@@ -5,8 +5,8 @@
 ### Objectifs du TP: 
 A partir des données brutes issues d'un séquenceur haut débit, être capable d'évaluer la qualité des séquences, d'assembler un génome, de le comparer à d'autres génomes, de détecter des gènes d'intérêt pour le typage, la virulence et la résistance.
 
-# Jamais d'espace ni de signes spéciaux (accents, ponctuations) dans les noms de dossiers ou de fichiers ///!!!!!\\\
-# date en format ISO uniquement (2018-11-19)
+* **Jamais d'espace ni de signes spéciaux (accents, ponctuations) dans les noms de dossiers ou de fichiers ///!!!!!\\\**
+* **date en format ISO uniquement (2018-11-19)**
 
 #### 1. Récupérer des génomes de référence
 Intérêts: 
@@ -59,7 +59,7 @@ file > open sélectionner les fichiers fastq du dossier Kp
 vérifier les reads avec Kraken
 
 * Se mettre dans le dossier de travail qui est sur le bureau:
-* * ouvrir le terminal et taper cd puis glisser-deposer le dossier et faire enter
+** ouvrir le terminal et taper cd puis glisser-deposer le dossier et faire enter
 * copier/coller dans le terminal: ctrl+shift+c/v
 
 kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt
