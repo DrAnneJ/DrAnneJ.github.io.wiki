@@ -38,10 +38,10 @@ Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
 Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
 
--------------------
+===================
 On se focalise sur 3 souches de Kp, les étudiants se divisent en 3 groupes et chacun choisi une souche
 BJ-CH1 ou KpS13 ou SA17
--------------------
+===================
 #### 2. Analyser la qualité des reads bruts
 ouvrir le terminal et taper fastqc puis faire enter
 
