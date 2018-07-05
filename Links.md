@@ -22,3 +22,12 @@ https://webext.pasteur.fr/tekaia/BCGAIPT2017/BCGAIPT2017_Prog.html
 ### Genoscope
 
 http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
+
+## Bioinformatics tools used in the TP
+#### fastqc
+#### kraken
+https://ccb.jhu.edu/software/kraken/
+https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
+#### trimmomatic
+#### megahit
+
