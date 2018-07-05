@@ -44,8 +44,12 @@ copier/coller dans le terminal: ctrl+shift+c/v
 
 file > open sélectionner les fichiers fastq du dossier Kp
 
-#### 3. Nettoyer les reads
-vérifier avec Kraken
+#### 3. Quelles espèces ont été séquencées
+vérifier les reads avec Kraken
+
+kraken --threads $(CPUS) --preload --paired BJ-CH1/R1.fq.gz BJ-CH1/R2.fq.gz | kraken-report > $@
+
+#### 4. Nettoyer les reads
 
 trimmomatic
 
