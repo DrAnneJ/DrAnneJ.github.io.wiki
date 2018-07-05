@@ -37,6 +37,11 @@ Klebsiella pneumoniae subsp. pneumoniae MGH 78578
 Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
 Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
+
+-------------------
+On se focalise sur 3 souches de Kp, les étudiants se divisent en 3 groupes et chacun choisi une souche
+BJ-CH1 ou KpS13 ou SA17
+-------------------
 #### 2. Analyser la qualité des reads bruts
 ouvrir le terminal et taper fastqc puis faire enter
 
@@ -47,13 +52,18 @@ file > open sélectionner les fichiers fastq du dossier Kp
 #### 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
 
-kraken --threads $(CPUS) --preload --paired BJ-CH1/R1.fq.gz BJ-CH1/R2.fq.gz | kraken-report > $@
+kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt
+
+kraken --preload --paired KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz | kraken-report > kraken-report_KpS13.txt
+
+
+analyser le rapport -> plus de 80% classé en Klebsiella = ok !
 
 #### 4. Nettoyer les reads
 
 trimmomatic
 
-trimmomatic PE -phred33 /home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_ERR562356_sub_1.fastq.gz /home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30
+trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30
 
 This will perform the following:
 
@@ -65,10 +75,10 @@ This will perform the following:
 
 vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
 
-#### 4. Assembler avec megahit
+#### 5. Assembler avec megahit
 
 megahit --min-count 3 --k-list 21,31,41,53,75,97,111,127 -t $(CPUS) --memory 0.5 -1 BJ-CH1/R1.fq.gz -2 BJ-CH1/R2.fq.gz --out-dir BJ-CH1/megahit --min-contig-len 500
 
-#### 5. Déterminer le mlst sur les assemblages
+#### 6. Déterminer le mlst sur les assemblages
 
  
