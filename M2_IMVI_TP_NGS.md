@@ -5,7 +5,7 @@
 ### Objectifs du TP: 
 A partir des données brutes issues d'un séquenceur haut débit, être capable d'évaluer la qualité des séquences, d'assembler un génome, de le comparer à d'autres génomes, de détecter des gènes d'intérêt pour le typage, la virulence et la résistance.
 
-* ** Jamais d'espace ni de signes spéciaux (accents, ponctuations) dans les noms de dossiers ou de fichiers ///!!!!!\\\ **
+* **Jamais d'espace ni de signes spéciaux (accents, ponctuations) dans les noms de dossiers ou de fichiers ///!!!!!\\\**
 * **date en format ISO uniquement (2018-11-19)**
 
 #### 1. Récupérer des génomes de référence
