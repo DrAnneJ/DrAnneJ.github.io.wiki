@@ -61,6 +61,13 @@ ouvrir le terminal et taper fastqc puis faire enter
 copier/coller dans le terminal: ctrl+shift+c/v
 
 file > open sélectionner les fichiers fastq du dossier Kp
+##### Per Base Sequence Quality
+Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. Looking at this plot will give you a good idea of how much trimming you will need
+##### Per Sequence Quality Score
+This check calculates the average quality for each read (over all bases), and then reports the frequency distribution for the mean qualities in your sample. The x-axis is the range of possible Phred scale quality scores (1-40), and the y-axis is the number of sequences with that mean quality score.
+##### Per Base Sequence Content
+A plot of the percentage of each of the 4 bases (A,C,G,T) found at every position across all of the reads in your sample. The x-axis is position within a read; the y-axis is the percentage of reads with a particular base at that position; the colors indicate each different base.
+The purpose of this test is to check the randomness of your library (FastQC expects that the percentage of each base should be roughly equal across all positions). If you have non-random data, this is one of those tests that will fail, even though your data are fine. Note that exome or RNA-seq would have elevated GC content, which would affect this test.
 
 #### 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
@@ -94,6 +101,19 @@ This will perform the following:
 * Remove leading low quality or N bases (below quality 10) (LEADING:10)
 * Remove trailing low quality or N bases (below quality 10) (TRAILING:10)
 * Drop reads below the 30 bases long (MINLEN:30)
+
+phred33 : Version of Illumina quality encoding (vs. phred64)
+ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
+
+    Adapter sequences are given in the file adapters.fasta.
+    2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
+    30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
+    10 is the minimum match score for adapters in single end reads.
+
+TRAILING:20 : Removes bases starting at the end of the sequence if they fall below a certain quality threshold (in this case, we set the threshold at 20).
+MINLEN:30 : After removing low quality bases, discard all reads that fall below a certain length (in this case 30 bp).
+AVGQUAL:30 : Remove reads falling below an average quality threshold (in this case 30)
+
 * /dev/null récupère les orphan reads de la poubelle
 
 vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
