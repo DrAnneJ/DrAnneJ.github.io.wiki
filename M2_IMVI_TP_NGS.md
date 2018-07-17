@@ -11,6 +11,9 @@ A partir des données brutes issues d'un séquenceur haut débit, être capable 
 * **date en format ISO uniquement (2018-11-19)**
 -------------------
 -------------------
+INTRO UNIX
+https://clemsonciti.github.io/genomics-workshop/aio/
+------
 
 #### 1. Récupérer des génomes de référence
 Intérêts: 
