@@ -27,6 +27,9 @@ vérifier les reads avec Kraken
 
 **analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
 
+vérifier avec mash screen
+http://mash.readthedocs.io/en/latest/tutorials.html
+
 #### 4. Nettoyer les reads
 
 trimmomatic
