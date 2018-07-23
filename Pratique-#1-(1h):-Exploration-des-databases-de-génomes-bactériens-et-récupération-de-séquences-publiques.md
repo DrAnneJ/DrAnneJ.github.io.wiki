@@ -31,6 +31,13 @@ Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
 Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
 
+##### EMBL-EBI
+European Molecular Biology Laboratory (EMBL)
+The European Nucleotide Archive ENA
+
+https://www.ebi.ac.uk/ena
+
+
 -------------------
 -------------------
 * On se focalise sur 3 souches de Kp dont on a les fichiers bruts **.fastq.gz**, les étudiants se divisent en 3 groupes et chacun choisi une souche:
