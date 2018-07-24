@@ -14,6 +14,11 @@ Version: 4.6.3, 1f2766b
 Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
+
+#### Mapping avec snippy
+
+-> les unmapped reads à regarder avec kraken/mash screen
+
 #### utiliser tablet pour visualier un mapping
 
 ouvrir tablet
