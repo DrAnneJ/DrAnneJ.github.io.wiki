@@ -4,6 +4,14 @@ ouvrir le terminal et taper fastqc puis faire enter
 copier/coller dans le terminal: ctrl+shift+c/v
 
 file > open sélectionner les fichiers fastq du dossier Kp
+##### Basic stats
+    Assume a genome size of 12MB. Calculate the coverage based on this formula: C = LN / G
+
+    C: Coverage
+    G: is the haploid genome length in bp
+    L: is the read length in bp (e.g. 2x100 paired-end = 200)
+    N: is the number of reads sequenced
+
 ##### Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. Looking at this plot will give you a good idea of how much trimming you will need
 ##### Per Sequence Quality Score
