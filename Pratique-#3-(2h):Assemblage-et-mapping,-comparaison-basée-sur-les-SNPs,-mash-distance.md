@@ -14,3 +14,11 @@ Version: 4.6.3, 1f2766b
 Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
+#### utiliser tablet pour visualier un mapping
+
+ouvrir tablet
+"open assembly"
+primary assembly= fichier snps.bam généré par snippy
+reference= MGH78578 (ref.fa)
+
+rechercher des endroits non couverts -> probleme on n'a pas d'annotation dan sla seq de ref donc on ne sait pas ce que c'est !
