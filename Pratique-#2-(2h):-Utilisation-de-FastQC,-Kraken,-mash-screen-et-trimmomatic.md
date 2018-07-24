@@ -5,7 +5,7 @@ copier/coller dans le terminal: ctrl+shift+c/v
 
 file > open sélectionner les fichiers fastq du dossier Kp
 ##### Basic stats
-    Assume a genome size of 12MB. Calculate the coverage based on this formula: C = LN / G
+    Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
 
     C: Coverage
     G: is the haploid genome length in bp
