@@ -33,6 +33,28 @@ vérifier les reads avec Kraken
 
 `kraken --preload --paired  | kraken-report > kraken-report_.txt`
 
+kraken-report --db minikraken_20141208 example.fa > example.kraken
+
+However, we may have fastq-files, so we need to use --fastq-input which tells Kraken that it is dealing with fastq-formated files. Here, we are investigating one of the unmapped paired-end read files of the evolved line.
+
+kraken-report ---db minikraken_20141208 --fastq-input ../mappings/evolved-6.sorted.unmapped.R1.fastq > evolved-6-R1.kraken
+
+The output of kraken-report is tab-delimited, with one line per taxon. The fields of the output, from left-to-right, are as follows:
+
+    Percentage of reads covered by the clade rooted at this taxon
+    Number of reads covered by the clade rooted at this taxon
+    Number of reads assigned directly to this taxon
+    A rank code, indicating (U)nclassified, (D)omain, (K)ingdom, (P)hylum, (C)lass, (O)rder, (F)amily, (G)enus, or (S)pecies. All other ranks are simply “-“.
+    NCBI Taxonomy ID
+    The indented scientific name
+
+We can cerate such a report using the option --show-zeros which will print out all taxa (instead of only those found). We then sort the taxa according to taxa-ids (column 5), e.g. sort -n -k5.
+
+kraken-report *--show-zeros* --db minikraken_20141208 evolved-6-R1.kraken | **sort -n -k5** > evolved-6-R1.kraken.report.sorted
+
+
+
+
 **analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
 
 vérifier avec mash screen
