@@ -48,6 +48,8 @@ cd '/home/anne/Bureau/IGV_2.4.10'
 bash igv.sh
 (attendre un peu)
 
+bam - (*.bam) - Display individual reads.  Bam files need to be sorted, and they need to have an index file along with the bam file to help the genome browser efficiently find reads in the bam file.  It's best to use a local browser like IGV when visualizing bam files.
+
 # NOMMER les 2 files .sorted.bam et .sorted.bai pour IGV dans le même folder
 
 # visualisation
