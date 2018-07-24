@@ -1,3 +1,8 @@
+#### comprendre unix et les commandes
+http://crazyhottommy.blogspot.com/2013/06/a-very-good-introduction-of-ngs.html
+-----
+
+
 https://c2-d2.github.io/hanage-lab/Bioinformatics-for-bacterial-population-genomics/
 
 https://learnpythonthehardway.org
