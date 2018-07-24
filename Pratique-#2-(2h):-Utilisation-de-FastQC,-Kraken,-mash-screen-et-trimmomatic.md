@@ -53,8 +53,6 @@ We can cerate such a report using the option --show-zeros which will print out a
 kraken-report *--show-zeros* --db minikraken_20141208 evolved-6-R1.kraken | **sort -n -k5** > evolved-6-R1.kraken.report.sorted
 
 
-
-
 **analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
 
 vérifier avec mash screen
