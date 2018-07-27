@@ -4,6 +4,7 @@ ouvrir le terminal et taper fastqc puis faire enter
 copier/coller dans le terminal: ctrl+shift+c/v
 
 file > open sélectionner les fichiers fastq du dossier Kp
+
 ##### Basic stats
     Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
 
@@ -14,8 +15,10 @@ file > open sélectionner les fichiers fastq du dossier Kp
 
 ##### Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. The background of the graph divides the y axis into very good quality calls (green), calls of reasonable quality (orange), and calls of poor quality (red). Looking at this plot will give you a good idea of how much trimming you will need
+
 ##### Per Sequence Quality Score
 This check calculates the average quality for each read (over all bases), and then reports the frequency distribution for the mean qualities in your sample. The x-axis is the range of possible Phred scale quality scores (1-40), and the y-axis is the number of sequences with that mean quality score. The per sequence quality score report allows you to see if a subset of your sequences have universally low quality values. It is often the case that a subset of sequences will have universally poor quality, often because they are poorly imaged (on the edge of the field of view etc).
+
 ##### Per Base Sequence Content
 A plot of the percentage of each of the 4 bases (A,C,G,T) found at every position across all of the reads in your sample. The x-axis is position within a read; the y-axis is the percentage of reads with a particular base at that position; the colors indicate each different base.
 The purpose of this test is to check the randomness of your library (FastQC expects that the percentage of each base should be roughly equal across all positions). In a random library you would expect that there would be little to no difference between the different bases of a sequence run, so the lines in this plot should run parallel with each other.If you have non-random data, this is one of those tests that will fail, even though your data are fine. 
@@ -34,6 +37,10 @@ To cut down on the amount of information in the final plot any sequences with mo
 
 ##### Overrepresented Sequences
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
+
+---
+Do the same for read 2 as we have for read 1. Open fastqc and analyse the read 2 file. Look at the various plots and metrics which are generated. How similar are they?
+Note that the number of reads reported in both files is identical. This is because if one read fails to pass the Illumina chastity filter, its partner is automatically excluded too.
 
 #### 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
@@ -106,3 +113,7 @@ AVGQUAL:30 : Remove reads falling below an average quality threshold (in this ca
 * /dev/null récupère les orphan reads de la poubelle
 
 vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
+
+You can see that the trimming has been harsher on the R2 reads than on the R1 - this is generally to be expected in Illumina paired end runs. You can see that the original files are exactly the same size, but the R2 filtered file is smaller than R1. Although the reads have been trimmed differently - the number of reads in the R1 and R2 files are identical. This is required for all the tools we will use to analyse paired end data.
+
+Note: Typically when submitting raw Illumina data to NCBI or EBI you would submit unfiltered data, so don't delete your original fastq files!
