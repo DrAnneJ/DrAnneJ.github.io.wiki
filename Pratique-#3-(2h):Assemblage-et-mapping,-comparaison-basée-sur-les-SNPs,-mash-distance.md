@@ -65,3 +65,35 @@ NOMMER les 2 files .sorted.bam et .sorted.bai
 File > Load From File (et non pas Genome > load from file !!!!!!!!!!)
 
 on peut directement utiliser le .bam et le .bai de snippy !!
+
+Right click on the main area and select view as pairs
+
+Plus interessant: utiliser IGV pour voir le coverage global et identifier les gaps 2017_Workshop_on_Genomics.pdf
+
+you’ll need to create a TDF file which contains a coverage information across windows of X number of bases across the genome. You can do this within IGV:
+Select Tools->Run igvtools:
+Now load the BAM alignment file in the Input field and click Run:
+
+Once completed, you can load this TDF file as by:
+Select File -> Load from file...
+
+You should then see the extra coverage track which remains visible even after you zoom out.
+
+Tasks
+* Manually identify a region without any reads mapping
+To obtain the sequence you can right click and select ‘Copy consensus sequence’
+blast
+* Identify SNPs and Indels manually
+Can you find any SNPs? Which genes (if any) are they in? How reliable do they look? (Hint – look at the number of reads mapping, their orientation - which strand they are on and how bright the base- calls are).
+Zoom in to maximum magnification at the site of the SNP. Can you determine whether a SNP results in a synonymous (i.e. silent) or non-synonymous change in the amino acid?
+Well it is pretty conclusive we have coverage of about 60X either side of the deletion and nothing at all within. There are nice clean edges to the start and end of the deletion. We also have paired reads which span the deletion. This is exactly what you would expect if the two regions of coverage were actually joined together.
+* Identify errors: Note that sequencing errors in Illumina data are quite common (look at the odd bases showing up in the screen above. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
+
+Recap: SNP/Indel identification
+1. Only changes from the reference sequence are displayed in IGV
+2. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
+3. Genuine SNPs/Indels should be present on both strands (arrows in two different directions)
+4. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
+depth of coverage (at least 90% concordant)
+4. Very important mutations (i.e. ones relied upon in a paper) should be
+confirmed via PCR/Sanger sequencing.
