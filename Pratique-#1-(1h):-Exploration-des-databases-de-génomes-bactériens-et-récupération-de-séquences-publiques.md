@@ -45,3 +45,8 @@ https://www.ebi.ac.uk/ena
 * Pour info les fichiers bruts **.fastq.gz** ont été downloadé à partir du site **EBI ENA**
 -------------------
 -------------------
+
+On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
+
+zcat path/to/fichier.fq.gz | head
+gunzip -c path/to/fichier.fq.gz | head
