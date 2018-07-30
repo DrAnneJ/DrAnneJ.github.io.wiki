@@ -43,6 +43,8 @@ https://www.ebi.ac.uk/ena
 
 #### PATRIC (les meilleures metadonnées)
 
+https://www.patricbrc.org/search/
+
 -------------------
 -------------------
 * On se focalise sur 3 souches de Kp dont on a les fichiers bruts **.fastq.gz**, les étudiants se divisent en 3 groupes et chacun choisi une souche:
