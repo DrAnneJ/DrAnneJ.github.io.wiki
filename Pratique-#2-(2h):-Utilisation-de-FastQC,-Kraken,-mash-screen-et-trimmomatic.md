@@ -64,14 +64,14 @@ vérifier les reads avec Kraken
 
 The output of kraken-report is tab-delimited, with one line per taxon. The fields of the output, from left-to-right, are as follows:
 
-    Percentage of reads covered by the clade rooted at this taxon
-    Number of reads covered by the clade rooted at this taxon
-    Number of reads assigned directly to this taxon
-    A rank code, indicating (U)nclassified, (D)omain, (K)ingdom, (P)hylum, (C)lass, (O)rder, (F)amily, (G)enus, or (S)pecies. All other ranks are simply “-“.
-    NCBI Taxonomy ID
-    The indented scientific name
+    * Percentage of reads covered by the clade rooted at this taxon
+    * Number of reads covered by the clade rooted at this taxon
+    * Number of reads assigned directly to this taxon
+    * A rank code, indicating (U)nclassified, (D)omain, (K)ingdom, (P)hylum, (C)lass, (O)rder, (F)amily, (G)enus, or (S)pecies. All other ranks are simply “-“.
+    * NCBI Taxonomy ID
+    * The indented scientific name
 
-**analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
+**analyser le rapport** -> % de reads classés en Klebsiella ?
 
 #### 4. Nettoyer les reads
 
@@ -79,9 +79,9 @@ trimmomatic
 
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
-`trimmomatic PE -phred33  `
+`trimmomatic PE -phred33 KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz KpS13_trim_R1.fq.gz /dev/null KpS13_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
-`trimmomatic PE -phred33 `
+`trimmomatic PE -phred33 SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz SA17_trim_R1.fq.gz /dev/null SA17_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
 
 This will perform the following:
@@ -94,7 +94,7 @@ This will perform the following:
 phred33 : Version of Illumina quality encoding (vs. phred64)
 ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
 
-    Adapter sequences are given in the file adapters.fasta.
+    Adapter sequences are given in the file trimmomatic.fa
     2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
     30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
     10 is the minimum match score for adapters in single end reads.
@@ -105,7 +105,7 @@ AVGQUAL:30 : Remove reads falling below an average quality threshold (in this ca
 
 * /dev/null récupère les orphan reads de la poubelle
 
-vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2
+**vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming**
 
 You can see that the trimming has been harsher on the R2 reads than on the R1 - this is generally to be expected in Illumina paired end runs. You can see that the original files are exactly the same size, but the R2 filtered file is smaller than R1. Although the reads have been trimmed differently - the number of reads in the R1 and R2 files are identical. This is required for all the tools we will use to analyse paired end data.
 
