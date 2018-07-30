@@ -7,7 +7,7 @@ Intérêts:
 #### NCBI (presque tous les génomes !)
 
 https://www.ncbi.nlm.nih.gov/genome/
-rechercher Klebsiella pneumoniae [organism]
+-> rechercher Klebsiella pneumoniae [organism]
 https://www.ncbi.nlm.nih.gov/genome/815
 
 A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
@@ -55,8 +55,8 @@ https://www.patricbrc.org/search/
 
 On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
 
-zcat path/to/fichier.fq.gz | head
+`zcat path/to/fichier.fq.gz | head`
 
 ou
 
-gunzip -c path/to/fichier.fq.gz | head
+`gunzip -c path/to/fichier.fq.gz | head`
