@@ -3,16 +3,20 @@ Intérêts:
 * connaitre les caractéristiques de l'espèce (taille génome, GC%, nombre de plasmides)
 * récupérer plusieurs génomes de référence complètement séquencés
 * récupérer des "drafts"
-##### NCBI
+
+#### NCBI (presque tous les génomes !)
+
 https://www.ncbi.nlm.nih.gov/genome/
 rechercher Klebsiella pneumoniae [organism]
 https://www.ncbi.nlm.nih.gov/genome/815
 
 A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
 
-Cliquer sur Genome Assembly and Annotation report
+Cliquer sur "Genome Assembly and Annotation report"
 
-Levels: Complete Chromosome Scaffold Contig
+Levels possibles : 
+
+Complete Chromosome Scaffold Contig
 
 Privilégier un génome "complete" pour réference
 
@@ -20,7 +24,7 @@ Privilégier un génome "complete" pour réference
 
 cliquer sur l'"assembly" GCA_000009885.1 puis download the genbank assembly puis choisir le fichier .gbff.gz
 
-##### MAGE
+#### MAGE (très bonnes annotations)
 www.genoscope.cns.fr/agc/microscope/home/index.php
 
 choisir une Kp "load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
@@ -31,12 +35,13 @@ Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
 Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
 
-##### EMBL-EBI
+#### EMBL-EBI (interface la plus claire)
 European Molecular Biology Laboratory (EMBL)
 The European Nucleotide Archive ENA
 
 https://www.ebi.ac.uk/ena
 
+#### PATRIC (les meilleures metadonnées)
 
 -------------------
 -------------------
@@ -49,4 +54,7 @@ https://www.ebi.ac.uk/ena
 On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
 
 zcat path/to/fichier.fq.gz | head
+
+ou
+
 gunzip -c path/to/fichier.fq.gz | head
