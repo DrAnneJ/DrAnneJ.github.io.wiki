@@ -1,17 +1,22 @@
 #### 2. Analyser la qualité des reads bruts
-ouvrir le terminal et taper fastqc puis faire enter
+ouvrir le terminal et taper `fastqc` puis faire enter
 
-copier/coller dans le terminal: ctrl+shift+c/v
+Rappel: 
+* pour copier/coller dans le terminal: ctrl+shift+c/v
 
-file > open sélectionner les fichiers fastq du dossier Kp
+* pour arrêter un processus en cours dans le terminal: ctrl+c
+
+file > open sélectionner les fichiers fastq du dossier FASTQ_ref_Kp
 
 ##### Basic stats
-    Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
+    * Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
 
     C: Coverage
     G: is the haploid genome length in bp
     L: is the read length in bp (e.g. 2x100 paired-end = 200)
     N: is the number of reads sequenced
+
+    * What do you think of the GC% ?
 
 ##### Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. The background of the graph divides the y axis into very good quality calls (green), calls of reasonable quality (orange), and calls of poor quality (red). Looking at this plot will give you a good idea of how much trimming you will need
@@ -47,19 +52,15 @@ vérifier les reads avec Kraken
 
 **Pour se mettre dans le dossier de travail qui est sur le bureau:**
 * ouvrir le terminal et taper 'cd' puis glisser-deposer le dossier et faire enter
-**copier/coller dans le terminal les commandes: ctrl+shift+c/v**
+**copier/coller dans le terminal les commandes: ctrl+shift+c/v** (n'oubliez pas de les copier aussi dans votre cahier de manip électronique
+
+`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
 
 `kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt`
 
 `kraken --preload --paired KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz | kraken-report > kraken-report_KpS13.txt`
 
-`kraken --preload --paired  | kraken-report > kraken-report_.txt`
-
-kraken-report --db minikraken_20141208 example.fa > example.kraken
-
-However, we may have fastq-files, so we need to use --fastq-input which tells Kraken that it is dealing with fastq-formated files. Here, we are investigating one of the unmapped paired-end read files of the evolved line.
-
-kraken-report ---db minikraken_20141208 --fastq-input ../mappings/evolved-6.sorted.unmapped.R1.fastq > evolved-6-R1.kraken
+`kraken --preload --paired SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz | kraken-report > kraken-report_SA17.txt`
 
 The output of kraken-report is tab-delimited, with one line per taxon. The fields of the output, from left-to-right, are as follows:
 
@@ -70,15 +71,7 @@ The output of kraken-report is tab-delimited, with one line per taxon. The field
     NCBI Taxonomy ID
     The indented scientific name
 
-We can cerate such a report using the option --show-zeros which will print out all taxa (instead of only those found). We then sort the taxa according to taxa-ids (column 5), e.g. sort -n -k5.
-
-kraken-report *--show-zeros* --db minikraken_20141208 evolved-6-R1.kraken | **sort -n -k5** > evolved-6-R1.kraken.report.sorted
-
-
 **analyser le rapport** -> plus de 80% classé en Klebsiella = ok !
-
-vérifier avec mash screen
-http://mash.readthedocs.io/en/latest/tutorials.html
 
 #### 4. Nettoyer les reads
 
