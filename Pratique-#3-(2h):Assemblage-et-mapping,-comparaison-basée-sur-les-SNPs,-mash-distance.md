@@ -55,16 +55,23 @@ bam - (*.bam) - Display individual reads.  Bam files need to be sorted, and they
 # visualisation
 launch IGV
 
-1-import reference: Click on 'Genomes ->Create .genome file...'
-importer le fichier fasta (FASTA file) et le fichier gff (Gene file), donner un nom (Descriptive name)
-
-OU++++++: If you have the .FASTA file for your reference genome sequence, it can be loaded by clicking on Genomes > Load Genome from File or Genomes > Load Genome from URL. In this case, the gene annotations will not be loaded automatically, but if you have the gene annotation file, it can be loaded like any other data file via the Files > Load from menus. An alternative is to package all the genome information into a single .genome file, as described above. 
-
-2-Load the alignment file. Note that IGV requires the .bai index file to also be in the directory of the .bam with the same name.
-NOMMER les 2 files .sorted.bam et .sorted.bai
-File > Load From File (et non pas Genome > load from file !!!!!!!!!!)
-
 on peut directement utiliser le .bam et le .bai de snippy !!
+
+1- fasta file
+If you have the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
+Genomes > Load Genome from File or Genomes > Load Genome from URL. 
+
+2- gff file
+In this case, the gene annotations will not be loaded automatically, but if you have the gene annotation file, 
+it can be loaded like any other data file via the Files > Load from menus. 
+
+(An alternative is to package all the genome information into a single .genome file, as described above.) 
+
+3- bam file
+Load the alignment file. Note that IGV requires the .bai index file to also be in the directory of the .bam with the same name.
+(les 2 files .sorted.bam et .sorted.bai doivent etre ds le meme folder !)
+
+File > Load From File
 
 Right click on the main area and select view as pairs
 
@@ -72,6 +79,7 @@ Plus interessant: utiliser IGV pour voir le coverage global et identifier les ga
 
 you’ll need to create a TDF file which contains a coverage information across windows of X number of bases across the genome. You can do this within IGV:
 Select Tools->Run igvtools:
+command: count
 Now load the BAM alignment file in the Input field and click Run:
 
 Once completed, you can load this TDF file as by:
