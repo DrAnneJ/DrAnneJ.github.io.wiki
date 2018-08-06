@@ -12,7 +12,7 @@
 **Après-midi**
 ------
 #### 3. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (Théorie 1h)
-#### 4. Utilisation de FastQC, Kraken, mash screen et trimmomatic (Pratique 2h)
+#### 4. Utilisation de FastQC, Kraken et trimmomatic (Pratique 2h)
 ------
 ## J2
 ------
