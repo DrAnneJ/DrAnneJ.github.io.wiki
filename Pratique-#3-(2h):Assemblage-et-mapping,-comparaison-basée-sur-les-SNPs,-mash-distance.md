@@ -122,52 +122,45 @@ Things to consider when looking for variants-of-interest:
     The type of SNP.
         substitutions vs. indels
 
-
-#### utiliser tablet pour visualier un mapping
-
-ouvrir tablet
-"open assembly"
-primary assembly= fichier snps.bam généré par snippy
-reference= MGH78578 (ref.fa)
-
-rechercher des endroits non couverts -> probleme on n'a pas d'annotation dan sla seq de ref donc on ne sait pas ce que c'est !
-
 #### utiliser IGV pour visualier un mapping
-cd '/home/anne/Bureau/IGV_2.4.10'
-bash igv.sh
+
+Snippy a généré 2 fichiers qui nous intéressent (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
+
+`cd '/home/anne/Bureau/IGV_2.4.10'`
+`bash igv.sh`
 (attendre un peu)
 
-bam - (*.bam) - Display individual reads.  Bam files need to be sorted, and they need to have an index file along with the bam file to help the genome browser efficiently find reads in the bam file.  It's best to use a local browser like IGV when visualizing bam files.
-
-# NOMMER les 2 files .sorted.bam et .sorted.bai pour IGV dans le même folder
-
-# visualisation
-launch IGV
-
-on peut directement utiliser le .bam et le .bai de snippy !!
-
 1- fasta file
-If you have the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
-Genomes > Load Genome from File or Genomes > Load Genome from URL. 
+the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
+Genomes > Load Genome from File or Genomes > Load Genome from URL
+
+/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.fa
+
+/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_NTUHK2044.fa
 
 2- gff file
-In this case, the gene annotations will not be loaded automatically, but if you have the gene annotation file, 
-it can be loaded like any other data file via the Files > Load from menus. 
+if you have the gene annotation file, it can be loaded like any other data file via
+Files > Load from File
 
-(An alternative is to package all the genome information into a single .genome file, as described above.) 
+/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff
+
+/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_NTUHK2044.gff 
 
 3- bam file
 Load the alignment file. Note that IGV requires the .bai index file to also be in the directory of the .bam with the same name.
-(les 2 files .sorted.bam et .sorted.bai doivent etre ds le meme folder !)
 
 File > Load From File
 
-Right click on the main area and select view as pairs
+Right click on the main area and select "collapsed" and "view as pairs"
 
-Plus interessant: utiliser IGV pour voir le coverage global et identifier les gaps 2017_Workshop_on_Genomics.pdf
+This view allows you to understand how paired-reads work !!
 
-you’ll need to create a TDF file which contains a coverage information across windows of X number of bases across the genome. You can do this within IGV:
+4- chercher des régions non couvertes (= régions variables entre les génomes)
+
+you’ll need to create a TDF file which contains a coverage information across the genome. You can do this within IGV:
+
 Select Tools->Run igvtools:
+
 command: count
 Now load the BAM alignment file in the Input field and click Run:
 
@@ -176,10 +169,13 @@ Select File -> Load from file...
 
 You should then see the extra coverage track which remains visible even after you zoom out.
 
+click droit: bar charts
+double cliquez sur les zones non couvertes pour zoomer
+
 Tasks
 * Manually identify a region without any reads mapping
-To obtain the sequence you can right click and select ‘Copy consensus sequence’
-blast
+To obtain the sequence you can right click and select ‘Copy sequence’ then blastn on https://blast.ncbi.nlm.nih.gov/Blast.cgi
+
 * Identify SNPs and Indels manually
 Can you find any SNPs? Which genes (if any) are they in? How reliable do they look? (Hint – look at the number of reads mapping, their orientation - which strand they are on and how bright the base- calls are).
 Zoom in to maximum magnification at the site of the SNP. Can you determine whether a SNP results in a synonymous (i.e. silent) or non-synonymous change in the amino acid?
