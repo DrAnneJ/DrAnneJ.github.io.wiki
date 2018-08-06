@@ -9,14 +9,14 @@ Rappel:
 file > open sélectionner les fichiers fastq du dossier FASTQ_ref_Kp
 
 ##### Basic stats
-    * Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
+* Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
 
-    C: Coverage
-    G: is the haploid genome length in bp
-    L: is the read length in bp (e.g. 2x100 paired-end = 200)
-    N: is the number of reads sequenced
+C: Coverage
+G: is the haploid genome length in bp
+L: is the read length in bp (e.g. 2x100 paired-end = 200)
+N: is the number of reads sequenced
 
-    * What do you think of the GC% ?
+* What do you think of the GC% ?
 
 ##### Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. The background of the graph divides the y axis into very good quality calls (green), calls of reasonable quality (orange), and calls of poor quality (red). Looking at this plot will give you a good idea of how much trimming you will need
@@ -64,12 +64,12 @@ vérifier les reads avec Kraken
 
 The output of kraken-report is tab-delimited, with one line per taxon. The fields of the output, from left-to-right, are as follows:
 
-    * Percentage of reads covered by the clade rooted at this taxon
-    * Number of reads covered by the clade rooted at this taxon
-    * Number of reads assigned directly to this taxon
-    * A rank code, indicating (U)nclassified, (D)omain, (K)ingdom, (P)hylum, (C)lass, (O)rder, (F)amily, (G)enus, or (S)pecies. All other ranks are simply “-“.
-    * NCBI Taxonomy ID
-    * The indented scientific name
+* Percentage of reads covered by the clade rooted at this taxon
+* Number of reads covered by the clade rooted at this taxon
+* Number of reads assigned directly to this taxon
+* A rank code, indicating (U)nclassified, (D)omain, (K)ingdom, (P)hylum, (C)lass, (O)rder, (F)amily, (G)enus, or (S)pecies. All other ranks are simply “-“.
+* NCBI Taxonomy ID
+* The indented scientific name
 
 **analyser le rapport** -> % de reads classés en Klebsiella ?
 
@@ -94,10 +94,10 @@ This will perform the following:
 Explanation:
 * phred33 : Version of Illumina quality encoding (vs. phred64)
 * ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
-** Adapter sequences are given in the file trimmomatic.fa
-** 2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
-** 30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
-** 10 is the minimum match score for adapters in single end reads.
+* * Adapter sequences are given in the file trimmomatic.fa
+* * 2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
+* * 30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
+* * 10 is the minimum match score for adapters in single end reads.
 * TRAILING:20 : Removes bases starting at the end of the sequence if they fall below a certain quality threshold (in this case, we set the threshold at 20).
 * MINLEN:30 : After removing low quality bases, discard all reads that fall below a certain length (in this case 30 bp).
 * AVGQUAL:30 : Remove reads falling below an average quality threshold (in this case 30)
