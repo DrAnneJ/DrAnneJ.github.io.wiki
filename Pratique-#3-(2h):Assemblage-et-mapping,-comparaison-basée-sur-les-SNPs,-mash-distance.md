@@ -82,6 +82,7 @@ SA17_trim_R1.fq.gz
 SA17_trim_R2.fq.gz
 
 * contre ref MAGE_plasm_MGH78578.gbk
+
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
 `snippy --outdir snippy_KpS13vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
