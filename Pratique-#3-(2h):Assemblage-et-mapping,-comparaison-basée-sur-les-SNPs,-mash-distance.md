@@ -9,7 +9,7 @@ avec default settings (k list: 21,41,61,81,99)
 
 `megahit -1 SA17_trim_R1.fq.gz -2 SA17_trim_R2.fq.gz --out-dir SA17_megahit --min-contig-len 500`
 
-Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies
+**Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies**
 
 `for file1 in *R1*fq.gz`
 `do`
@@ -21,6 +21,7 @@ Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les rés
 
 #### 6. Evaluer l'assemblage
 **Quast sur l'assemblage megahit**
+
 QUAST: QUality ASsessment Tool for Genome Assemblies
 Version: 4.6.3, 1f2766b
 
@@ -61,26 +62,45 @@ Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsa
 **On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy**
 
 * ref:
+
 MAGE_plasm_MGH78578.gbk
+
 MAGE_plasm_NTUHK2044.gbk
 
 * reads trimmés
+
 BJ-CH1_trim_R1.fq.gz
+
 BJ-CH1_trim_R2.fq.gz
+
 KpS13_trim_R1.fq.gz
+
 KpS13_trim_R2.fq.gz
+
 SA17_trim_R1.fq.gz
+
 SA17_trim_R2.fq.gz
 
-`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+* contre ref MAGE_plasm_MGH78578.gbk
+`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
-`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+`snippy --outdir snippy_KpS13vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
 
-`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+`snippy --outdir snippy_BJ-CH1vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
 
+Rq:
+`snippy-core --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH`
 
-snippy-core --prefix core_ref snippy_LrD12un_rawfastq snippy_LrD11un_rawfastq
+* contre ref MAGE_plasm_NTUHK2044.gbk
 
+`snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
+
+`snippy --outdir snippy_KpS13vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
+
+`snippy --outdir snippy_BJ-CH1vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+
+Rq:
+`snippy-core --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK`
 
 
 
