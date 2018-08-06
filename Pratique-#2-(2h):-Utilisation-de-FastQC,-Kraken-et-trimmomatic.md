@@ -75,7 +75,7 @@ The output of kraken-report is tab-delimited, with one line per taxon. The field
 
 #### 4. Nettoyer les reads
 
-trimmomatic
+**trimmomatic**
 
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
@@ -91,18 +91,16 @@ This will perform the following:
 * Remove trailing low quality or N bases (below quality 10) (TRAILING:10)
 * Drop reads below the 30 bases long (MINLEN:30)
 
-phred33 : Version of Illumina quality encoding (vs. phred64)
-ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
-
-    Adapter sequences are given in the file trimmomatic.fa
-    2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
-    30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
-    10 is the minimum match score for adapters in single end reads.
-
-TRAILING:20 : Removes bases starting at the end of the sequence if they fall below a certain quality threshold (in this case, we set the threshold at 20).
-MINLEN:30 : After removing low quality bases, discard all reads that fall below a certain length (in this case 30 bp).
-AVGQUAL:30 : Remove reads falling below an average quality threshold (in this case 30)
-
+Explanation:
+* phred33 : Version of Illumina quality encoding (vs. phred64)
+* ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
+** Adapter sequences are given in the file trimmomatic.fa
+** 2 is the maximum number of mismatches to allow when searching for the adapters in the sequences (w/out affecting the match score).
+** 30 is the palindrome clip threshold, which specifies the minimum match score for paired end adapters.
+** 10 is the minimum match score for adapters in single end reads.
+* TRAILING:20 : Removes bases starting at the end of the sequence if they fall below a certain quality threshold (in this case, we set the threshold at 20).
+* MINLEN:30 : After removing low quality bases, discard all reads that fall below a certain length (in this case 30 bp).
+* AVGQUAL:30 : Remove reads falling below an average quality threshold (in this case 30)
 * /dev/null récupère les orphan reads de la poubelle
 
 **vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming**
