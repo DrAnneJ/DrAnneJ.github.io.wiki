@@ -5,9 +5,22 @@ avec default settings (k list: 21,41,61,81,99)
 
 `megahit -1 BJ-CH1_trim_R1.fq.gz -2 BJ-CH1_trim_R2.fq.gz --out-dir BJ-CH1_megahit --min-contig-len 500`
 
+`megahit -1 KpS13_trim_R1.fq.gz -2 KpS13_trim_R2.fq.gz --out-dir KpS13_megahit --min-contig-len 500`
+
+`megahit -1 SA17_trim_R1.fq.gz -2 SA17_trim_R2.fq.gz --out-dir SA17_megahit --min-contig-len 500`
+
+Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies
+
+`for file1 in *R1*fq.gz`
+`do`
+`file2=${file1/R1/R2}`
+`out=${file1%%.fq.gz}_output`
+`spades.py --careful -1 $file1 -2 $file2 -o $out &`
+`done`
+
 
 #### 6. Evaluer l'assemblage
-Quast
+**Quast sur l'assemblage megahit**
 QUAST: QUality ASsessment Tool for Genome Assemblies
 Version: 4.6.3, 1f2766b
 
@@ -15,9 +28,64 @@ Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_conti
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
 
+`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_KpS13_megahit '/home/anne/Bureau/FASTQ_ref_Kp/KpS13_megahit/final.contigs.fa'`
+
+`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_SA17_megahit '/home/anne/Bureau/FASTQ_ref_Kp/SA17_megahit/final.contigs.fa'`
+
+**Quast sur l'assemblage publié**
+
+Total DNA was extracted by the phenol-chloroform method. Libraries were constructed using Nextera technology and sequenced on an Illumina’s HiSeq-2000 using a 2 x 100 nucleotides (nt) paired-end strategy. All reads were processed to remove low quality or artefactual nucleotides, using sequentially sickle (github.com/najoshi/sickle), AlienTrimmer (1), and fqDuplicate (ftp.pasteur.fr/pub/gensoft/projects/fqtools). Read pairs were assembled using clc_novo_assemble (www.clcbio.com/products/clc-genomics-workbench) with a minimum contig size of 500 nt.
+
+`cd '/home/anne/Bureau/FASTQ_ref_Kp/bigsdb_assemblies'`
+
+`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_bigsdb *.fas`
+
+**Quast sur l'assemblage spades**
+
+`cd '/home/anne/Bureau/FASTQ_ref_Kp/spades_assemblies'`
+
+`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_spades *.fasta`
+
+**Comparer dans un tableau les résultats**
+
+Regarder le nombre de contigs et la longueur totale
+Quels sont les meilleurs assemblages ?
+
+Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsampling' pour gagner du temps et on a trimmé différement on ne peut donc pas obtenir les exactement les mêmes assemblages)
+
+
 #### Mapping avec snippy
 
--> les unmapped reads à regarder avec kraken/mash screen
+`cd '/home/anne/Bureau/FASTQ_trim'`
+
+**On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy**
+
+* ref:
+MAGE_plasm_MGH78578.gbk
+MAGE_plasm_NTUHK2044.gbk
+
+* reads trimmés
+BJ-CH1_trim_R1.fq.gz
+BJ-CH1_trim_R2.fq.gz
+KpS13_trim_R1.fq.gz
+KpS13_trim_R2.fq.gz
+SA17_trim_R1.fq.gz
+SA17_trim_R2.fq.gz
+
+`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+
+`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+
+`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+
+
+snippy-core --prefix core_ref snippy_LrD12un_rawfastq snippy_LrD11un_rawfastq
+
+
+
+
+-> les unmapped reads à regarder avec kraken
+Rq: on peut assembler ces unmapped reads
 
 General comments for identifying variants-of-interest
 
