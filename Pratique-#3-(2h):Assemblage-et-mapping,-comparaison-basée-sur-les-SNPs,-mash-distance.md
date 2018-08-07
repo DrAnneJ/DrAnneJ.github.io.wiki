@@ -19,7 +19,7 @@ avec default settings (k list: 21,41,61,81,99)
 `done`
 
 
-#### 2. Evaluer l'assemblage
+## 2. Evaluer l'assemblage
 **Quast sur l'assemblage megahit**
 
 QUAST: QUality ASsessment Tool for Genome Assemblies
@@ -54,7 +54,7 @@ Quels sont les meilleurs assemblages ?
 
 Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsampling' pour gagner du temps et on a trimmé différement on ne peut donc pas obtenir les exactement les mêmes assemblages)
 
-#### 3. Mapping avec snippy
+## 3. Mapping avec snippy
 
 `cd '/home/anne/Bureau/FASTQ_trim'`
 
@@ -147,7 +147,7 @@ ensuite aller dans le folder avec les résultats pour toutes les souches:
 
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
 
-#### 4. Utiliser les SNPs pour la phylogénie
+## 4. Utiliser les SNPs pour la phylogénie
 
 **Lancer la recherche des core SNPs pour la 1ere ref avec snippy-core:**
 
@@ -178,7 +178,7 @@ Rq: ces souches sont très éloignées les unes des autres on peut juste dire qu
 -> les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent être assemblés et annotés (en général phages et plasmides)
 
 
-#### 5. utiliser IGV pour visualier un mapping
+## 5. utiliser IGV pour visualier un mapping
 
 Snippy a généré 2 fichiers qui nous intéressent (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
 
@@ -247,4 +247,4 @@ depth of coverage (at least 90% concordant)
 4. Very important mutations (i.e. ones relied upon in a paper) should be
 confirmed via PCR/Sanger sequencing.
 
-#### 6. Evaluer une distance entre 2 génomes avec mash
+## 6. Evaluer une distance entre 2 génomes avec mash
