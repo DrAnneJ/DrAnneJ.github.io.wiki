@@ -81,6 +81,47 @@ SA17_trim_R1.fq.gz
 
 SA17_trim_R2.fq.gz
 
+# Calling SNPs
+
+## Input Requirements
+* a reference genome in FASTA or GENBANK format (can be in multiple contigs)
+* sequence read file(s) in FASTQ or FASTA format (can be .gz compressed) format
+* a folder to put the results in
+
+## Output Files
+
+Extension | Description
+----------|--------------
+.tab | A simple [tab-separated](http://en.wikipedia.org/wiki/Tab-separated_values) summary of all the variants
+.csv | A [comma-separated](http://en.wikipedia.org/wiki/Comma-separated_values) version of the .tab file
+.vcf | The final annotated variants in [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) format
+.bam | The alignments in [BAM](http://en.wikipedia.org/wiki/SAMtools) format. Includes unmapped, multimapping reads. Excludes duplicates.
+.bam.bai | Index for the .bam file
+
+## Variant Types
+
+Type | Name | Example
+-----|------|-------------
+snp  | Single Nucleotide Polymorphism |  A => T
+mnp  | Multiple Nuclotide Polymorphism | GC => AT
+ins  | Insertion | ATT => AGTT
+del  | Deletion | ACGG => ACG
+complex | Combination of snp/mnp | ATTC => GTTA
+
+# Core SNP phylogeny
+
+If you call SNPs for multiple isolates from the same reference, you can
+produce an alignment of "core SNPs" which can be used to build a
+high-resolution phylogeny (ignoring possible recombination).  A "core site"
+is a genomic position that is present in _all_ the samples.  A core site can
+have the same nucleotide in every sample ("monomorphic") or some samples can
+be different ("polymorphic" or "variant").  If we ignore the complications
+of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
+
+## Input Requirements
+* a set of Snippy folders which used the same `--ref` sequence.
+
+
 * contre ref MAGE_plasm_MGH78578.gbk
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
