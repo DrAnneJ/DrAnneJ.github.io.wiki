@@ -16,6 +16,8 @@ G: is the haploid genome length in bp
 L: is the read length in bp (e.g. 2x100 paired-end = 200)
 N: is the number of reads sequenced
 
+**Reportez ce calcul dans votre cahier de manip électronique**
+
 * What do you think of the GC% ?
 
 ##### Per Base Sequence Quality
