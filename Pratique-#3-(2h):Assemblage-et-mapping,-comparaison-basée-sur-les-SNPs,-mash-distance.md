@@ -93,10 +93,12 @@ SA17_trim_R2.fq.gz
 Extension | Description
 ----------|--------------
 .tab | A simple [tab-separated](http://en.wikipedia.org/wiki/Tab-separated_values) summary of all the variants
-.csv | A [comma-separated](http://en.wikipedia.org/wiki/Comma-separated_values) version of the .tab file
 .vcf | The final annotated variants in [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) format
 .bam | The alignments in [BAM](http://en.wikipedia.org/wiki/SAMtools) format. Includes unmapped, multimapping reads. Excludes duplicates.
 .bam.bai | Index for the .bam file
+
+**The .txt file in the SNIPPY output contains summary information -> open it !**
+**Open the .tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
 
 ## Variant Types
 
@@ -110,13 +112,12 @@ complex | Combination of snp/mnp | ATTC => GTTA
 
 # Core SNP phylogeny
 
-If you call SNPs for multiple isolates from the same reference, you can
-produce an alignment of "core SNPs" which can be used to build a
-high-resolution phylogeny (ignoring possible recombination).  A "core site"
-is a genomic position that is present in _all_ the samples.  A core site can
-have the same nucleotide in every sample ("monomorphic") or some samples can
-be different ("polymorphic" or "variant").  If we ignore the complications
-of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
+In order to compare the identified SNPs with each other we need to know if a certain position exists in all isolates = "core sites".  A "core site" is a genomic position that is present in _all_ the samples.  A core site can
+have the same nucleotide in every sample ("monomorphic") or some samples can be different ("polymorphic" or "variant").  
+
+SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in all isolates and in the reference.
+We ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
+If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination). 
 
 ## Input Requirements
 * a set of Snippy folders which used the same `--ref` sequence.
@@ -130,8 +131,7 @@ of "ins", "del" variant types, and just use variant sites, these are the "core S
 
 `snippy --outdir snippy_BJ-CH1vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
 
-Rq:
-`snippy-core --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH`
+`snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
 * contre ref MAGE_plasm_NTUHK2044.gbk
 
@@ -141,27 +141,41 @@ Rq:
 
 `snippy --outdir snippy_BJ-CH1vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
 
-Rq:
-`snippy-core --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK`
+`snippy --outdir snippy_MGHvsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --ctgs MAGE_plasm_MGH78578.fa`
 
+Rq: Chacun lance snippy pour sa souche (SA17 ou KpS13 ou BJ-CH1)
+ensuite aller dans le folder avec les résultats pour toutes les souches:
 
+`cd '/home/anne/Bureau/RESULTS/snippy_results'`
 
--> les unmapped reads à regarder avec kraken
-Rq: on peut assembler ces unmapped reads
+**Lancer la recherche des core SNPs pour la 1ere ref avec snippy-core:**
 
-General comments for identifying variants-of-interest
+The ‘–aformat’ argument determines the alignment output format. We need a phylip format as input our next tool (phyml)
 
-Things to consider when looking for variants-of-interest:
+`snippy-core --aformat=phylip --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH snippy_NTUHKvsMGH`
 
-    The quality score of the variant call.
-        Do we call the variant with a higher then normal score?
-    The mapping quality score.
-        How confident are we that the reads were mapped at the position correctly?
-    The location of the SNP.
-        SNPs in larger contigs are probably more interesting than in tiny contigs.
-        Does the SNP overlap a coding region in the genome annotation?
-    The type of SNP.
-        substitutions vs. indels
+**Lancer le calcul d'un arbre à partir de l'alignement des core SNPs avec phyml:**
+
+`phyml -i 'core_vsMGH.aln'`
+
+Compute fast branch supports on the most likely tree
+Printing the most likely tree in file 'core_vsMGH.aln_phyml_tree.txt'
+Ouvrir le fichier tree.txt: the tree is written in a bracket annotation, the Newick format. In order to make sense of it we can better view this in a tree viewer.
+
+Open Dendroscope (icon on the desktop), go to File>Open and choose core_vsMGH.aln_phyml_tree.txt
+
+**Lancer la recherche des core SNPs pour la 2eme ref avec snippy-core:**
+
+`snippy-core --aformat=phylip --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK snippy_MGHvsNTUHK`
+
+`phyml -i 'core_vsNTUHK.aln'`
+
+Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
+
+Rq: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...
+
+-> les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent être assemblés et annotés (en général phages et plasmides)
+
 
 #### utiliser IGV pour visualier un mapping
 
