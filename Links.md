@@ -38,3 +38,21 @@ https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
 #### trimmomatic
 #### megahit
 
+#### spades
+
+#### snippy
+
+#### phyml
+
+#### dendroscope
+
+#### IGV
+
+#### mash
+
+#### PROKKA
+
+#### mlst
+
+#### Abricate
+
