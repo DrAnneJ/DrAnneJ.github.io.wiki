@@ -1,6 +1,8 @@
 And don’t forget, google is your friend!! Ask google before you induce a bioinformatician to give you a LMGTFY reply :)
 ------
 ## Bioinformatics tools used in the TP
+#### Genoscope
+http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
 #### fastqc
 #### kraken
 https://ccb.jhu.edu/software/kraken/
@@ -57,9 +59,6 @@ https://webext.pasteur.fr/tekaia/BCGA2017/BCGA2017_Prog.html
 
 https://webext.pasteur.fr/tekaia/BCGAIPT2017/BCGAIPT2017_Prog.html
 
-### Genoscope
-
-http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
 
 
 
