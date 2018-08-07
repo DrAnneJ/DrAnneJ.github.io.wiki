@@ -1,4 +1,4 @@
-#### 1. Assembler avec megahit
+## 1. Assembler avec megahit
 Utiliser les reads nettoyés _trim_R1.fq.gz et _trim_R2.fq.gz
 
 avec default settings (k list: 21,41,61,81,99)
