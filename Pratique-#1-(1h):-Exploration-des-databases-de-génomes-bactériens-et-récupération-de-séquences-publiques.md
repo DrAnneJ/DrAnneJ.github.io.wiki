@@ -1,4 +1,6 @@
 #### 1. Récupérer des génomes de référence
+A reference genome is a genome that was previously sequenced and is closely related to the isolates we would like to analyse. The selection of a closely related reference genome is not trivial !
+
 Intérêts: 
 * connaitre les caractéristiques de l'espèce (taille génome, GC%, nombre de plasmides)
 * récupérer plusieurs génomes de référence complètement séquencés
@@ -7,7 +9,9 @@ Intérêts:
 #### NCBI (presque tous les génomes !)
 
 https://www.ncbi.nlm.nih.gov/genome/
+
 -> rechercher Klebsiella pneumoniae [organism]
+
 https://www.ncbi.nlm.nih.gov/genome/815
 
 A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
