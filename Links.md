@@ -1,3 +1,5 @@
+And don’t forget, google is your friend!! Ask google before you induce a bioinformatician to give you a LMGTFY reply :)
+------
 ## Bioinformatics tools used in the TP
 #### fastqc
 #### kraken
@@ -25,10 +27,12 @@ https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
 #### Abricate
 
 
-#### comprendre unix et les commandes
+## comprendre unix et les commandes
+
 http://crazyhottommy.blogspot.com/2013/06/a-very-good-introduction-of-ngs.html
 
 https://ngs.csr.uky.edu/sites/default/files/5_Class_1_Unix_Cheat_Sheet_final_0.pdf
+
 -----
 
 
@@ -46,7 +50,7 @@ https://bitsandbugs.org/2017/06/26/salmonella-genomic-epidemiology-exercise/
 
 https://bitsandbugs.org/2016/09/22/guideline-to-bioinformatics-tools/
 
-And don’t forget, google is your friend!! Ask the duck before you induce a bioinformatician to give you a LMGTFY reply :)
+
 ## IP workshop
 
 https://webext.pasteur.fr/tekaia/BCGA2017/BCGA2017_Prog.html
