@@ -1,3 +1,30 @@
+## Bioinformatics tools used in the TP
+#### fastqc
+#### kraken
+https://ccb.jhu.edu/software/kraken/
+https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
+#### trimmomatic
+#### megahit
+
+#### spades
+
+#### snippy
+
+#### phyml
+
+#### dendroscope
+
+#### IGV
+
+#### mash
+
+#### PROKKA
+
+#### mlst
+
+#### Abricate
+
+
 #### comprendre unix et les commandes
 http://crazyhottommy.blogspot.com/2013/06/a-very-good-introduction-of-ngs.html
 
@@ -30,29 +57,5 @@ https://webext.pasteur.fr/tekaia/BCGAIPT2017/BCGAIPT2017_Prog.html
 
 http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
 
-## Bioinformatics tools used in the TP
-#### fastqc
-#### kraken
-https://ccb.jhu.edu/software/kraken/
-https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
-#### trimmomatic
-#### megahit
 
-#### spades
-
-#### snippy
-
-#### phyml
-
-#### dendroscope
-
-#### IGV
-
-#### mash
-
-#### PROKKA
-
-#### mlst
-
-#### Abricate
 
