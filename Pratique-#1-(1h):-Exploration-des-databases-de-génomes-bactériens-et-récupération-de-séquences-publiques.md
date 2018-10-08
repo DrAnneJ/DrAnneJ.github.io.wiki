@@ -13,26 +13,33 @@ Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
 
 [https://www.ncbi.nlm.nih.gov/genome](https://www.ncbi.nlm.nih.gov/genome)
 
-Rechercher l'espèce K. pneumoniae en tapant ce qui suit dans la barre de recherche:
+Rechercher l'espèce _K. pneumoniae_ en tapant ce qui suit dans la barre de recherche:
 
 `Klebsiella pneumoniae [organism]`
 
 Cette recherche vous amène sur une page résumant les caractéristiques de l'espèce:
 
 [https://www.ncbi.nlm.nih.gov/genome/815](https://www.ncbi.nlm.nih.gov/genome/815)
-A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
 
-Cliquer sur "Genome Assembly and Annotation report"
+A noter+++ pour la suite du TP: 
+**un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%**
 
-Levels possibles : 
+Cliquer sur: 
 
-Complete Chromosome Scaffold Contig
+`"Genome Assembly and Annotation report"`
 
-Privilégier un génome "complete" pour réference
+**"Levels" possibles en terme de finition des assemblages : **
 
-/!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!
+**Complete > Chromosome > Scaffold > Contig**
 
-cliquer sur l'"assembly" GCA_000009885.1 puis download the genbank assembly puis choisir le fichier .gbff.gz
+Toujours privilégier un génome "complete" pour référence
+
+**/!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!**
+
+cliquer sur l'"assembly": 
+`GCA_000009885.1 puis download the genbank assembly `
+
+puis choisir le fichier avec l'extension .gbff.gz
 
 #### MAGE (très bonnes annotations)
 www.genoscope.cns.fr/agc/microscope/home/index.php
