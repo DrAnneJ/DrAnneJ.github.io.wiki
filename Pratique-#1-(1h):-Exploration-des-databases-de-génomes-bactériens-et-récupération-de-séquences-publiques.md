@@ -28,7 +28,7 @@ Cliquer sur:
 
 `"Genome Assembly and Annotation report"`
 
-**"Levels" possibles en terme de finition des assemblages : **
+**"Levels" possibles en terme de finition des assemblages :**
 
 **Complete > Chromosome > Scaffold > Contig**
 
@@ -36,8 +36,17 @@ Toujours privilégier un génome "complete" pour référence
 
 **/!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!**
 
-cliquer sur l'"assembly": 
-`GCA_000009885.1 puis download the genbank assembly `
+cliquer sur l'"assembly":
+
+`GCA_000009885.1`
+
+Cette recherche vous amène sur cette page:
+
+[https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1](https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1)
+
+puis cliquez sur (à droite de la page):
+
+`download the genbank assembly`
 
 puis choisir le fichier avec l'extension .gbff.gz
 
