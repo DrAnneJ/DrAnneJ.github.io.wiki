@@ -13,14 +13,13 @@ Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
 
 [https://www.ncbi.nlm.nih.gov/genome](https://www.ncbi.nlm.nih.gov/genome)
 
-Rechercher l'espèce K. pneumoniae:
+Rechercher l'espèce K. pneumoniae en tapant ce qui suit dans la barre de recherche:
 
-Klebsiella pneumoniae [organism]
+`Klebsiella pneumoniae [organism]`
 
 Cette recherche vous amène sur une page résumant les caractéristiques de l'espèce:
 
-https://www.ncbi.nlm.nih.gov/genome/815
-
+[https://www.ncbi.nlm.nih.gov/genome/815](https://www.ncbi.nlm.nih.gov/genome/815)
 A noter+++: un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%
 
 Cliquer sur "Genome Assembly and Annotation report"
