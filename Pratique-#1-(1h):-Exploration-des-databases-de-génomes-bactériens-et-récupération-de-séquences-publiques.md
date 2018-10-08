@@ -9,11 +9,11 @@ Intérêts des génomes de référence:
 ## 2.  Utilisation de la database NCBI
 **Presque tous les génomes séquencés sont disponibles sur cette database mais ils sont à la fois difficile à trouver (si on ne possède pas leur numéro d'accession exact) et difficile à télécharger**
 
-Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
+a. Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
 
 [https://www.ncbi.nlm.nih.gov/genome](https://www.ncbi.nlm.nih.gov/genome)
 
-Rechercher l'espèce _K. pneumoniae_ en tapant ce qui suit dans la barre de recherche:
+b. Rechercher l'espèce _K. pneumoniae_ en tapant ce qui suit dans la barre de recherche:
 
 `Klebsiella pneumoniae [organism]`
 
@@ -24,7 +24,7 @@ Cette recherche vous amène sur une page résumant les caractéristiques de l'es
 A noter+++ pour la suite du TP: 
 **un génome type de Kp fait 5.6 Mb avec un GC% de 57.2%**
 
-Cliquer sur: 
+c. Cliquer sur: 
 
 `"Genome Assembly and Annotation report"`
 
@@ -36,7 +36,7 @@ Toujours privilégier un génome "complete" pour référence
 
 **/!\ Une souche de Kp comprend un chromosome et plusieurs plasmides (gènes de résistance+++) avec des fichiers de séquence indépendants !!**
 
-cliquer sur l'"assembly":
+d. cliquer sur l'"assembly":
 
 `GCA_000009885.1`
 
@@ -44,32 +44,52 @@ Cette recherche vous amène sur cette page:
 
 [https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1](https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1)
 
-puis cliquez sur (à droite de la page):
+e. puis cliquez sur (à droite de la page):
 
 `download the genbank assembly`
 
-puis choisir le fichier avec l'extension .gbff.gz
+Cette recherche vous amène sur cette page:
 
-#### MAGE (très bonnes annotations)
-www.genoscope.cns.fr/agc/microscope/home/index.php
+[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1)
 
-choisir une Kp "load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
+f. choisir le fichier avec l'extension .gbff.gz
+
+Cette recherche vous amène sur cette page:
+
+[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1/GCA_000009885.1_ASM988v1_genomic.gbff.gz](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1/GCA_000009885.1_ASM988v1_genomic.gbff.gz)
+
+
+## 3.  Utilisation de la database MAGE
+**Les annotations sont corrigées et de très bonne qualité. Il y a beaucoup moins de génomes que dans NCBI mais la plupart des génomes de référence sont dans cette database.**
+
+a. Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
+
+[www.genoscope.cns.fr/agc/microscope/home/index.php](www.genoscope.cns.fr/agc/microscope/home/index.php)
+
+b. choisir la souche de Kp que l'on veut télécharger
+
+"load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
 
 Klebsiella pneumoniae subsp. pneumoniae MGH 78578
 
 Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
-Obtention d'un fichier genbank "concaténé" avec chromosome et plasmides
+Obtention d'un fichier genbank unique "concaténé" avec chromosome et plasmides
 
-#### EMBL-EBI (interface la plus claire)
+Rq: pour les génomes complets pseudomolecule = contigs
+
+## 4.  Utilisation de la database EMBL-EBI 
+**Database aussi complète que celle de NCBI mais interface plus claire pour le téléchargement notamment pour les fichiers bruts de type fastq.**
+
 European Molecular Biology Laboratory (EMBL)
 The European Nucleotide Archive ENA
 
-https://www.ebi.ac.uk/ena
+[https://www.ebi.ac.uk/ena](https://www.ebi.ac.uk/ena)
 
-#### PATRIC (les meilleures metadonnées)
+## 5.  Utilisation de la database PATRIC
+**Database très complète notamment pour les metadonnées cliniques associées aux souches+++.**
 
-https://www.patricbrc.org/search/
+[https://www.patricbrc.org/search/](https://www.patricbrc.org/search/)
 
 -------------------
 -------------------
