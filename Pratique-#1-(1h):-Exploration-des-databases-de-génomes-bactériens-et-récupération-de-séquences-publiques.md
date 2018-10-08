@@ -9,10 +9,15 @@ Intérêts des génomes de référence:
 ## 2.  Utilisation de la database NCBI
 **Presque tous les génomes séquencés sont disponibles sur cette database mais ils sont à la fois difficile à trouver (si on ne possède pas leur numéro d'accession exact) et difficile à télécharger**
 
-Aller sur:
+Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
+
 [https://www.ncbi.nlm.nih.gov/genome](https://www.ncbi.nlm.nih.gov/genome)
 
--> rechercher Klebsiella pneumoniae [organism]
+Rechercher l'espèce K. pneumoniae:
+
+Klebsiella pneumoniae [organism]
+
+Cette recherche vous amène sur une page résumant les caractéristiques de l'espèce:
 
 https://www.ncbi.nlm.nih.gov/genome/815
 
