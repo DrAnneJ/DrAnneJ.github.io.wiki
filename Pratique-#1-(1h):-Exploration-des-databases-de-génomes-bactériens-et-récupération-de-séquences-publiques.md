@@ -1,14 +1,16 @@
-#### 1. Récupérer des génomes de référence
-A reference genome is a genome that was previously sequenced and is closely related to the isolates we would like to analyse. The selection of a closely related reference genome is not trivial !
+## 1.  Pourquoi utiliser des génomes de référence ?
+Un génome de référence est un génome qui a déjà été séquencé et qui est génétiquement très proche des isolats que nous aimerions analyser. La sélection d'un génome de référence très proche n'est pas triviale !
 
-Intérêts: 
+Intérêts des génomes de référence: 
 * connaitre les caractéristiques de l'espèce (taille génome, GC%, nombre de plasmides)
-* récupérer plusieurs génomes de référence complètement séquencés
-* récupérer des "drafts"
+* utiliser la séquence des génomes de référence complètement séquencés
+* utiliser la séquence des génomes de référence incomplets ("drafts")
 
-#### NCBI (presque tous les génomes !)
+## 2.  Utilisation de la database NCBI
+**Presque tous les génomes séquencés sont disponibles sur cette database mais ils sont à la fois difficile à trouver (si on ne possède pas leur numéro d'accession exact) et difficile à télécharger**
 
-https://www.ncbi.nlm.nih.gov/genome/
+Aller sur:
+[https://www.ncbi.nlm.nih.gov/genome](https://www.ncbi.nlm.nih.gov/genome)
 
 -> rechercher Klebsiella pneumoniae [organism]
 
