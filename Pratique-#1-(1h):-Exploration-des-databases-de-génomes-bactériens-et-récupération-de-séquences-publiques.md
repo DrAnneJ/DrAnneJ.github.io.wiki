@@ -1,3 +1,24 @@
+**Rappel pour l'utilisation du terminal**
+
+* pour copier/coller dans le terminal: ctrl+shift+c/v
+
+* glisser déposer les dossiers ou les fichiers directement dans le terminal pour que leurs "chemins" s'affichent
+
+* pour arrêter un processus en cours dans le terminal: ctrl+c
+
+* Créez votre cahier de manip éléctronique c. à d. un simple fichier texte
+
+allez sur le bureau en tapant ce qui suit dans le terminal puis "enter":
+
+`cd '/home/anne/Bureau'`
+
+tapez ensuite puis "enter":
+
+`touch votrenom_notebook.txt`
+
+**votre fichier texte se trouve sur le bureau, ouvrez le et copier/coller toutes vos commandes ainsi que vos résultats.**
+
+
 ## 1.  Pourquoi utiliser des génomes de référence ?
 Un génome de référence est un génome qui a déjà été séquencé et qui est génétiquement très proche des isolats que nous aimerions analyser. La sélection d'un génome de référence très proche n'est pas triviale !
 
@@ -128,10 +149,3 @@ ou
 
 `gunzip -c path/to/fichier.fq.gz | head`
 
-**Rappel pour l'utilisation du terminal**
-
-* pour copier/coller dans le terminal: ctrl+shift+c/v
-
-* glisser déposer les dossiers ou les fichiers directement dans le terminal pour que leurs "chemins" s'affichent
-
-* pour arrêter un processus en cours dans le terminal: ctrl+c
