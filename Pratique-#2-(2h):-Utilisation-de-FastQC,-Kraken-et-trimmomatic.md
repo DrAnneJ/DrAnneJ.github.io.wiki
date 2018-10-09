@@ -1,10 +1,19 @@
-#### 2. Analyser la qualité des reads bruts
-ouvrir le terminal et taper `fastqc` puis faire enter
+## 1. Rappel pour l'utilisation du terminal
 
-Rappel: 
 * pour copier/coller dans le terminal: ctrl+shift+c/v
 
+* glisser déposer les dossiers ou les fichiers directement dans le terminal pour que leurs "chemins" s'affichent
+
 * pour arrêter un processus en cours dans le terminal: ctrl+c
+
+## 2. Analyser la qualité des reads bruts
+**Première étape préalable à toutes les analyses**
+
+ouvrir le terminal et taper 
+
+`fastqc` 
+
+puis faire "enter"
 
 file > open sélectionner les fichiers fastq du dossier FASTQ_ref_Kp
 
