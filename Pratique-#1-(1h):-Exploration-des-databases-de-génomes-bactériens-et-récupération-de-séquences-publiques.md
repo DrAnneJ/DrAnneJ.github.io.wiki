@@ -127,3 +127,11 @@ SA17 = SB3434
 ou
 
 `gunzip -c path/to/fichier.fq.gz | head`
+
+**Rappel pour l'utilisation du terminal**
+
+* pour copier/coller dans le terminal: ctrl+shift+c/v
+
+* glisser déposer les dossiers ou les fichiers directement dans le terminal pour que leurs "chemins" s'affichent
+
+* pour arrêter un processus en cours dans le terminal: ctrl+c
