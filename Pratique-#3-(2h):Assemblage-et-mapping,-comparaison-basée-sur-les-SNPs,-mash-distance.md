@@ -1,5 +1,9 @@
 ## 1. Assembler avec megahit
-Utiliser les reads nettoyés _trim_R1.fq.gz et _trim_R2.fq.gz
+
+megahit est un assembleur basé sur les de Bruijn graphs.
+Il est très rapide c'est pour cela que nous allons utiliser dans ce TP.
+
+Utiliser les reads nettoyés (_trim_R1.fq.gz et _trim_R2.fq.gz)
 
 avec default settings (k list: 21,41,61,81,99)
 
