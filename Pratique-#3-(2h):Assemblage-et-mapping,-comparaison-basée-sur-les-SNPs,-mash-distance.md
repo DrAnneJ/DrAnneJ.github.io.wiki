@@ -1,11 +1,13 @@
 ## 1. Assembler avec megahit
 
-megahit est un assembleur basé sur les de Bruijn graphs.
-Il est très rapide c'est pour cela que nous allons utiliser dans ce TP.
+megahit est un assembleur basé sur les graphs de Bruijn.
+Il est très rapide c'est pour cela que nous allons utiliser dans ce TP. Il faut quelques minutes pour réaliser un assemblage alors qu'il faut environ 1h avec spades sur un ordinateur de bureau.
 
 Utiliser les reads nettoyés (_trim_R1.fq.gz et _trim_R2.fq.gz)
 
 avec default settings (k list: 21,41,61,81,99)
+
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `megahit -1 BJ-CH1_trim_R1.fq.gz -2 BJ-CH1_trim_R2.fq.gz --out-dir BJ-CH1_megahit --min-contig-len 500`
 
@@ -15,13 +17,6 @@ avec default settings (k list: 21,41,61,81,99)
 
 **Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies**
 
-`for file1 in *R1*fq.gz`
-`do`
-`file2=${file1/R1/R2}`
-`out=${file1%%.fq.gz}_output`
-`spades.py --careful -1 $file1 -2 $file2 -o $out &`
-`done`
-
 
 ## 2. Evaluer l'assemblage
 **Quast sur l'assemblage megahit**
@@ -30,6 +25,8 @@ QUAST: QUality ASsessment Tool for Genome Assemblies
 Version: 4.6.3, 1f2766b
 
 Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>
+
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
 
