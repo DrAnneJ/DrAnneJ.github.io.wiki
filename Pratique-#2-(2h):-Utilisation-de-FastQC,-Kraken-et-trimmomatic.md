@@ -65,15 +65,18 @@ To cut down on the amount of information in the final plot any sequences with mo
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
 
 ---
-Do the same for read 2 as we have for read 1. Open fastqc and analyse the read 2 file. Look at the various plots and metrics which are generated. How similar are they?
-Note that the number of reads reported in both files is identical. 
-This is because if one read fails to pass the Illumina chastity filter, its partner is automatically excluded too.
+**Reporter les valeurs importantes pour la qualité de vos reads dans votre cahier de manip.**
+---
 
-## 3. Quelles espèces ont été séquencées
-vérifier les reads avec Kraken
+## 3. Quelles espèces ont été séquencées ?
+**Deuxième étape préalable à toutes les analyses**
+Il est très fréquent soit de n'avoir pas séquencé ce que l'on pensait, soit d'avoir un mélange de souches !!
+Il faut donc faire **systématiquement** ce test de vérification des reads.
+
+Nous allons vérifier les reads avec Kraken.
 
 **Pour se mettre dans le dossier de travail qui est sur le bureau:**
-* ouvrir le terminal et taper 'cd' puis glisser-deposer le dossier et faire enter
+* ouvrir le terminal et taper 'cd' puis glisser-deposer le dossier et faire "enter"
 **copier/coller dans le terminal les commandes: ctrl+shift+c/v** (n'oubliez pas de les copier aussi dans votre cahier de manip électronique
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp'`
