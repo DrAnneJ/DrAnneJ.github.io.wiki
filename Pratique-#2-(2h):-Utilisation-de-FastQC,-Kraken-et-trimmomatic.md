@@ -89,7 +89,7 @@ Nous allons vérifier les reads avec Kraken.
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp'`
 
-**Copiez seulement la ligne correspondant à votre souche /!\**
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt`
 
@@ -112,6 +112,10 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 
 **trimmomatic**
 
+**Trimmomatic est un des logiciels de nettoyage les plus utilisés.**
+
+**Copiez seulement la ligne correspondant à votre souche /!\\**
+
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
 `trimmomatic PE -phred33 KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz KpS13_trim_R1.fq.gz /dev/null KpS13_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
@@ -119,14 +123,15 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 `trimmomatic PE -phred33 SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz SA17_trim_R1.fq.gz /dev/null SA17_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
 
-This will perform the following:
+**This will perform the following:**
 
 * Remove adapters (ILLUMINACLIP:fichier)
 * Remove leading low quality or N bases (below quality 10) (LEADING:10)
 * Remove trailing low quality or N bases (below quality 10) (TRAILING:10)
 * Drop reads below the 30 bases long (MINLEN:30)
 
-Explanation:
+**Explanation:**
+
 * phred33 : Version of Illumina quality encoding (vs. phred64)
 * ILLUMINACLIP:adapters.fasta:2:30:10 - Cut illumina-specific adapter sequences from the read.
   - Adapter sequences are given in the file trimmomatic.fa
@@ -140,6 +145,8 @@ Explanation:
 
 **vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming**
 
-You can see that the trimming has been harsher on the R2 reads than on the R1 - this is generally to be expected in Illumina paired end runs. You can see that the original files are exactly the same size, but the R2 filtered file is smaller than R1. Although the reads have been trimmed differently - the number of reads in the R1 and R2 files are identical. This is required for all the tools we will use to analyse paired end data.
+En général:
 
-Note: Typically when submitting raw Illumina data to NCBI or EBI you would submit unfiltered data, so don't delete your original fastq files!
+Vous pouvez voir que le nettoyage été plus dur sur les reads R2 que sur celles de R1 - car **les reads R2 sont généralement de moins bonne qualité**. Par conséquent, le fichier filtré R2 est souvent de plus petite taille que le fichier filtré R1. Par contre, le nombre de lectures dans les fichiers filtrés R1 et R2 doit rester identique. Ceci est requis pour tous les outils que nous utiliserons pour analyser les fichiers "paired-ends".
+
+Remarque : **Généralement, lorsque vous soumettez des données brutes Illumina à NCBI ou EBI, vous soumettez des données non filtrées, alors ne supprimez pas vos fichiers fastq originaux !**
