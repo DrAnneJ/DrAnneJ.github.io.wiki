@@ -91,7 +91,7 @@ SA17_trim_R1.fq.gz
 
 SA17_trim_R2.fq.gz
 
-# Calling SNPs
+# "Calling SNPs" avec snippy
 
 ## Input Requirements
 * a reference genome in FASTA or GENBANK format (can be in multiple contigs)
@@ -133,7 +133,7 @@ If you call SNPs for multiple isolates from the same reference, you can produce 
 * a set of Snippy folders which used the same `--ref` sequence.
 
 
-* contre ref MAGE_plasm_MGH78578.gbk
+* **Copiez seulement la ligne correspondant à votre souche /!\\** contre ref MAGE_plasm_MGH78578.gbk
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -143,7 +143,7 @@ If you call SNPs for multiple isolates from the same reference, you can produce 
 
 `snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
-* contre ref MAGE_plasm_NTUHK2044.gbk
+* **Copiez seulement la ligne correspondant à votre souche /!\\** contre ref MAGE_plasm_NTUHK2044.gbk
 
 `snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
