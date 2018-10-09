@@ -108,9 +108,7 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 
 **analyser le résultat de Kraken** -> Notez dans votre rapport le % de reads classés en Klebsiella ?
 
-## 4. Nettoyer les reads
-
-**trimmomatic**
+## 4. Nettoyer les reads avec Trimmomatic
 
 **Trimmomatic est un des logiciels de nettoyage les plus utilisés.**
 
@@ -143,7 +141,7 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 * AVGQUAL:30 : Remove reads falling below an average quality threshold (in this case 30)
 * /dev/null récupère les orphan reads de la poubelle
 
-**vérifier avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming**
+## 5. Vérifiez avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming
 
 En général:
 
