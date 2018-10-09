@@ -12,11 +12,11 @@ allez sur le bureau en tapant ce qui suit dans le terminal puis "enter":
 
 `cd '/home/anne/Bureau'`
 
-tapez ensuite puis "enter":
+tapez ensuite ce qui suit mais avec votre nom (!) puis "enter":
 
 `touch votrenom_notebook.txt`
 
-**votre fichier texte se trouve sur le bureau, ouvrez le et copier/coller toutes vos commandes ainsi que vos résultats.**
+**votre fichier texte se trouve maintenant sur le bureau, ouvrez le et copier/coller toutes vos commandes ainsi que vos résultats.**
 
 
 ## 1.  Pourquoi utiliser des génomes de référence ?
