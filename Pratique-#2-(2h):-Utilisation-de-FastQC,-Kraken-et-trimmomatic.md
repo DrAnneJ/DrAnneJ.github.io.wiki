@@ -114,6 +114,8 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
+`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
 `trimmomatic PE -phred33 KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz KpS13_trim_R1.fq.gz /dev/null KpS13_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
@@ -142,6 +144,13 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 * /dev/null récupère les orphan reads de la poubelle
 
 ## 5. Vérifiez avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming
+
+Ouvrez fastqc 
+
+Rq: pour voir tous les fichiers (.fastq et .fq) changez le filtre en fastq files.
+
+Reportez vos résultats dans votre compte-rendu.
+Nombre de reads restants, longueur, qualité...
 
 En général:
 
