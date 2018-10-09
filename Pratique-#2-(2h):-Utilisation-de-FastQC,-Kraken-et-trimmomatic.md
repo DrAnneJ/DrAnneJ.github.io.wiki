@@ -6,6 +6,8 @@
 
 * pour arrêter un processus en cours dans le terminal: ctrl+c
 
+* **n'oubliez pas de copier toutes vos commandes dans votre cahier de manip électronique**
+
 ## 2. Analyser la qualité des reads bruts
 **Première étape préalable à toutes les analyses**
 
@@ -64,20 +66,26 @@ To cut down on the amount of information in the final plot any sequences with mo
 ### h. Overrepresented Sequences
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
 
----
+
 **Reporter les valeurs importantes pour la qualité de vos reads dans votre cahier de manip.**
----
+
 
 ## 3. Quelles espèces ont été séquencées ?
 **Deuxième étape préalable à toutes les analyses**
+
 Il est très fréquent soit de n'avoir pas séquencé ce que l'on pensait, soit d'avoir un mélange de souches !!
+
 Il faut donc faire **systématiquement** ce test de vérification des reads.
 
 Nous allons vérifier les reads avec Kraken.
 
 **Pour se mettre dans le dossier de travail qui est sur le bureau:**
+
 * ouvrir le terminal et taper 'cd' puis glisser-deposer le dossier et faire "enter"
-**copier/coller dans le terminal les commandes: ctrl+shift+c/v** (n'oubliez pas de les copier aussi dans votre cahier de manip électronique
+
+**copier/coller dans le terminal les commandes: ctrl+shift+c/v** 
+
+(n'oubliez pas de les copier aussi dans votre cahier de manip électronique)
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp'`
 
@@ -87,7 +95,7 @@ Nous allons vérifier les reads avec Kraken.
 
 `kraken --preload --paired SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz | kraken-report > kraken-report_SA17.txt`
 
-The output of kraken-report is tab-delimited, with one line per taxon. The fields of the output, from left-to-right, are as follows:
+La sortie de kraken-report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
 
 * Percentage of reads covered by the clade rooted at this taxon
 * Number of reads covered by the clade rooted at this taxon
