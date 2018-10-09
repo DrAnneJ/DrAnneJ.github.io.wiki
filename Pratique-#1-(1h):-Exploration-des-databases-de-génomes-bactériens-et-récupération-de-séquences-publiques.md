@@ -98,14 +98,27 @@ The European Nucleotide Archive ENA
 * On se focalise sur 3 souches de Kp dont on a les fichiers bruts **.fastq.gz**
 * les étudiants se divisent en 3 groupes et chacun choisi une souche:
   * **BJ-CH1**
+  
   * **ou KpS13**
+
   * **ou SA17**
+
+
 * Pour info les fichiers bruts **.fastq.gz** ont été downloadé à partir du site **EBI ENA**
+
 -------------------
 -------------------
 # BONUS
 
 * Essayer de trouver les fichiers bruts **.fastq.gz** à partir du site **EBI ENA**
+
+Problème classique et souvent insoluble : les nom BJ-CH1, KpS13 et SA17 sont tirés de la publication (Bialek-Davenet 2014) mais les souches ne sont pas déposées sous ces noms dans les DB !!!!!! 
+
+BJ-CH1 = SB4450
+  
+KpS13 = SB3434
+
+SA17 = SB3434
 
 * On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
 
