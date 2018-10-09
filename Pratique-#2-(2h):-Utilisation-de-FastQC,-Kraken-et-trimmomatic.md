@@ -17,8 +17,12 @@ puis faire "enter"
 
 file > open 
 
-sélectionner les fichiers fastq du dossier FASTQ_ref_Kp correspondant à votre souche
+sélectionner les 2 fichiers fastq du dossier FASTQ_ref_Kp correspondant à votre souche
 
+Vous aller comparer les fichiers R1 et R2.
+Examinez les différents graphiques et métriques qui sont générés. Dans quelle mesure sont-ils semblables ?
+Notez que le nombre de reads rapportés dans les deux fichiers est toujours identique. 
+C'est parce que si un read R1 ou R2 ne réussit pas à passer le "filtre de chasteté" Illumina, son partenaire est automatiquement exclu lui aussi.
 
 ### a. Basic stats
 
@@ -35,6 +39,8 @@ N : est le nombre de reads (utilisez FastQC)
 
 ### b. Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. The background of the graph divides the y axis into very good quality calls (green), calls of reasonable quality (orange), and calls of poor quality (red). Looking at this plot will give you a good idea of how much trimming you will need
+
+* vos reads sont ils de bonne qualité sur toute la longueur ?
 
 ### c. Per Sequence Quality Score
 This check calculates the average quality for each read (over all bases), and then reports the frequency distribution for the mean qualities in your sample. The x-axis is the range of possible Phred scale quality scores (1-40), and the y-axis is the number of sequences with that mean quality score. The per sequence quality score report allows you to see if a subset of your sequences have universally low quality values. It is often the case that a subset of sequences will have universally poor quality, often because they are poorly imaged (on the edge of the field of view etc).
@@ -60,7 +66,8 @@ A normal high-throughput library will contain a diverse set of sequences, with n
 
 ---
 Do the same for read 2 as we have for read 1. Open fastqc and analyse the read 2 file. Look at the various plots and metrics which are generated. How similar are they?
-Note that the number of reads reported in both files is identical. This is because if one read fails to pass the Illumina chastity filter, its partner is automatically excluded too.
+Note that the number of reads reported in both files is identical. 
+This is because if one read fails to pass the Illumina chastity filter, its partner is automatically excluded too.
 
 ## 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
