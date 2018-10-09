@@ -15,50 +15,54 @@ ouvrir le terminal et taper
 
 puis faire "enter"
 
-file > open sélectionner les fichiers fastq du dossier FASTQ_ref_Kp
+file > open 
 
-##### Basic stats
-* Assume a genome size of 6MB. Calculate the coverage based on this formula: C = LN / G
+sélectionner les fichiers fastq du dossier FASTQ_ref_Kp correspondant à votre souche
 
-C: Coverage
-G: is the haploid genome length in bp
-L: is the read length in bp (e.g. 2x100 paired-end = 200)
-N: is the number of reads sequenced
+
+### a. Basic stats
+
+* Question 1: Connaissant la taille du génome de K. pneumoniae. Calculez la couverture en fonction de cette formule : C = LN / G
+
+C : Couverture
+G : est la longueur du génome en pb
+L : est la longueur des reads en bp (par ex. 2x100 paired-end = 200) (utilisez FastQC)
+N : est le nombre de reads (utilisez FastQC)
 
 **Reportez ce calcul dans votre cahier de manip électronique**
 
-* What do you think of the GC% ?
+* Question 2: Que pensez-vous du GC% ?
 
-##### Per Base Sequence Quality
+### b. Per Base Sequence Quality
 Shows the ranges of quality values across the length of all sequences in the Fastq file. X-axis is position within a sequence/read, y-axis is the Phred scale quality score. It is common to see lower quality values towards the ends of reads. The background of the graph divides the y axis into very good quality calls (green), calls of reasonable quality (orange), and calls of poor quality (red). Looking at this plot will give you a good idea of how much trimming you will need
 
-##### Per Sequence Quality Score
+### c. Per Sequence Quality Score
 This check calculates the average quality for each read (over all bases), and then reports the frequency distribution for the mean qualities in your sample. The x-axis is the range of possible Phred scale quality scores (1-40), and the y-axis is the number of sequences with that mean quality score. The per sequence quality score report allows you to see if a subset of your sequences have universally low quality values. It is often the case that a subset of sequences will have universally poor quality, often because they are poorly imaged (on the edge of the field of view etc).
 
-##### Per Base Sequence Content
+### d. Per Base Sequence Content
 A plot of the percentage of each of the 4 bases (A,C,G,T) found at every position across all of the reads in your sample. The x-axis is position within a read; the y-axis is the percentage of reads with a particular base at that position; the colors indicate each different base.
 The purpose of this test is to check the randomness of your library (FastQC expects that the percentage of each base should be roughly equal across all positions). In a random library you would expect that there would be little to no difference between the different bases of a sequence run, so the lines in this plot should run parallel with each other.If you have non-random data, this is one of those tests that will fail, even though your data are fine. 
 
-##### Per Base GC Content
+### e. Per Base GC Content
 Per Base GC Content plots out the GC content of each base position in a file.
 In a random library you would expect that there would be little to no difference between the different bases of a sequence run, so the line in this plot should run horizontally across the graph. The overall GC content should reflect the GC content of the underlying genome.
 
-##### Per Sequence GC Content
+### f. Per Sequence GC Content
 This module measures the GC content across the whole length of each sequence in a file and compares it to a modelled normal distribution of GC content.
 In a normal random library you would expect to see a roughly normal distribution of GC content where the central peak corresponds to the overall GC content of the underlying genome. 
 
-##### Duplicate Sequences
+### g. Duplicate Sequences
 In a diverse library most sequences will occur only once in the final set. A low level of duplication may indicate a very high level of coverage of the target sequence, but a high level of duplication is more likely to indicate some kind of enrichment bias (eg PCR over amplification).
 To cut down on the amount of information in the final plot any sequences with more than 10 duplicates are placed into the 10 duplicates category - so it's not unusual to see a small rise in this final category. If you see a big rise in this final category then it means you have a large number of sequences with very high levels of duplication.
 
-##### Overrepresented Sequences
+### h. Overrepresented Sequences
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
 
 ---
 Do the same for read 2 as we have for read 1. Open fastqc and analyse the read 2 file. Look at the various plots and metrics which are generated. How similar are they?
 Note that the number of reads reported in both files is identical. This is because if one read fails to pass the Illumina chastity filter, its partner is automatically excluded too.
 
-#### 3. Quelles espèces ont été séquencées
+## 3. Quelles espèces ont été séquencées
 vérifier les reads avec Kraken
 
 **Pour se mettre dans le dossier de travail qui est sur le bureau:**
