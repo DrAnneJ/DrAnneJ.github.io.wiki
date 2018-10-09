@@ -19,7 +19,7 @@ avec default settings (k list: 21,41,61,81,99)
 
 
 ## 2. Evaluer l'assemblage
-**Quast sur l'assemblage megahit**
+### a. Quast sur l'assemblage megahit
 
 QUAST: QUality ASsessment Tool for Genome Assemblies
 Version: 4.6.3, 1f2766b
@@ -34,24 +34,34 @@ Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_conti
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_SA17_megahit '/home/anne/Bureau/FASTQ_ref_Kp/SA17_megahit/final.contigs.fa'`
 
-**Quast sur l'assemblage publié**
+**Copier les resultats du fichier report.txt pour l'assemblage megahit dans un tableur Calc.**
+
+### b. Quast sur l'assemblage publié
 
 Total DNA was extracted by the phenol-chloroform method. Libraries were constructed using Nextera technology and sequenced on an Illumina’s HiSeq-2000 using a 2 x 100 nucleotides (nt) paired-end strategy. All reads were processed to remove low quality or artefactual nucleotides, using sequentially sickle (github.com/najoshi/sickle), AlienTrimmer (1), and fqDuplicate (ftp.pasteur.fr/pub/gensoft/projects/fqtools). Read pairs were assembled using clc_novo_assemble (www.clcbio.com/products/clc-genomics-workbench) with a minimum contig size of 500 nt.
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp/bigsdb_assemblies'`
 
+**A la place de * mettez le nom de votre souche !**
+
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_bigsdb *.fas`
 
-**Quast sur l'assemblage spades**
+**Copier les resultats du fichier report.txt pour l'assemblage clc dans un tableur Calc.**
+
+### c. Quast sur l'assemblage spades
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp/spades_assemblies'`
 
+**A la place de * mettez le nom de votre souche !**
+
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_spades *.fasta`
 
-**Comparer dans un tableau les résultats**
+**Copier les resultats du fichier report.txt pour l'assemblage spades dans un tableur Calc.**
 
-Regarder le nombre de contigs et la longueur totale
-Quels sont les meilleurs assemblages ?
+### d. Comparer dans un tableau les résultats
+
+**Regarder le nombre de contigs et la longueur totale**
+**Quels sont les meilleurs assemblages ?**
 
 Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsampling' pour gagner du temps et on a trimmé différement on ne peut donc pas obtenir les exactement les mêmes assemblages)
 
