@@ -94,17 +94,7 @@ ins  | Insertion | ATT => AGTT
 del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
-### b. L'utilisation des SNPs communs pour la phylogénie avec snippy
-
-In order to compare the identified SNPs with each other we need to know if a certain position exists in all isolates = "core sites".  A "core site" is a genomic position that is present in _all_ the samples.  A core site can
-have the same nucleotide in every sample ("monomorphic") or some samples can be different ("polymorphic" or "variant").  
-
-**If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination).**
-
-SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in all isolates and in the reference.
-For the phylogeny we ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
-
-### c. Mise en pratique de snippy
+### b. Mise en pratique de snippy
 
 `cd '/home/anne/Bureau/FASTQ_trim'`
 
@@ -140,7 +130,7 @@ MAGE_plasm_MGH78578.fa
 **Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
 * a set of Snippy folders which used the same `--ref` sequence.
 
-**Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_MGH78578.gbk
+**Copiez seulement la ligne correspondant à votre souche /!\ contre la référence MAGE_plasm_MGH78578.gbk**
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -150,7 +140,7 @@ MAGE_plasm_MGH78578.fa
 
 `snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
-* **Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_NTUHK2044.gbk
+**Copiez seulement la ligne correspondant à votre souche /!\ contre la référence MAGE_plasm_NTUHK2044.gbk**
 
 `snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -168,15 +158,25 @@ Rq: Chacun lance snippy pour sa souche (SA17 ou KpS13 ou BJ-CH1)
 **The snps.txt file in the SNIPPY output contains summary information -> open it !**
 **Open the snps.tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
 
-## 4. Utiliser les SNPs pour la phylogénie
+## 4. Utiliser snippy pour faire une phylogénie basée sur les SNPs communs
 
-**Lancer la recherche des core SNPs pour la 1ere ref avec snippy-core:**
+In order to compare the identified SNPs with each other we need to know if a certain position exists in all isolates = "core sites".  A "core site" is a genomic position that is present in _all_ the samples.  A core site can
+have the same nucleotide in every sample ("monomorphic") or some samples can be different ("polymorphic" or "variant").  
+
+**If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination).**
+
+SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in all isolates and in the reference.
+For the phylogeny we ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
+
+### a. Lancer la recherche des core SNPs pour la ref MGH avec snippy-core:
 
 The ‘–aformat’ argument determines the alignment output format. We need a phylip format as input our next tool (phyml)
 
 `snippy-core --aformat=phylip --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH snippy_NTUHKvsMGH`
 
-**Lancer le calcul d'un arbre à partir de l'alignement des core SNPs avec phyml:**
+### b. Lancer le calcul d'un arbre à partir de l'alignement des core SNPs avec phyml:
+
+`cd '/home/anne/Bureau/RESULTS/snippy_results/core_vsMGH'` 
 
 `phyml -i 'core_vsMGH.aln'`
 
@@ -184,9 +184,11 @@ Compute fast branch supports on the most likely tree
 Printing the most likely tree in file 'core_vsMGH.aln_phyml_tree.txt'
 Ouvrir le fichier tree.txt: the tree is written in a bracket annotation, the Newick format. In order to make sense of it we can better view this in a tree viewer.
 
+### c. Visualiser l'arbre 
+
 Open Dendroscope (icon on the desktop), go to File>Open and choose core_vsMGH.aln_phyml_tree.txt
 
-**Lancer la recherche des core SNPs pour la 2eme ref avec snippy-core:**
+### d. Lancer la recherche des core SNPs pour la ref NTUHK
 
 `snippy-core --aformat=phylip --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK snippy_MGHvsNTUHK`
 
@@ -194,12 +196,12 @@ Open Dendroscope (icon on the desktop), go to File>Open and choose core_vsMGH.al
 
 Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
 
-Rq: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...
+**Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
--> les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent être assemblés et annotés (en général phages et plasmides)
+Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent être assemblés et annotés (en général phages et plasmides)
 
 
-## 5. utiliser IGV pour visualier un mapping
+## 5. Utiliser IGV pour visualiser un mapping
 
 Snippy a généré 2 fichiers qui nous intéressent (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
 
@@ -267,5 +269,3 @@ Recap: SNP/Indel identification
 depth of coverage (at least 90% concordant)
 4. Very important mutations (i.e. ones relied upon in a paper) should be
 confirmed via PCR/Sanger sequencing.
-
-## 6. Evaluer une distance entre 2 génomes avec mash
