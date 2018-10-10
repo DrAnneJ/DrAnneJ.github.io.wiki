@@ -130,10 +130,17 @@ SA17_trim_R1.fq.gz
 
 SA17_trim_R2.fq.gz
 
+* on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité
+
+MAGE_plasm_NTUHK2044.fa
+
+MAGE_plasm_MGH78578.fa
+
+
 **Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
 * a set of Snippy folders which used the same `--ref` sequence.
 
-* **Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_MGH78578.gbk
+**Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_MGH78578.gbk
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
