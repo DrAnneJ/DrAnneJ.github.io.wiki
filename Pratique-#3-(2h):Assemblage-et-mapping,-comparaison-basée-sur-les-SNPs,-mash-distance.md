@@ -99,17 +99,18 @@ complex | Combination of snp/mnp | ATTC => GTTA
 In order to compare the identified SNPs with each other we need to know if a certain position exists in all isolates = "core sites".  A "core site" is a genomic position that is present in _all_ the samples.  A core site can
 have the same nucleotide in every sample ("monomorphic") or some samples can be different ("polymorphic" or "variant").  
 
-**If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination). **
+**If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination).**
 
 SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in all isolates and in the reference.
 For the phylogeny we ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
 
 ### c. Mise en pratique de snippy
+
 `cd '/home/anne/Bureau/FASTQ_trim'`
 
 **On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy**
 
-* ref:
+* Nous avons 2 génomes de ref:
 
 MAGE_plasm_MGH78578.gbk
 
@@ -129,11 +130,10 @@ SA17_trim_R1.fq.gz
 
 SA17_trim_R2.fq.gz
 
-**Pour faire la phylogénie vous avez besoin des dossiers snippy qui ont été générés en utilisant la même référence **
+**Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
 * a set of Snippy folders which used the same `--ref` sequence.
 
-
-* **Copiez seulement la ligne correspondant à votre souche /!\\** contre ref MAGE_plasm_MGH78578.gbk
+* **Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_MGH78578.gbk
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -143,7 +143,7 @@ SA17_trim_R2.fq.gz
 
 `snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
-* **Copiez seulement la ligne correspondant à votre souche /!\\** contre ref MAGE_plasm_NTUHK2044.gbk
+* **Copiez seulement la ligne correspondant à votre souche /!\\** contre la référence MAGE_plasm_NTUHK2044.gbk
 
 `snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -154,12 +154,12 @@ SA17_trim_R2.fq.gz
 `snippy --outdir snippy_MGHvsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --ctgs MAGE_plasm_MGH78578.fa`
 
 Rq: Chacun lance snippy pour sa souche (SA17 ou KpS13 ou BJ-CH1)
-ensuite aller dans le folder avec les résultats pour toutes les souches:
+**ensuite aller dans le folder avec les résultats pour toutes les souches:**
 
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
 
-**The .txt file in the SNIPPY output contains summary information -> open it !**
-**Open the .tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
+**The snps.txt file in the SNIPPY output contains summary information -> open it !**
+**Open the snps.tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
 
 ## 4. Utiliser les SNPs pour la phylogénie
 
