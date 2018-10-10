@@ -18,7 +18,7 @@ avec default settings (k list: 21,41,61,81,99)
 **Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies**
 
 
-## 2. Evaluer l'assemblage
+## 2. Evaluer la qualité des assemblages
 ### a. Quast sur l'assemblage megahit
 
 QUAST: QUality ASsessment Tool for Genome Assemblies
@@ -67,6 +67,33 @@ Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsa
 
 ## 3. Mapping avec snippy
 
+### a. L'identification des SNPs avec snippy ("SNPs Calling")
+
+#### Pour identifier les SNPs avec snippy il faut les fichiers suivants "Input Files":
+
+* a reference genome in FASTA or GENBANK format (can be in multiple contigs)
+* sequence read file(s) in FASTQ or FASTA format (can be .gz compressed) format
+* a folder to put the results in
+
+#### Snippy va générer les fichiers suivants "Output Files":
+
+Extension | Description
+----------|--------------
+.tab | A simple [tab-separated](http://en.wikipedia.org/wiki/Tab-separated_values) summary of all the variants
+.vcf | The final annotated variants in [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) format
+.bam | The alignments in [BAM](http://en.wikipedia.org/wiki/SAMtools) format. Includes unmapped, multimapping reads. Excludes duplicates.
+.bam.bai | Index for the .bam file
+
+**Les différents types de variant sont:**
+
+Type | Name | Example
+-----|------|-------------
+snp  | Single Nucleotide Polymorphism |  A => T
+mnp  | Multiple Nuclotide Polymorphism | GC => AT
+ins  | Insertion | ATT => AGTT
+del  | Deletion | ACGG => ACG
+complex | Combination of snp/mnp | ATTC => GTTA
+
 `cd '/home/anne/Bureau/FASTQ_trim'`
 
 **On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy**
@@ -91,35 +118,6 @@ SA17_trim_R1.fq.gz
 
 SA17_trim_R2.fq.gz
 
-# "Calling SNPs" avec snippy
-
-## Input Requirements
-* a reference genome in FASTA or GENBANK format (can be in multiple contigs)
-* sequence read file(s) in FASTQ or FASTA format (can be .gz compressed) format
-* a folder to put the results in
-
-## Output Files
-
-Extension | Description
-----------|--------------
-.tab | A simple [tab-separated](http://en.wikipedia.org/wiki/Tab-separated_values) summary of all the variants
-.vcf | The final annotated variants in [VCF](http://en.wikipedia.org/wiki/Variant_Call_Format) format
-.bam | The alignments in [BAM](http://en.wikipedia.org/wiki/SAMtools) format. Includes unmapped, multimapping reads. Excludes duplicates.
-.bam.bai | Index for the .bam file
-
-**The .txt file in the SNIPPY output contains summary information -> open it !**
-**Open the .tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
-
-## Variant Types
-
-Type | Name | Example
------|------|-------------
-snp  | Single Nucleotide Polymorphism |  A => T
-mnp  | Multiple Nuclotide Polymorphism | GC => AT
-ins  | Insertion | ATT => AGTT
-del  | Deletion | ACGG => ACG
-complex | Combination of snp/mnp | ATTC => GTTA
-
 # Core SNP phylogeny
 
 In order to compare the identified SNPs with each other we need to know if a certain position exists in all isolates = "core sites".  A "core site" is a genomic position that is present in _all_ the samples.  A core site can
@@ -129,7 +127,7 @@ SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in
 We ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
 If you call SNPs for multiple isolates from the same reference, you can produce an alignment of "core SNPs" which can be used to build a high-resolution phylogeny (ignoring possible recombination). 
 
-## Input Requirements
+**Pour faire la phylogénie vous avez besoin des dossiers snippy qui ont été générés en utilisant la même référence **
 * a set of Snippy folders which used the same `--ref` sequence.
 
 
@@ -157,6 +155,9 @@ Rq: Chacun lance snippy pour sa souche (SA17 ou KpS13 ou BJ-CH1)
 ensuite aller dans le folder avec les résultats pour toutes les souches:
 
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
+
+**The .txt file in the SNIPPY output contains summary information -> open it !**
+**Open the .tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
 
 ## 4. Utiliser les SNPs pour la phylogénie
 
