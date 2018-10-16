@@ -98,7 +98,7 @@ complex | Combination of snp/mnp | ATTC => GTTA
 
 `cd '/home/anne/Bureau/FASTQ_trim'`
 
-**On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy**
+#### i. On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy
 
 * Nous avons 2 génomes de ref:
 
@@ -130,7 +130,8 @@ MAGE_plasm_MGH78578.fa
 **Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
 * a set of Snippy folders which used the same `--ref` sequence.
 
-**Copiez seulement la ligne correspondant à votre souche /!\ contre la référence MAGE_plasm_MGH78578.gbk**
+#### ii. contre la référence MAGE_plasm_MGH78578.gbk 
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -140,7 +141,8 @@ MAGE_plasm_MGH78578.fa
 
 `snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
-**Copiez seulement la ligne correspondant à votre souche /!\ contre la référence MAGE_plasm_NTUHK2044.gbk**
+#### iii. contre la référence MAGE_plasm_NTUHK2044.gbk
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
@@ -150,8 +152,7 @@ MAGE_plasm_MGH78578.fa
 
 `snippy --outdir snippy_MGHvsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --ctgs MAGE_plasm_MGH78578.fa`
 
-Rq: Chacun lance snippy pour sa souche (SA17 ou KpS13 ou BJ-CH1)
-**ensuite aller dans le folder avec les résultats pour toutes les souches:**
+#### iv. Aller dans le folder avec les résultats pour toutes les souches:
 
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
 
