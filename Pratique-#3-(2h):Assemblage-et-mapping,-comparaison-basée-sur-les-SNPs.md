@@ -157,6 +157,7 @@ MAGE_plasm_MGH78578.fa
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
 
 **The snps.txt file in the SNIPPY output contains summary information -> open it !**
+
 **Open the snps.tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
 
 ## 4. Utiliser snippy pour faire une phylogénie basée sur les SNPs communs
@@ -172,8 +173,11 @@ For the phylogeny we ignore the complications of "ins", "del" variant types, and
 ### a. Lancer la recherche des core SNPs pour la ref MGH avec snippy-core:
 
 The ‘–aformat’ argument determines the alignment output format. We need a phylip format as input our next tool (phyml)
+Rq: PHYLogeny Inference Package (PHYLIP) is a free computational phylogenetics package of programs
 
 `snippy-core --aformat=phylip --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH snippy_NTUHKvsMGH`
+
+Ouvrez le fichier .aln et le fichier .full.aln -> quelle est la différence ?
 
 ### b. Lancer le calcul d'un arbre à partir de l'alignement des core SNPs avec phyml:
 
@@ -189,6 +193,8 @@ Ouvrir le fichier tree.txt: the tree is written in a bracket annotation, the New
 
 Open Dendroscope (icon on the desktop), go to File>Open and choose core_vsMGH.aln_phyml_tree.txt
 
+Il y a de nombreuses options pour modifier l'aspect de l'arbre.
+
 ### d. Lancer la recherche des core SNPs pour la ref NTUHK
 
 `snippy-core --aformat=phylip --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK snippy_MGHvsNTUHK`
@@ -199,12 +205,12 @@ Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
 
 **Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
-Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent être assemblés et annotés (en général phages et plasmides)
+Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent aussi être assemblés et annotés (en général phages et plasmides)
 
 
 ## 5. Utiliser IGV pour visualiser un mapping
 
-Snippy a généré 2 fichiers qui nous intéressent (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
+Snippy a généré 2 fichiers de mapping que nous allons explorer (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
 
 `cd '/home/anne/Bureau/IGV_2.4.10'`
 `bash igv.sh`
@@ -212,7 +218,7 @@ Snippy a généré 2 fichiers qui nous intéressent (leur nom doit être identiq
 
 1- fasta file
 the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
-Genomes > Load Genome from File or Genomes > Load Genome from URL
+Genomes > Load Genome from File
 
 /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.fa
 
