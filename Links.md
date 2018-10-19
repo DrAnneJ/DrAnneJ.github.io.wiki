@@ -4,15 +4,22 @@ And don’t forget, google is your friend!! Ask google before you induce a bioin
 #### Genoscope
 http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
 #### fastqc
+https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
+
 #### kraken
 https://ccb.jhu.edu/software/kraken/
+
 https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
 #### trimmomatic
+http://www.usadellab.org/cms/?page=trimmomatic
 #### megahit
+https://github.com/voutcn/megahit
 
-#### spades
+#### spades and quast
+http://cab.spbu.ru/our-software/
 
 #### snippy
+https://github.com/tseemann/snippy
 
 #### phyml
 
@@ -23,11 +30,13 @@ https://genomebiology.biomedcentral.com/articles/10.1186/gb-2014-15-3-r46
 #### mash
 
 #### PROKKA
+https://github.com/tseemann/prokka
 
 #### mlst
+https://github.com/tseemann/mlst
 
 #### Abricate
-
+https://github.com/tseemann/abricate
 
 ## comprendre unix et les commandes
 
