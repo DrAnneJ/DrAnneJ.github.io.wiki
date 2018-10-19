@@ -13,6 +13,36 @@ artemis/art
 
 `$(SNIPPY) --cpus $(CPUS) --force --outdir KpS13/KpS13 --ref /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gbk --R1 KpS13/R1.fq.gz --R2 KpS13/R2.fq.gz`
 
+Updating the database
+
+The mlst software comes bundled with the traditional MLST databases; namely those schemes with less than 10 genes. I strive to make regular releases with updated databases, but if this is not frequent enough you can update the databases yourself using some tools included in the scripts folder as follows:
+
+# Figure out where mlst is installed
+% which mlst
+/home/user/sw/mlst
+
+# Go into the scripts folder (you need to have write access!)
+% cd /home/user/sw/mlst/scripts
+
+# Run the downloader script (you need 'wget' installed)
+% ./mlst-download_pub_mlst | bash
+
+# Check it downloaded everything ok
+% find pubmlst | less
+
+# Save the old database folder
+% mv ../db/pubmlst ../db/pubmlst.old
+
+# Put the new folder there
+% mv ./pubmlst ../db/
+
+# Regenerate the BLAST database
+% ./mlst-make_blast_db
+
+# Check schemes are installed
+% ../bin/mlst --list
+
+
 #### Resistance
 À lire sur Kp
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
