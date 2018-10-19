@@ -28,6 +28,7 @@ https://github.com/tseemann/snippy
 #### IGV
 
 #### mash
+https://mash.readthedocs.io/en/latest/index.html
 
 #### PROKKA
 https://github.com/tseemann/prokka
