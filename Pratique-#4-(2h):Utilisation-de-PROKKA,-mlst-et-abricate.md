@@ -12,3 +12,7 @@ artemis/art
 
 
 `$(SNIPPY) --cpus $(CPUS) --force --outdir KpS13/KpS13 --ref /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gbk --R1 KpS13/R1.fq.gz --R2 KpS13/R2.fq.gz`
+
+#### Resistance
+À lire sur Kp
+Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
