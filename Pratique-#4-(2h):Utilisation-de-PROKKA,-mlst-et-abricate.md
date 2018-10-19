@@ -16,3 +16,27 @@ artemis/art
 #### Resistance
 À lire sur Kp
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
+
+Databases
+
+ABRicate comes with some pre-downloaded databases:
+
+    Resfinder
+    ARG-ANNOT
+    CARD
+    NCBI Bacterial Antimicrobial Resistance Reference Gene Database
+    EcOH
+    PlasmidFinder
+    VFDB
+    Ecoli_VF
+
+You can check what you have installed with the --list command. This lists the available databases in TSV (or CSV with --csv)
+
+Updating the databases
+
+# force download of latest version
+% abricate-get_db --db resfinder --force
+
+# re-use existing download and just regenerate the database
+% abricate-get_db --db resfinder
+
