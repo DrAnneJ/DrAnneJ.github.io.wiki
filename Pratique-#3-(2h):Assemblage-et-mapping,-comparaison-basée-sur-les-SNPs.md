@@ -252,10 +252,10 @@ To obtain the sequence you can right click and select ‘Copy reference subseque
 
 `https://blast.ncbi.nlm.nih.gov/Blast.cgi`
 
-ex: KPN_03168, KPN_03401 (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
-T6SS, pili
+ex: KPN_01428, KPN_03404 (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
+phage, pili
 
-Aller sur MAGE et explorer ces gènes
+Aller sur MAGE et explorer ces gènes en tapant le numero du gène dans VIEW puis enter
 
 ### 5- Identify SNPs manually
 
