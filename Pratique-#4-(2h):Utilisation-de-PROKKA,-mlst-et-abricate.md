@@ -28,9 +28,7 @@ Les databases d'allèles ont été téléchargés au préalable ainsi que les pr
 
 `mlst --scheme kpneumoniae nom_de_votre_assemblage.fa > mlst_nom_de_votre_souche.txt`
 
-mlst --scheme kpneumoniae *.fa > mlst.txt
-
-Quel est le ST de votre souche ?
+Quel est le ST de votre souche ? reportez le dans votre compte-rendu
 
 ## 4. Identifier les gènes de résistance sur les assemblages
 Une des databases les plus utilisées est resFinder
@@ -40,6 +38,9 @@ Une des databases les plus utilisées est resFinder
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
 
 abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt
+
+Quels sont les gènes de résistance de votre souche ? reportez le dans votre compte-rendu en interprétant à quels antibiotiques pensez vous que la souche va résister
+
 
 ## Output
 
