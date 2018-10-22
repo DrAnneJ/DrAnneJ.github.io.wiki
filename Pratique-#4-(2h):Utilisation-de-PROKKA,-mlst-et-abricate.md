@@ -20,66 +20,50 @@ File > Open file manager
 
 uploader le fichier .gff généré par PROKKA
 
-## 3. Déterminer le mlst sur les assemblages
+click droit: "show product" et "show gene name"
 
-`mlst --scheme kpneumoniae nom_de_votre_assemblage.fa`
+## 3. Déterminer le mlst sur les assemblages
+Les databases d'allèles ont été téléchargés au préalable ainsi que les profils avec leur correspondance en terme de ST 
+(en général le profil: 1 1 1 1 1 1 1 correspond à un ST1)
+
+`mlst --scheme kpneumoniae nom_de_votre_assemblage.fa > mlst_nom_de_votre_souche.txt`
+
+mlst --scheme kpneumoniae *.fa > mlst.txt
+
+Quel est le ST de votre souche ?
 
 ## 4. Identifier les gènes de résistance sur les assemblages
-
-Updating the database
-
-The mlst software comes bundled with the traditional MLST databases; namely those schemes with less than 10 genes. I strive to make regular releases with updated databases, but if this is not frequent enough you can update the databases yourself using some tools included in the scripts folder as follows:
-
-# Figure out where mlst is installed
-% which mlst
-/home/user/sw/mlst
-
-# Go into the scripts folder (you need to have write access!)
-% cd /home/user/sw/mlst/scripts
-
-# Run the downloader script (you need 'wget' installed)
-% ./mlst-download_pub_mlst | bash
-
-# Check it downloaded everything ok
-% find pubmlst | less
-
-# Save the old database folder
-% mv ../db/pubmlst ../db/pubmlst.old
-
-# Put the new folder there
-% mv ./pubmlst ../db/
-
-# Regenerate the BLAST database
-% ./mlst-make_blast_db
-
-# Check schemes are installed
-% ../bin/mlst --list
-
+Une des databases les plus utilisées est resFinder
 
 #### Resistance
 À lire sur Kp
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
 
-Databases
+abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt
 
-ABRicate comes with some pre-downloaded databases:
+## Output
 
-    Resfinder
-    ARG-ANNOT
-    CARD
-    NCBI Bacterial Antimicrobial Resistance Reference Gene Database
-    EcOH
-    PlasmidFinder
-    VFDB
-    Ecoli_VF
+Abricate produces a tap-separated output file with the following columns:
 
-You can check what you have installed with the --list command. This lists the available databases in TSV (or CSV with --csv)
+Column | Example | Description
+-------|---------|------------
+FILE | Ecoli.fna | The filename this hit came from
+SEQUENCE | contig000324 | The sequence in the filename
+START | 23423 | Start coordinate in the sequence
+END | 24117 | End coordinate
+GENE | tet(M) | AMR gene name
+COVERAGE | 1-1920/1920 | What proportion of the gene is in our sequence
+COVERAGE_MAP | =============== | A visual represenation
+GAPS | 1/4 | Openings / gaps in subject and query - possible psuedogene?
+%COVERAGE | 100.00% | Proportion of gene covered 
+%IDENTITY | 99.95% | Proportion of exact nucleotide matches
+DATABASE | card | The database this sequence comes from
+ACCESSION | NC_009632:49744-50476 | The genomic source of the sequence
+PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if available)
 
-Updating the databases
+## Caveats
 
-# force download of latest version
-% abricate-get_db --db resfinder --force
-
-# re-use existing download and just regenerate the database
-% abricate-get_db --db resfinder
-
+* Does not find mutational resistance, only acquired genes.
+* Gap reporting incomplete
+* Sometimes two heavily overlapping genes will be reported for the same locus
+* Possible coverage calculation issues
