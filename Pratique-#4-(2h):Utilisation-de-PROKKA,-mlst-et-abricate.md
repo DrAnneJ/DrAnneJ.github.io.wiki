@@ -64,6 +64,5 @@ PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if av
 ## Caveats
 
 * Does not find mutational resistance, only acquired genes.
-* Gap reporting incomplete
 * Sometimes two heavily overlapping genes will be reported for the same locus
-* Possible coverage calculation issues
+* use uptodate databases !
