@@ -41,7 +41,7 @@ abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt
 
 Quels sont les gènes de résistance de votre souche ? reportez le dans votre compte-rendu en interprétant à quels antibiotiques pensez vous que la souche va résister
 
-
+(voir la liste)
 
 ## Output
 
@@ -68,3 +68,5 @@ PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if av
 * Does not find mutational resistance, only acquired genes.
 * Sometimes two heavily overlapping genes will be reported for the same locus
 * use uptodate databases !
+
+![Liste des gènes de résistance](https://github.com/DrAnneJ/Articles_upload/blob/master/list_gene_res.png)
