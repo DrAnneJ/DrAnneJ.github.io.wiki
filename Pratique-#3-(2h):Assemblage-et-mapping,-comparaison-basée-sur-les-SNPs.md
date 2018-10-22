@@ -214,7 +214,7 @@ Snippy a généré 2 fichiers de mapping que nous allons explorer (leur nom doit
 
 **Ouvrir TABLET en cliquant sur l’icône (boule rouge)**
 
-1- fasta assembly file
+### 1- fasta assembly file
 the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
 "Open Assembly" from the Ribbon Bar
 
@@ -224,7 +224,7 @@ The Reference/consensus file refers to reference data (.fasta)
 /home/anne/Bureau/Tablet_files/BJ1vsMGH_snps.bam
 /home/anne/Bureau/Tablet_files/MGHref.fasta
 
-2- GFF3 file
+### 2- GFF3 file
 if you have the gene annotation file, it can be loaded 
 
 /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff
@@ -233,7 +233,7 @@ Select Import Features from the Ribbon Bar to import a GFF3 formatted file conta
 
 Once a feature file has been loaded, the Features Browser tab will become active whenever a contig is selected that contains features.
 
-3- Faire des réglages
+### 3- Faire des réglages
 Faire un click droit au niveau de la fenêtre CIGAR -> select visible tracks -> décocher CIGAR et cocher CDS
 Read packing -> padded (paired end)
 
@@ -243,11 +243,10 @@ Right click on the main area and select "collapsed" and "view as pairs"
 
 This view allows you to understand how paired-reads work !!
 
-4- chercher des régions non couvertes (= régions variables entre les génomes)
+### 4- Chercher des régions non couvertes
 
-Tasks
 * Chercher des régions non couvertes (= régions variables entre les génomes)
-Quelles sont les fonctions de ces régions variables ?
+* Quelles sont les fonctions de ces régions variables ?
 
 To obtain the sequence you can right click and select ‘Copy reference subsequence to clipboard’ then blastn on:
 
@@ -258,16 +257,17 @@ T6SS, pili
 
 Aller sur MAGE et explorer ces gènes
 
-* Identify SNPs and Indels manually
+### 5- Identify SNPs manually
 
 Passer à Colour shemes "nucleotides"
 Jouer sur le Zoom et sur Variants pour mieux les visualisezr
 
-Can you find any SNPs? Which genes (if any) are they in? How reliable do they look? (Hint – look at the number of reads mapping, their orientation - which strand they are on and how good the base- calls are).
+* Can you find any interesting SNPs? Which genes (if any) are they in? How reliable do they look? 
+(Hint – look at the number of reads mapping, their orientation - which strand they are on and how good the base- calls are).
 
 * Identify errors: Note that sequencing errors in Illumina data are quite common. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
 
-Recap: SNP/Indel identification
+**Recap: SNP/Indel identification**
 1. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
 2. Genuine SNPs/Indels should be present on both strands (arrows in two different directions)
 3. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
