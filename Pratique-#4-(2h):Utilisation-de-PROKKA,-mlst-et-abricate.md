@@ -42,6 +42,7 @@ abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt
 Quels sont les gènes de résistance de votre souche ? reportez le dans votre compte-rendu en interprétant à quels antibiotiques pensez vous que la souche va résister
 
 
+
 ## Output
 
 Abricate produces a tap-separated output file with the following columns:
