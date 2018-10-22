@@ -208,34 +208,36 @@ Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
 Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent aussi être assemblés et annotés (en général phages et plasmides)
 
 
-## 5. Utiliser IGV pour visualiser un mapping
+## 5. Utiliser TABLET pour visualiser un mapping
 
 Snippy a généré 2 fichiers de mapping que nous allons explorer (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
 
-`cd '/home/anne/Bureau/IGV_2.4.10'`
-`bash igv.sh`
-(attendre un peu)
+**Ouvrir TABLET en cliquant sur l’icône (boule rouge)**
 
-1- fasta file
+1- fasta assembly file
 the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
-Genomes > Load Genome from File
+"Open Assembly" from the Ribbon Bar
 
-/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.fa
+The Primary assembly file refers to the main file containing your alignment data (.bam) 
+The Reference/consensus file refers to reference data (.fasta)
 
-/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_NTUHK2044.fa
+/home/anne/Bureau/Tablet_files/BJ1vsMGH_snps.bam
+/home/anne/Bureau/Tablet_files/MGHref.fasta
 
-2- gff file
-if you have the gene annotation file, it can be loaded like any other data file via
-Files > Load from File
+2- GFF3 file
+if you have the gene annotation file, it can be loaded 
 
 /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff
 
-/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_NTUHK2044.gff 
+Select Import Features from the Ribbon Bar to import a GFF3 formatted file containing additional feature information that you want to associated with an assembly.
 
-3- bam file
-Load the alignment file. Note that IGV requires the .bai index file to also be in the directory of the .bam with the same name.
+Once a feature file has been loaded, the Features Browser tab will become active whenever a contig is selected that contains features.
 
-File > Load From File
+3- Faire des réglages
+Faire un click droit au niveau de la fenêtre CIGAR -> select visible tracks -> décocher CIGAR et cocher CDS
+Read packing -> padded (paired end)
+
+Colour schemes -> choisir direction
 
 Right click on the main area and select "collapsed" and "view as pairs"
 
