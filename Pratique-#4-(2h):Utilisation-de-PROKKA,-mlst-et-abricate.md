@@ -1,18 +1,28 @@
 ## 1. Annoter avec PROKKA
 
-`prokka --centre X --compliant --force --fast --locustag BJ-CH1 --prefix BJ-CH1 --outdir BJ-CH1/prokka --cpus $(CPUS) $^`
+**Annoter votre assemblage en modifiant comme il faut la commande suivante:**
+`prokka nom_de_votre_assemblage.fa --locustag abbreviation_du_nom_de_votre_souche --prefix nom_de_votre_souche --outdir nom_de_votre_souche_prokka`
 
+Exemples:
+`prokka BJ-CH1_megahit_contigs.fa --locustag BJ-CH1 --prefix BJ-CH1 --outdir PROKKA_BJ-CH1_megahit`
+
+`prokka KpS13_megahit_contigs.fa --locustag KpS13 --prefix KpS13 --outdir PROKKA_KpS13_megahit`
+
+`prokka SA17_megahit_contigs.fa --locustag SA17 --prefix SA17 --outdir PROKKA_SA17_megahit`
 
 ## 2. Visualiser un génome annoté avec ARTEMIS
 
 `bash '/home/anne/artemis/art'`
 
-#### 7. Déterminer le mlst sur les assemblages
+File > Open file manager
 
-`mlst --scheme kpneumoniae $^ > $@`
+uploader le fichier .gff généré par PROKKA
 
+## 3. Déterminer le mlst sur les assemblages
 
-`$(SNIPPY) --cpus $(CPUS) --force --outdir KpS13/KpS13 --ref /home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gbk --R1 KpS13/R1.fq.gz --R2 KpS13/R2.fq.gz`
+`mlst --scheme kpneumoniae nom_de_votre_assemblage.fa`
+
+## 4. Identifier les gènes de résistance sur les assemblages
 
 Updating the database
 
