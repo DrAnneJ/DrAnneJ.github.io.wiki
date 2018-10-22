@@ -245,36 +245,32 @@ This view allows you to understand how paired-reads work !!
 
 4- chercher des régions non couvertes (= régions variables entre les génomes)
 
-you’ll need to create a TDF file which contains a coverage information across the genome. You can do this within IGV:
-
-Select Tools->Run igvtools:
-
-command: count
-Now load the BAM alignment file in the Input field and click Run:
-
-Once completed, you can load this TDF file as by:
-Select File -> Load from file...
-
-You should then see the extra coverage track which remains visible even after you zoom out.
-
-click droit: bar charts
-double cliquez sur les zones non couvertes pour zoomer
-
 Tasks
-* Manually identify a region without any reads mapping
-To obtain the sequence you can right click and select ‘Copy sequence’ then blastn on https://blast.ncbi.nlm.nih.gov/Blast.cgi
+* Chercher des régions non couvertes (= régions variables entre les génomes)
+Quelles sont les fonctions de ces régions variables ?
+
+To obtain the sequence you can right click and select ‘Copy reference subsequence to clipboard’ then blastn on:
+
+`https://blast.ncbi.nlm.nih.gov/Blast.cgi`
+
+ex: KPN_03168, KPN_03401 (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
+T6SS, pili
+
+Aller sur MAGE et explorer ces gènes
 
 * Identify SNPs and Indels manually
-Can you find any SNPs? Which genes (if any) are they in? How reliable do they look? (Hint – look at the number of reads mapping, their orientation - which strand they are on and how bright the base- calls are).
-Zoom in to maximum magnification at the site of the SNP. Can you determine whether a SNP results in a synonymous (i.e. silent) or non-synonymous change in the amino acid?
-Well it is pretty conclusive we have coverage of about 60X either side of the deletion and nothing at all within. There are nice clean edges to the start and end of the deletion. We also have paired reads which span the deletion. This is exactly what you would expect if the two regions of coverage were actually joined together.
-* Identify errors: Note that sequencing errors in Illumina data are quite common (look at the odd bases showing up in the screen above. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
+
+Passer à Colour shemes "nucleotides"
+Jouer sur le Zoom et sur Variants pour mieux les visualisezr
+
+Can you find any SNPs? Which genes (if any) are they in? How reliable do they look? (Hint – look at the number of reads mapping, their orientation - which strand they are on and how good the base- calls are).
+
+* Identify errors: Note that sequencing errors in Illumina data are quite common. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
 
 Recap: SNP/Indel identification
-1. Only changes from the reference sequence are displayed in IGV
-2. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
-3. Genuine SNPs/Indels should be present on both strands (arrows in two different directions)
-4. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
+1. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
+2. Genuine SNPs/Indels should be present on both strands (arrows in two different directions)
+3. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
 depth of coverage (at least 90% concordant)
-4. Very important mutations (i.e. ones relied upon in a paper) should be
+5. Very important mutations (i.e. ones relied upon in a paper) should be
 confirmed via PCR/Sanger sequencing.
