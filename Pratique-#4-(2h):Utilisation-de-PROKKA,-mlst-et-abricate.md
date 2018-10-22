@@ -1,10 +1,11 @@
-#### Annoter
+## 1. Annoter avec PROKKA
 
 `prokka --centre X --compliant --force --fast --locustag BJ-CH1 --prefix BJ-CH1 --outdir BJ-CH1/prokka --cpus $(CPUS) $^`
 
 
-#### visualiser un génome annoté avec ARTEMIS
-artemis/art
+## 2. Visualiser un génome annoté avec ARTEMIS
+
+`bash '/home/anne/artemis/art'`
 
 #### 7. Déterminer le mlst sur les assemblages
 
