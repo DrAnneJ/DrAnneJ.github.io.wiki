@@ -1,9 +1,11 @@
 ## 1. Annoter avec PROKKA
 
 **Annoter votre assemblage en modifiant comme il faut la commande suivante:**
+
 `prokka nom_de_votre_assemblage.fa --locustag abbreviation_du_nom_de_votre_souche --prefix nom_de_votre_souche --outdir nom_de_votre_souche_prokka`
 
 Exemples:
+
 `prokka BJ-CH1_megahit_contigs.fa --locustag BJ-CH1 --prefix BJ-CH1 --outdir PROKKA_BJ-CH1_megahit`
 
 `prokka KpS13_megahit_contigs.fa --locustag KpS13 --prefix KpS13 --outdir PROKKA_KpS13_megahit`
