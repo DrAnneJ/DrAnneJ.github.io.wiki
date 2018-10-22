@@ -257,6 +257,8 @@ phage, pili
 
 Aller sur MAGE et explorer ces gènes en tapant le numero du gène dans VIEW puis enter
 
+Exercice: trouvez un gène présent dans la référence qui est absent dans votre mapping et donner sa fonction probable
+
 ### 5- Identify SNPs manually
 
 Passer à Colour shemes "nucleotides"
@@ -265,7 +267,11 @@ Jouer sur le Zoom et sur Variants pour mieux les visualisezr
 * Can you find any interesting SNPs? Which genes (if any) are they in? How reliable do they look? 
 (Hint – look at the number of reads mapping, their orientation - which strand they are on and how good the base- calls are).
 
+Exercice: trouvez un SNP de qualité et reporter sa position et le gène dans lequel il se trouve
+
 * Identify errors: Note that sequencing errors in Illumina data are quite common. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
+
+Exercice: trouvez un faux SNP (erreur de séquençage) et reporter sa position et le gène dans lequel il se trouve
 
 **Recap: SNP/Indel identification**
 1. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
