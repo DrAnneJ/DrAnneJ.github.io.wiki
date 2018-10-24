@@ -34,10 +34,11 @@ Quel est le ST de votre souche ? reportez le dans votre compte-rendu
 Une des databases les plus utilisées est resFinder
 
 #### Resistance
-À lire sur Kp
+
+À lire sur Kp:
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
 
-abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt
+`abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt`
 
 Quels sont les gènes de résistance de votre souche ? reportez le dans votre compte-rendu en interprétant à quels antibiotiques pensez vous que la souche va résister
 
@@ -70,3 +71,8 @@ PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if av
 * use uptodate databases !
 
 ![Liste des gènes de résistance](https://github.com/DrAnneJ/Articles_upload/blob/master/list_gene_res.png)
+
+## 5. Identifier les gènes de virulence sur les assemblages
+Une des databases les plus utilisées est VFDB
+
+Quels sont les gènes de virulence de votre souche ? reportez le dans votre compte-rendu en interprétant (bibliographie)
