@@ -40,6 +40,8 @@ Challenges and opportunities for whole-genome sequencing–based surveillance of
 
 `abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt`
 
+Rq: par défaut abricate cherche dans la database resfinder
+
 Quels sont les gènes de résistance de votre souche ? reportez le dans votre compte-rendu en interprétant à quels antibiotiques pensez vous que la souche va résister
 
 (voir la liste)
@@ -74,5 +76,7 @@ PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if av
 
 ## 5. Identifier les gènes de virulence sur les assemblages
 Une des databases les plus utilisées est VFDB
+
+`abricate --db vfdb nom_de_votre_assemblage.fa > abricate_vfdb_nom_de_votre_souche.txt`
 
 Quels sont les gènes de virulence de votre souche ? reportez le dans votre compte-rendu en interprétant (bibliographie)
