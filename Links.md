@@ -22,10 +22,13 @@ http://cab.spbu.ru/our-software/
 https://github.com/tseemann/snippy
 
 #### phyml
+http://www.atgc-montpellier.fr/phyml/
 
 #### dendroscope
+http://dendroscope.org/
 
 #### IGV
+http://software.broadinstitute.org/software/igv/
 
 #### mash
 https://mash.readthedocs.io/en/latest/index.html
@@ -65,7 +68,7 @@ https://bitsandbugs.org/2017/06/26/salmonella-genomic-epidemiology-exercise/
 https://bitsandbugs.org/2016/09/22/guideline-to-bioinformatics-tools/
 
 
-## IP workshop
+## Ressources des workshops de l'Institut Pasteur
 
 https://webext.pasteur.fr/tekaia/BCGA2017/BCGA2017_Prog.html
 
