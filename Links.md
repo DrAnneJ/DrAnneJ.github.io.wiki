@@ -45,6 +45,8 @@ http://crazyhottommy.blogspot.com/2013/06/a-very-good-introduction-of-ngs.html
 
 https://ngs.csr.uky.edu/sites/default/files/5_Class_1_Unix_Cheat_Sheet_final_0.pdf
 
+https://clemsonciti.github.io/genomics-workshop/aio/
+
 -----
 
 
