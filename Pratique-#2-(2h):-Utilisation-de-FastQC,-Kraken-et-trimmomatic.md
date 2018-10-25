@@ -1,4 +1,7 @@
 ## 1. Rappel pour l'utilisation du terminal
+* **Jamais d'espace ni de signes spéciaux (accents, ponctuations) dans les noms de dossiers ou de fichiers !!!!!**
+
+* **date en format ISO uniquement (2018-11-19)**
 
 * pour copier/coller dans le terminal: ctrl+shift+c/v
 
