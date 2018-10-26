@@ -95,8 +95,19 @@ del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
 ### b. Mise en pratique de snippy
+Il faut utiliser python 2.7 au lieu de 3.2:
 
-`cd '/home/anne/Bureau/FASTQ_trim'`
+`conda create -n py27 python=2.7 anaconda`
+
+puis:
+`source activate py27`
+
+puis:
+`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+
+ou en cas de problème:
+`cd '/Bureau/RESULTS/FASTQ_trim'`
+
 
 #### i. On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy
 
