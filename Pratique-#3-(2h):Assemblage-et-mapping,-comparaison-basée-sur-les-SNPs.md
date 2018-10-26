@@ -221,6 +221,8 @@ Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snip
 
 ---------------
 **A la fin sortez de l'environnement python 2.7:**
+
+
 `source deactivate`
 --------------
 
