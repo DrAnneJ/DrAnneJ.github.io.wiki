@@ -220,10 +220,11 @@ Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
 Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent aussi être assemblés et annotés (en général phages et plasmides)
 
 ---------------
-**A la fin sortez de l'environnement python 2.7:**
+**A la fin sortez de l'environnement python 2.7 en tapant la commande suivante dans le terminal:**
 
 
 `source deactivate`
+
 --------------
 
 ## 5. Utiliser TABLET pour visualiser un mapping
