@@ -163,6 +163,7 @@ MAGE_plasm_MGH78578.fa
 
 `snippy --outdir snippy_MGHvsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --ctgs MAGE_plasm_MGH78578.fa`
 
+
 #### iv. Aller dans le folder avec les résultats pour toutes les souches:
 
 `cd '/home/anne/Bureau/RESULTS/snippy_results'`
@@ -218,6 +219,10 @@ Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
 
 Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent aussi être assemblés et annotés (en général phages et plasmides)
 
+---------------
+**A la fin sortez de l'environnement python 2.7:**
+`source deactivate`
+--------------
 
 ## 5. Utiliser TABLET pour visualiser un mapping
 
