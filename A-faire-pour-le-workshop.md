@@ -8,7 +8,9 @@ Amener votre clé usb et mettez le fichier txt du ws
 https://github.com/DrAnneJ/DrAnneJ.github.io/wiki
 
 https://www.ncbi.nlm.nih.gov/genome
+
 https://www.ncbi.nlm.nih.gov/genome/815
+
 https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1
 
 https://www.ebi.ac.uk/ena
