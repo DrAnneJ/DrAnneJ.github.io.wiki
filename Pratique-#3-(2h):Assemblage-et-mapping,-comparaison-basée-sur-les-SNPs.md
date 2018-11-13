@@ -1,9 +1,9 @@
 ## 1. Assembler avec megahit
 
 megahit est un assembleur basé sur les graphs de Bruijn.
-Il est très rapide c'est pour cela que nous allons utiliser dans ce TP. Il faut quelques minutes pour réaliser un assemblage alors qu'il faut environ 1h avec spades sur un ordinateur de bureau.
+Il est très rapide c'est pour cela que nous allons l'utiliser dans ce TP. Il faut quelques minutes pour réaliser un assemblage alors qu'il faut environ 1h avec spades sur un ordinateur de bureau.
 
-Utiliser les reads nettoyés (_trim_R1.fq.gz et _trim_R2.fq.gz)
+Utiliser les reads nettoyés `(_trim_R1.fq.gz et _trim_R2.fq.gz)`
 
 avec default settings (k list: 21,41,61,81,99)
 
@@ -22,9 +22,11 @@ avec default settings (k list: 21,41,61,81,99)
 ### a. Quast sur l'assemblage megahit
 
 QUAST: QUality ASsessment Tool for Genome Assemblies
-Version: 4.6.3, 1f2766b
+Version: 4.6.3
 
-Usage: python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>
+Usage: 
+
+`python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>`
 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
@@ -42,7 +44,7 @@ Total DNA was extracted by the phenol-chloroform method. Libraries were construc
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp/bigsdb_assemblies'`
 
-**A la place de * mettez le nom de votre souche !**
+**A la place de * mettez le nom de votre souche ! ou glisser/déposer le fichier de l'assemblage**
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_bigsdb *.fas`
 
@@ -52,7 +54,7 @@ Total DNA was extracted by the phenol-chloroform method. Libraries were construc
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp/spades_assemblies'`
 
-**A la place de * mettez le nom de votre souche !**
+**A la place de * mettez le nom de votre souche ! ou glisser/déposer le fichier de l'assemblage**
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_spades *.fasta`
 
@@ -103,45 +105,43 @@ puis:
 `source activate py27`
 
 puis:
-`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
 
-ou en cas de problème:
-`cd '/Bureau/RESULTS/FASTQ_trim'`
+`cd '/home/anne/Bureau/RESULTS/FASTQ_trim'`
 
 
 #### i. On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy
 
 * Nous avons 2 génomes de ref:
 
-MAGE_plasm_MGH78578.gbk
+`MAGE_plasm_MGH78578.gbk`
 
-MAGE_plasm_NTUHK2044.gbk
+`MAGE_plasm_NTUHK2044.gbk`
 
 * reads trimmés
 
-BJ-CH1_trim_R1.fq.gz
+`BJ-CH1_trim_R1.fq.gz`
 
-BJ-CH1_trim_R2.fq.gz
+`BJ-CH1_trim_R2.fq.gz`
 
-KpS13_trim_R1.fq.gz
+`KpS13_trim_R1.fq.gz`
 
-KpS13_trim_R2.fq.gz
+`KpS13_trim_R2.fq.gz`
 
-SA17_trim_R1.fq.gz
+`SA17_trim_R1.fq.gz`
 
-SA17_trim_R2.fq.gz
+`SA17_trim_R2.fq.gz`
 
 * on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité
 
-MAGE_plasm_NTUHK2044.fa
+`MAGE_plasm_NTUHK2044.fa`
 
-MAGE_plasm_MGH78578.fa
+`MAGE_plasm_MGH78578.fa`
 
 
 **Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
 * a set of Snippy folders which used the same `--ref` sequence.
 
-#### ii. contre la référence MAGE_plasm_MGH78578.gbk 
+#### ii. contre la référence `MAGE_plasm_MGH78578.gbk` 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
@@ -152,7 +152,7 @@ MAGE_plasm_MGH78578.fa
 
 `snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
 
-#### iii. contre la référence MAGE_plasm_NTUHK2044.gbk
+#### iii. contre la référence `MAGE_plasm_NTUHK2044.gbk`
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
@@ -184,6 +184,8 @@ For the phylogeny we ignore the complications of "ins", "del" variant types, and
 
 ### a. Lancer la recherche des core SNPs pour la ref MGH avec snippy-core:
 
+`cd '/home/anne/Bureau/RESULTS/snippy_results'`
+
 The ‘–aformat’ argument determines the alignment output format. We need a phylip format as input our next tool (phyml)
 Rq: PHYLogeny Inference Package (PHYLIP) is a free computational phylogenetics package of programs
 
@@ -198,12 +200,12 @@ Ouvrez le fichier .aln et le fichier .full.aln -> quelle est la différence ?
 `phyml -i 'core_vsMGH.aln'`
 
 Compute fast branch supports on the most likely tree
-Printing the most likely tree in file 'core_vsMGH.aln_phyml_tree.txt'
+Printing the most likely tree in file `core_vsMGH.aln_phyml_tree.txt`
 Ouvrir le fichier tree.txt: the tree is written in a bracket annotation, the Newick format. In order to make sense of it we can better view this in a tree viewer.
 
 ### c. Visualiser l'arbre 
 
-Open Dendroscope (icon on the desktop), go to File>Open and choose core_vsMGH.aln_phyml_tree.txt
+Open Dendroscope (icon on the desktop), go to File>Open and choose `core_vsMGH.aln_phyml_tree.txt`
 
 Il y a de nombreuses options pour modifier l'aspect de l'arbre.
 
@@ -213,7 +215,7 @@ Il y a de nombreuses options pour modifier l'aspect de l'arbre.
 
 `phyml -i 'core_vsNTUHK.aln'`
 
-Open Dendroscope choose core_vsNTUHK.aln_phyml_tree.txt
+Open Dendroscope choose `core_vsNTUHK.aln_phyml_tree.txt`
 
 **Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
@@ -240,13 +242,13 @@ the .FASTA file for your reference genome sequence, it can be loaded by clicking
 The Primary assembly file refers to the main file containing your alignment data (.bam) 
 The Reference/consensus file refers to reference data (.fasta)
 
-/home/anne/Bureau/Tablet_files/BJ1vsMGH_snps.bam
-/home/anne/Bureau/Tablet_files/MGHref.fasta
+`/home/anne/Bureau/Tablet_files/BJ1vsMGH_snps.bam`
+`/home/anne/Bureau/Tablet_files/MGHref.fasta`
 
 ### 2- GFF3 file
 if you have the gene annotation file, it can be loaded 
 
-/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff
+`/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff`
 
 Select Import Features from the Ribbon Bar to import a GFF3 formatted file containing additional feature information that you want to associated with an assembly.
 
@@ -271,7 +273,7 @@ To obtain the sequence you can right click and select ‘Copy reference subseque
 
 `https://blast.ncbi.nlm.nih.gov/Blast.cgi`
 
-ex: KPN_01428, KPN_03404 (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
+ex: `KPN_01428`, `KPN_03404` (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
 phage, pili
 
 Aller sur MAGE et explorer ces gènes en tapant le numero du gène dans VIEW puis enter
@@ -293,9 +295,14 @@ Exercice: trouvez un SNP de qualité et reporter sa position et le gène dans le
 Exercice: trouvez un faux SNP (erreur de séquençage) et reporter sa position et le gène dans lequel il se trouve
 
 **Recap: SNP/Indel identification**
+
 1. Genuine SNPs/Indels should be present on both read 1 and read 2 (see pairs)
+
 2. Genuine SNPs/Indels should be present on both strands (arrows in two different directions)
+
 3. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
+
 depth of coverage (at least 90% concordant)
+
 5. Very important mutations (i.e. ones relied upon in a paper) should be
 confirmed via PCR/Sanger sequencing.
