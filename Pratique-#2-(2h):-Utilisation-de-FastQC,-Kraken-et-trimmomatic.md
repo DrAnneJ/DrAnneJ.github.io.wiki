@@ -129,9 +129,11 @@ La sortie de kraken-report est délimitée par des tabulations, avec une ligne p
 
 **Trimmomatic est un des logiciels de nettoyage les plus utilisés.**
 
-**Copiez seulement la ligne correspondant à votre souche /!\\**
+Allez dans le folder où se trouvent les reads à nettoyer:
 
 `cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+
+**Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
