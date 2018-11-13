@@ -1,5 +1,9 @@
 ## 1. Annoter avec PROKKA
 
+Allez dans le folder où se trouve votre assemblage:
+
+`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+
 **Annoter votre assemblage en modifiant comme il faut la commande suivante:**
 
 `prokka nom_de_votre_assemblage.fa --locustag abbreviation_du_nom_de_votre_souche --prefix nom_de_votre_souche --outdir nom_de_votre_souche_prokka`
