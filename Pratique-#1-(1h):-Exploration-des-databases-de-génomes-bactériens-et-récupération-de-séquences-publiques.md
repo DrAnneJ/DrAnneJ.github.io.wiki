@@ -105,6 +105,7 @@ b. choisir la souche de Kp que l'on veut télécharger
 "load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
 
 ce qui vous mène à cette adresse:
+
 [http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG](http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG)
 
 Klebsiella pneumoniae subsp. pneumoniae MGH 78578
@@ -128,6 +129,7 @@ Taper directement le nom de la bactérie qui vous intéresse dans la barre de re
 ex: MGH 78578
 
 ce qui vous mène à cette adresse:
+
 [https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1](https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1)
 
 
@@ -141,6 +143,7 @@ Taper directement le nom de la bactérie qui vous intéresse dans la barre de re
 ex: MGH 78578
 
 ce qui vous mène à cette adresse:
+
 [https://www.patricbrc.org/view/Genome/272620.9](https://www.patricbrc.org/view/Genome/272620.9)
 
 -------------------
@@ -157,7 +160,7 @@ ce qui vous mène à cette adresse:
 
 
 * Pour info les fichiers bruts **.fastq.gz** ont été downloadé à partir du site **EBI ENA**
-* Afin d'en réduire la taille 
+* Afin d'en réduire la taille de 1 Go à 200 Mo une partie des reads a été retirée
 
 -------------------
 -------------------
