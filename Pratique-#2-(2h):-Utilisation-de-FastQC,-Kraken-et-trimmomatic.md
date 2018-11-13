@@ -14,7 +14,16 @@
 ## 2. Analyser la qualité des reads bruts
 **Première étape préalable à toutes les analyses**
 
-ouvrir le terminal et taper 
+* On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
+
+`zcat path/to/fichier.fq.gz | head`
+
+ou
+
+`gunzip -c path/to/fichier.fq.gz | head`
+
+
+* Utilisation de fastqc: ouvrir le terminal et taper 
 
 `fastqc` 
 
