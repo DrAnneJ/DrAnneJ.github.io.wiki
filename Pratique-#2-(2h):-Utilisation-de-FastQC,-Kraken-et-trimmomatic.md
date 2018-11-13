@@ -31,9 +31,12 @@ puis faire "enter"
 
 file > open 
 
-sélectionner les 2 fichiers fastq du dossier FASTQ_ref_Kp correspondant à votre souche
+sélectionner les 2 fichiers fastq R1 et R2 du dossier `FASTQ_ref_Kp` correspondant à votre souche
 
-Vous aller comparer les fichiers R1 et R2.
+Rq: pour voir tous les fichiers (.fastq et .fq) changez le filtre en fastq files.
+
+**Vous aller comparer les fichiers R1 et R2.**
+
 Examinez les différents graphiques et métriques qui sont générés. Dans quelle mesure sont-ils semblables ?
 Notez que le nombre de reads rapportés dans les deux fichiers est toujours identique. 
 C'est parce que si un read R1 ou R2 ne réussit pas à passer le "filtre de chasteté" Illumina, son partenaire est automatiquement exclu lui aussi.
@@ -108,6 +111,8 @@ Nous allons vérifier les reads avec Kraken.
 `kraken --preload --paired KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz | kraken-report > kraken-report_KpS13.txt`
 
 `kraken --preload --paired SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz | kraken-report > kraken-report_SA17.txt`
+
+Rq: to obtain optimum speeds, Kraken's database should be loaded into RAM first (--preload)
 
 La sortie de kraken-report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
 
