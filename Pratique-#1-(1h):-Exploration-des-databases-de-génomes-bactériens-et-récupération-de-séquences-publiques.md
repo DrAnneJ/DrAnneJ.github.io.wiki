@@ -29,6 +29,8 @@ tapez ensuite ce qui suit mais avec votre nom (!) puis "enter":
 
 **votre fichier texte se trouve maintenant sur le bureau, ouvrez le et copier/coller toutes vos commandes ainsi que vos résultats.**
 
+**Nous allons visiter différentes databases permettant de récupérer des génomes et des séquences brutes (.fastq.gz).**
+**Ne téléchargez rien car les séquences sont déjà prêtes.**
 
 ## 1.  Pourquoi utiliser des génomes de référence ?
 Un génome de référence est un génome qui a déjà été séquencé et qui est génétiquement très proche des isolats que nous aimerions analyser. La sélection d'un génome de référence très proche n'est pas triviale !
@@ -102,6 +104,9 @@ b. choisir la souche de Kp que l'on veut télécharger
 
 "load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
 
+ce qui vous mène à cette adresse:
+[http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG](http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG)
+
 Klebsiella pneumoniae subsp. pneumoniae MGH 78578
 
 Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
@@ -118,10 +123,25 @@ The European Nucleotide Archive ENA
 
 [https://www.ebi.ac.uk/ena](https://www.ebi.ac.uk/ena)
 
+Taper directement le nom de la bactérie qui vous intéresse dans la barre de recherche:
+
+ex: MGH 78578
+
+ce qui vous mène à cette adresse:
+[https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1](https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1)
+
+
 ## 5.  Utilisation de la database PATRIC
 **Database très complète notamment pour les metadonnées cliniques associées aux souches+++.**
 
 [https://www.patricbrc.org/search/](https://www.patricbrc.org/search/)
+
+Taper directement le nom de la bactérie qui vous intéresse dans la barre de recherche:
+
+ex: MGH 78578
+
+ce qui vous mène à cette adresse:
+[https://www.patricbrc.org/view/Genome/272620.9](https://www.patricbrc.org/view/Genome/272620.9)
 
 -------------------
 -------------------
@@ -137,6 +157,7 @@ The European Nucleotide Archive ENA
 
 
 * Pour info les fichiers bruts **.fastq.gz** ont été downloadé à partir du site **EBI ENA**
+* Afin d'en réduire la taille 
 
 -------------------
 -------------------
@@ -151,12 +172,4 @@ BJ-CH1 = SB4450
 KpS13 = SB3434
 
 SA17 = SB3434
-
-* On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
-
-`zcat path/to/fichier.fq.gz | head`
-
-ou
-
-`gunzip -c path/to/fichier.fq.gz | head`
 
