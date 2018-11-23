@@ -28,6 +28,8 @@ Usage:
 
 `python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>`
 
+**ALLEZ DANS LE FOLDER AVEC LES ASSEMBLIES avec cd**
+
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
 `/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
@@ -39,6 +41,8 @@ Usage:
 **Copier les resultats du fichier report.txt pour l'assemblage megahit dans un tableur Calc.**
 
 ### b. Quast sur l'assemblage publié
+
+**EXPLIQUER CLAIREMENT que l'on utilise quast pour EVALUER 3 assemblages différents**
 
 Total DNA was extracted by the phenol-chloroform method. Libraries were constructed using Nextera technology and sequenced on an Illumina’s HiSeq-2000 using a 2 x 100 nucleotides (nt) paired-end strategy. All reads were processed to remove low quality or artefactual nucleotides, using sequentially sickle (github.com/najoshi/sickle), AlienTrimmer (1), and fqDuplicate (ftp.pasteur.fr/pub/gensoft/projects/fqtools). Read pairs were assembled using clc_novo_assemble (www.clcbio.com/products/clc-genomics-workbench) with a minimum contig size of 500 nt.
 
@@ -97,6 +101,7 @@ del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
 ### b. Mise en pratique de snippy
+**ça ne marche pas il faut faire une nouvelle install d'abricate avec conda2 au lieu de 3 ? A tester**
 Il faut utiliser python 2.7 au lieu de 3.2:
 
 `conda create -n py27 python=2.7 anaconda`
