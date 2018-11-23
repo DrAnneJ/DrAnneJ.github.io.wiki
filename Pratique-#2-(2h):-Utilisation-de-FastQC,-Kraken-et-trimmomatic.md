@@ -105,6 +105,7 @@ Nous allons vérifier les reads avec Kraken.
 `cd '/home/anne/Bureau/FASTQ_ref_Kp'`
 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
+TROP LONG prévoir des fastQ subsamplés à 50 000 reads
 
 `kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt`
 
