@@ -6,6 +6,8 @@ Améliorations pour la prochaine session:
 -  montrer un site galaxy
 -  parler de la compression .gz
 -  le nom des extensions pour fasta, pour gbk
+-  ne pas changer les noms de reads illumina (nécessaire pour Basespace par ex) _S1_L001_R1_001.fastq.gz _S1_L001_R2_001.fastq.gz
+
 -  faire un shema des étapes (ex: pourquoi on utilise quast ?)
 -  s'inspirer du doc aphp galaxy
 
