@@ -1,9 +1,16 @@
 Etudiant doivent pouvoir sortir leur fichier de rapport
 Amener votre clé usb et mettez le fichier txt du ws
 
-1. Imprimer le pdf du ws
-2. Mettre le fichier txt du ws sur le bureau
-3. Liste des sites:
+Améliorations pour la prochaine session:
+-  Mettre le fichier txt du ws sur le bureau de la VM
+-  montrer un site galaxy
+-  parler de la compression .gz
+-  le nom des extensions pour fasta, pour gbk
+-  faire un shema des étapes (ex: pourquoi on utilise quast ?)
+-  s'inspirer du doc aphp galaxy
+
+1. Imprimer le pdf du ws pour tous les étudiants
+2. Liste des sites:
 
 https://github.com/DrAnneJ/DrAnneJ.github.io/wiki
 
