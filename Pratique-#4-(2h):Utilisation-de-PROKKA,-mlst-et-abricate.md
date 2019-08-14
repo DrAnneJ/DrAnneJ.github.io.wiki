@@ -18,7 +18,7 @@ Exemples:
 
 ## 2. Visualiser un génome annoté avec ARTEMIS
 
-`bash '/home/anne/artemis/art'`
+Taper `art` dans le terminal
 
 File > Open file manager
 
