@@ -102,7 +102,7 @@ Nous allons vérifier les reads avec Kraken.
 
 (n'oubliez pas de les copier aussi dans votre cahier de manip électronique)
 
-`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+`cd '/home/anne/Desktop/FASTQ_ref_Kp'`
 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 TROP LONG prévoir des fastQ subsamplés à 50 000 reads
