@@ -41,6 +41,8 @@ Examinez les différents graphiques et métriques qui sont générés. Dans quel
 Notez que le nombre de reads rapportés dans les deux fichiers est toujours identique. 
 C'est parce que si un read R1 ou R2 ne réussit pas à passer le "filtre de chasteté" Illumina, son partenaire est automatiquement exclu lui aussi.
 
+[https://docs.patricbrc.org/tutorial/fastq-utilities/fastq-utilities.html](https://docs.patricbrc.org/tutorial/fastq-utilities/fastq-utilities.html)
+
 ### a. Basic stats
 
 * Question 1: Connaissant la taille du génome de K. pneumoniae. Calculez la couverture en fonction de cette formule : C = LN / G
