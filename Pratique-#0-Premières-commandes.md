@@ -12,5 +12,7 @@ Maintenant essayez `Pwd`
 
 ## Savoir où se trouve le programme de la commande
 `which pwd`
+
 `which man`
+
 `which ls`
