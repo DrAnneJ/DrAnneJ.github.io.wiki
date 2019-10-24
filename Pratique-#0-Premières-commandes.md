@@ -27,3 +27,12 @@ le chemin absolu c'est depuis la racine (/) et le chemin relatif depuis l'endroi
 le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
 
 Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
+## La commande ls pour connaitre le contenu d'un répertoire
+
+`ls`
+`man ls`
+
+en général on utilise ls avec des options
+
+`cd /chemin/vers/répertoire`
+`ls -1aSh`
