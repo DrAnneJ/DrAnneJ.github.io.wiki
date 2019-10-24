@@ -35,4 +35,5 @@ Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine
 en général on utilise ls avec des options
 
 `cd /chemin/vers/répertoire`
+
 `ls -1aSh`
