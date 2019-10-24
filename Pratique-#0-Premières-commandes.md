@@ -16,3 +16,14 @@ Maintenant essayez `Pwd`
 `which man`
 
 `which ls`
+
+## Les chemins absolus ou relatifs
+le chemin absolu c'est depuis la racine (/) et le chemin relatif depuis l'endroit où l'on se trouve quand on fait `pwd`
+
+## Se déplacer avec la commande cd ("change directory")
+
+`cd /chemin/vers/répertoire`
+
+le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
+
+Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
