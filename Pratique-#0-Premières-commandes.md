@@ -9,3 +9,8 @@
 Maintenant essayez `Pwd`
 ## Tapez votre deuxième commande "man"
 `man pwd`
+
+## Savoir où se trouve le programme de la commande
+`which pwd`
+`which man`
+`which ls`
