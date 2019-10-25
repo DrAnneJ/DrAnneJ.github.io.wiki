@@ -45,9 +45,12 @@ Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine
 ## La commande ls pour connaitre le contenu d'un répertoire
 
 `ls`
-`man ls`
 
 en général on utilise ls avec des options
+
+`man ls`
+
+`ls --help`
 
 `cd /chemin/vers/répertoire`
 
