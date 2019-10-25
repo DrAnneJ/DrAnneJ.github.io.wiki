@@ -98,4 +98,4 @@ Intérêt en pratique: vous avez 500 fichiers ".fasta" de séquences dans un mê
 
 `cat *.fasta > all_sequences.fa`
 
-Question bonus: pourquoi le fichier contenant toutes les séquences ne doit il pas contenir l'extension .fasta ?
+Question bonus: pourquoi le fichier contenant toutes les séquences ne doit il pas avoir l'extension .fasta ?
