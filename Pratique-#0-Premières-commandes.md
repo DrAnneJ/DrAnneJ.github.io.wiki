@@ -1,5 +1,6 @@
 # Ouvrez le terminal
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
+
 **ATTENTION ctrl+c sans le shift arrête tous les processus en cours dans le terminal !**
 
 ## Vérifiez quel shell vous utilisez
@@ -60,16 +61,29 @@ en général on utilise ls avec des options
 
 ## Concaténer des fichiers
 1. Allez sur le bureau
+
 `cd '/home/anne/Desktop'`
+
 2. Crééz 3 fichiers text et un dossier
+
 `echo aaaaaaaaa > a.txt`
+
 `echo bbbbbbbbb > b.txt`
+
 `echo ccccccccc > c.txt`
+
 `mkdir text`
+
 3. Déplacez les fichiers dans le dossier puis placez vous dans le dossier
+
 `mv a.txt b.txt c.txt text`
+
 `cd '/home/anne/Desktop/text'`
+
 4. Concaténez les fichiers a.txt et b.txt avec >
+
 `cat a.txt b.txt > ab.txt`
+
 5. Concaténez le fichier c.txt à la suite de ab.txt avec >>
+
 `cat ab.txt c.txt > abc.txt`
