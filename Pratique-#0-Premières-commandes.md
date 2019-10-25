@@ -84,6 +84,8 @@ en général on utilise ls avec des options
 
 `cd '/home/anne/Desktop/text'`
 
+`ls`
+
 4. Concaténez les fichiers a.txt et b.txt avec >
 
 `cat a.txt b.txt > ab.txt`
