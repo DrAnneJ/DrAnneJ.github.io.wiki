@@ -21,7 +21,7 @@
 
 allez sur le bureau en tapant ce qui suit dans le terminal puis "enter":
 
-`cd '/home/anne/Bureau'`
+`cd '/home/anne/Desktop'`
 
 tapez ensuite ce qui suit mais avec votre nom (!) puis "enter":
 
@@ -72,19 +72,19 @@ Toujours privilégier un génome "complete" pour référence
 
 d. cliquer sur l'"assembly":
 
-`GCA_000009885.1`
+`GCA_000240185.2`
 
 Cette recherche vous amène sur cette page:
 
-[https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1](https://www.ncbi.nlm.nih.gov/assembly/GCA_000009885.1)
+[https://www.ncbi.nlm.nih.gov/assembly/GCA_000240185.2](https://www.ncbi.nlm.nih.gov/assembly/GCA_000240185.2)
 
 e. puis cliquez sur (à droite de la page):
 
-`download the genbank assembly`
+`FTP directory for GenBank assembly`
 
 Cette recherche vous amène sur cette page:
 
-[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1)
+[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/240/185/GCA_000240185.2_ASM24018v2](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/240/185/GCA_000240185.2_ASM24018v2)
 
 f. choisir le fichier avec l'extension .gbff.gz
 
