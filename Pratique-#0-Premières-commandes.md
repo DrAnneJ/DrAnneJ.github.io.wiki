@@ -92,4 +92,10 @@ en général on utilise ls avec des options
 
 5. Concaténez le fichier c.txt à la suite de ab.txt avec >>
 
-`cat ab.txt c.txt > abc.txt`
+`cat ab.txt c.txt >> abc.txt`
+
+Intérêt en pratique: vous avez 500 fichiers ".fasta" de séquences dans un même dossier et vous les regroupez en 1 seul fichier "multifasta"
+
+`cat *.fasta > all_sequences.fa`
+
+Question bonus: pourquoi le fichier contenant toutes les séquences ne doit il pas contenir l'extension .fasta ?
