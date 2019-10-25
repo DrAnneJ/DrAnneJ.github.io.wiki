@@ -10,6 +10,21 @@ Maintenant essayez `Pwd`
 ## Tapez votre deuxième commande "man"
 `man pwd`
 
+dans ce cas "man" est la commande et "pwd" l'argument !
+
+Essayez
+`man man`
+
+dans ce cas "man" est la commande et "man" l'argument !
+
+## La meilleure façon d'avoir de l'aide
+
+cela dépend des commandes, en général c'est l'option -h ou --help
+
+`man -h`
+
+`pwd --help` (pour voir essayez `pwd -h`)
+
 ## Savoir où se trouve le programme de la commande
 `which pwd`
 
