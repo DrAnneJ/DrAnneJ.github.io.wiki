@@ -74,9 +74,13 @@ en général on utilise ls avec des options
 
 `mkdir text`
 
+`ls text`
+
 3. Déplacez les fichiers dans le dossier puis placez vous dans le dossier
 
 `mv a.txt b.txt c.txt text`
+
+`ls text`
 
 `cd '/home/anne/Desktop/text'`
 
