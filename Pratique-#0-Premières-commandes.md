@@ -99,3 +99,29 @@ Intérêt en pratique: vous avez 500 fichiers ".fasta" de séquences dans un mê
 `cat *.fasta > all_sequences.fa`
 
 Question bonus: pourquoi le fichier contenant toutes les séquences ne doit il pas avoir l'extension .fasta ?
+
+## La compression
+les fichiers de séquences brutes sont toujours en .fastq.gz c'est à dire compressé.
+
+En général, il ne faut pas les décompresser car les logiciels attendent ce format compressé.
+
+Il faut savoir compresser et décompresser+++
+
+Regardez ce que contient un fichier compressé sans le décompresser avec zless
+
+`cd '/home/anne/Desktop/Test'`
+
+`zless Test.fastq.gz` (rq: à partir du moment où vous tapez "T" vous pouvez utilisez la touche "TAB" pour auto-compléter votre commande; la touche "q" permet de sortir de "less", "less" est une commande très importante qui permet de visualiser des fichiers de plusieurs Go impossible à ouvrir sinon sur votre ordinateur)
+
+`gunzip Test.fastq.gz`
+
+`ls`
+
+`gzip Test.fastq`
+
+`ls` (utilisez la flèche vers le haut 2 fois de suite pour rappeler la commande ls que vous venez d'utiliser)
+
+
+
+
+
