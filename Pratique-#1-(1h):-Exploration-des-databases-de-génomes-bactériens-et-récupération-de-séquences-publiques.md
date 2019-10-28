@@ -90,7 +90,12 @@ f. choisir le fichier avec l'extension .gbff.gz
 
 Cette recherche vous amène sur cette page:
 
-[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1/GCA_000009885.1_ASM988v1_genomic.gbff.gz](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/009/885/GCA_000009885.1_ASM988v1/GCA_000009885.1_ASM988v1_genomic.gbff.gz)
+[ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/240/185/GCA_000240185.2_ASM24018v2/GCA_000240185.2_ASM24018v2_genomic.gbff.gz](ftp://ftp.ncbi.nlm.nih.gov/genomes/all/GCA/000/240/185/GCA_000240185.2_ASM24018v2/GCA_000240185.2_ASM24018v2_genomic.gbff.gz)
+
+Pas la peine de le télécharger, il est déjà sur le bureau. Ouvrez, c'est un texte en format gbk. Regardez le nombre d' "ACCESSION", le chromosome et les plasmides sont "concaténés" dans un fichier unique.
+
+Tapez `art` dans votre terminal pour lancer le programme Artemis qui permet la visualisation des génomes annotés.
+Allez dans "File" puis "Open file manager", permettez la recherche dans "All files" et non pas seulement les "Artemis files" puis ouvrez le fichier .gbff qui est dans "anne>Desktop"
 
 
 ## 3.  Utilisation de la database MAGE
