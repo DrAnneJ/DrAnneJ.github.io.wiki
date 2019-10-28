@@ -16,11 +16,7 @@
 
 * On ne dézippe jamais les fichiers bruts .fastq.gz si on veut en voir le contenu on tape dans le terminal:
 
-`zcat path/to/fichier.fq.gz | head`
-
-ou
-
-`gunzip -c path/to/fichier.fq.gz | head`
+`zless path/to/fichier.fq.gz`
 
 
 * Utilisation de fastqc: ouvrir le terminal et taper 
@@ -31,7 +27,7 @@ puis faire "enter"
 
 file > open 
 
-sélectionner les 2 fichiers fastq R1 et R2 du dossier `FASTQ_ref_Kp` correspondant à votre souche
+sélectionner les 2 fichiers fastq R1 et R2 du dossier `fastq_sub` correspondant à votre souche
 
 Rq: pour voir tous les fichiers (.fastq et .fq) changez le filtre en fastq files.
 
@@ -104,20 +100,20 @@ Nous allons vérifier les reads avec Kraken.
 
 (n'oubliez pas de les copier aussi dans votre cahier de manip électronique)
 
-`cd '/home/anne/Desktop/FASTQ_ref_Kp'`
+`cd '/home/anne/Desktop/fastq_sub'`
 
-**Copiez seulement la ligne correspondant à votre souche /!\\**
-TROP LONG prévoir des fastQ subsamplés à 50 000 reads
+**Copiez seulement la ligne correspondant à votre souche /!\\** puis "enter"
 
-`kraken --preload --paired BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz | kraken-report > kraken-report_BJ-CH1.txt`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_BJ-CH1.txt fastq_sub/BJ-CH1_ERR562356_sub_1.fastq.gz`
 
-`kraken --preload --paired KpS13_ERR560502_sub_1.fastq.gz KpS13_ERR560502_sub_2.fastq.gz | kraken-report > kraken-report_KpS13.txt`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_KpS13.txt KpS13_ERR560502_sub_1.fastq.gz`
 
-`kraken --preload --paired SA17_ERR560507_sub_1.fastq.gz SA17_ERR560507_sub_2.fastq.gz | kraken-report > kraken-report_SA17.txt`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_SA17.txt SA17_ERR560507_sub_1.fastq.gz`
 
-Rq: to obtain optimum speeds, Kraken's database should be loaded into RAM first (--preload)
+pour comprendre la ligne de commande de kraken2 tapez juste "kraken2" (= kraken2 -h) dans le terminal
+Rq: to obtain optimum speeds, Kraken's database should be loaded into RAM first (--memory-mapping)
 
-La sortie de kraken-report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
+La sortie --report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
 
 * Percentage of reads covered by the clade rooted at this taxon
 * Number of reads covered by the clade rooted at this taxon
