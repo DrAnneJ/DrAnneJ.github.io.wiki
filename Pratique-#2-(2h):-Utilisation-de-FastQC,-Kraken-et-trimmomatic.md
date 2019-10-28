@@ -104,16 +104,16 @@ Nous allons vérifier les reads avec Kraken.
 
 **Copiez seulement la ligne correspondant à votre souche /!\\** puis "enter"
 
-`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_BJ-CH1.txt fastq_sub/BJ-CH1_ERR562356_sub_1.fastq.gz`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_BJ-CH1.tsv fastq_sub/BJ-CH1_ERR562356_sub_1.fastq.gz`
 
-`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_KpS13.txt KpS13_ERR560502_sub_1.fastq.gz`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_KpS13.tsv KpS13_ERR560502_sub_1.fastq.gz`
 
-`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_SA17.txt SA17_ERR560507_sub_1.fastq.gz`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_SA17.tsv SA17_ERR560507_sub_1.fastq.gz`
 
 pour comprendre la ligne de commande de kraken2 tapez juste "kraken2" (= kraken2 -h) dans le terminal
 Rq: to obtain optimum speeds, Kraken's database should be loaded into RAM first (--memory-mapping)
 
-La sortie --report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
+La sortie --report est délimitée par des tabulations, avec une ligne par taxon (le choix de l'extension .tsv au lieu de .txt permet au fichier d'être ouvert par défaut par libroffice calc). Les items, de gauche à droite, sont les suivants :
 
 * Percentage of reads covered by the clade rooted at this taxon
 * Number of reads covered by the clade rooted at this taxon
