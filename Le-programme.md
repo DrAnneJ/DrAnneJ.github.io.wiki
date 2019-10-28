@@ -6,20 +6,23 @@
 ------
 **Matin**
 ------
-#### 1. Notions de bases sur le séquençage et les fichiers de séquences (Théorie 2h A. Bridier-Nahmias)
-#### 2. Exploration des databases de génomes bactériens et récupération de séquences publiques (Pratique #1 (1h))
+#### 1. Introduction et Notions de bases sur les fichiers de séquences (Théorie 1h)
+#### 2. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (Pratique #1 (30min))
+#### 3. Exploration des databases de génomes bactériens et récupération de séquences publiques (Pratique #2 (1h))
 
 ------
 **Après-midi**
 ------
-#### 3. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (Théorie 1h A. Bridier-Nahmias)
-#### 4. Utilisation de FastQC, Kraken et trimmomatic (Pratique #2 (2h))
+#### 3. Présentation du workflow (Théorie 30min)
+#### 4. Utilisation de FastQC, Kraken et trimmomatic (Pratique #3 (2h))
 
 ------
 ## J2
 ------
 **Matin**
 ------
+#### 5. Notions de bases sur le séquençage (Théorie 1h A. Bridier-Nahmias)
+
 #### 5. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie 1h A. Jamet)
 #### 6. Assemblage et mapping, comparaison basée sur les SNPs (Pratique #3 (2h))
 
