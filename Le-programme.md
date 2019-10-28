@@ -13,8 +13,8 @@
 ------
 **Après-midi**
 ------
-#### 3. Présentation du workflow (Théorie 30min)
-#### 4. Utilisation de FastQC, Kraken et trimmomatic (Pratique #3 (2h))
+#### 4. Présentation du workflow (Théorie 30min)
+#### 5. Utilisation de FastQC, Kraken et trimmomatic (Pratique #3 (2h))
 
 ------
 ## J2
