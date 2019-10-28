@@ -7,8 +7,8 @@
 **Matin**
 ------
 #### 1. Introduction et Notions de bases sur les fichiers de séquences (Théorie 1h)
-#### 2. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (Pratique #1 (30min))
-#### 3. Exploration des databases de génomes bactériens et récupération de séquences publiques (Pratique #2 (1h))
+#### 2. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (Pratique #0 (30min))
+#### 3. Exploration des databases de génomes bactériens et récupération de séquences publiques (Pratique #1 (1h))
 
 ------
 **Après-midi**
