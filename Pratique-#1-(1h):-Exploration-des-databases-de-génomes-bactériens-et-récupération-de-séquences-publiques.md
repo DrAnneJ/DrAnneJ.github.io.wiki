@@ -105,21 +105,27 @@ a. Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
 
 [www.genoscope.cns.fr/agc/microscope/home/index.php](www.genoscope.cns.fr/agc/microscope/home/index.php)
 
-b. choisir la souche de Kp que l'on veut télécharger
-
-"load into genome browser" > "search/export" > "donwload data" > "organism" (et non "replicon"!!)
-
-ce qui vous mène à cette adresse:
-
-[http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG](http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG)
+b. choisir la souche de Kp que l'on veut télécharger dans la "loupe"
 
 Klebsiella pneumoniae subsp. pneumoniae MGH 78578
 
 Klebsiella pneumoniae subsp. pneumoniae NTUH-K2044
 
+"load into genome browser"
+
+Dans le menu choisir:
+
+"search/export" > "donwload data" > "organism" (et non "replicon"!!)
+
+ce qui vous mène à cette adresse:
+
+[http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG](http://www.genoscope.cns.fr/agc/microscope/search/exportForm.php?mode=ORG)
+
 Obtention d'un fichier genbank unique "concaténé" avec chromosome et plasmides
 
 Rq: pour les génomes complets pseudomolecule = contigs
+
+Rq: les fichiers gbk et gff de MAGE sont toujours complets c'est à dire qu'ils contiennent les annotations et les séquences alors que ceux de NCBI sont souvent incomplets
 
 ## 4.  Utilisation de la database EMBL-EBI 
 **Database aussi complète que celle de NCBI mais interface plus claire pour le téléchargement notamment pour les fichiers bruts de type fastq.**
@@ -135,8 +141,9 @@ ex: MGH 78578
 
 ce qui vous mène à cette adresse:
 
-[https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1](https://www.ebi.ac.uk/ena/data/view/GCA_000016305.1)
+[https://www.ebi.ac.uk/ena/data/search?query=MGH+78578](https://www.ebi.ac.uk/ena/data/search?query=MGH+78578)
 
+Allez voir si vous trouvez des fichiers bruts (.fastq.gz)
 
 ## 5.  Utilisation de la database PATRIC
 **Database très complète notamment pour les metadonnées cliniques associées aux souches+++.**
@@ -150,6 +157,8 @@ ex: MGH 78578
 ce qui vous mène à cette adresse:
 
 [https://www.patricbrc.org/view/Genome/272620.9](https://www.patricbrc.org/view/Genome/272620.9)
+
+L'intérêt de Patric ce sont les "SERVICES" gratuits (Assemblage, annotation, métagénomique...).
 
 -------------------
 -------------------
@@ -165,13 +174,11 @@ ce qui vous mène à cette adresse:
 
 
 * Pour info les fichiers bruts **.fastq.gz** ont été downloadé à partir du site **EBI ENA**
-* Afin d'en réduire la taille de 1 Go à 200 Mo une partie des reads a été retirée
+* Afin d'en réduire la taille de 1 Go à 50 Mo une partie des reads a été retirée
 
 -------------------
 -------------------
 # BONUS
-
-* Essayer de trouver les fichiers bruts **.fastq.gz** à partir du site **EBI ENA**
 
 Problème classique et souvent insoluble : les nom BJ-CH1, KpS13 et SA17 sont tirés de la publication (Bialek-Davenet 2014) mais les souches ne sont pas déposées sous ces noms dans les DB !!!!!! 
 
@@ -181,3 +188,4 @@ KpS13 = SB3434
 
 SA17 = SB3434
 
+* Essayer de trouver les fichiers bruts **.fastq.gz** à partir du site **EBI ENA**
