@@ -54,11 +54,11 @@ Allez voir le fichier icarus.html
 
 **quast permet de comparer des assemblages différents pour choisir le meilleur**
 
-Pour nos 3 souches, il existe des assemblages réalisés avec l'outil CLC qui ont été publié, nous les avons téléchargés afin de les comparer à notre assemblage megahit
+Pour nos 3 souches, il existe des assemblages réalisés avec l'outil CLC qui ont été publiés, nous les avons téléchargés afin de les comparer à notre assemblage megahit
 
 Total DNA was extracted by the phenol-chloroform method. Libraries were constructed using Nextera technology and sequenced on an Illumina’s HiSeq-2000 using a 2 x 100 nucleotides (nt) paired-end strategy. All reads were processed to remove low quality or artefactual nucleotides, using sequentially sickle (github.com/najoshi/sickle), AlienTrimmer (1), and fqDuplicate (ftp.pasteur.fr/pub/gensoft/projects/fqtools). Read pairs were assembled using clc_novo_assemble (www.clcbio.com/products/clc-genomics-workbench) with a minimum contig size of 500 nt.
 
-Nous avons aussi réalisé un assemblage avec l'oultil spades
+Nous avons aussi réalisé un assemblage avec l'outil spades
 
 **Donc nous avons 3 assemblages réalisés avec 3 outils différents**
 Les résultats de quast sont dans le tableau /home/anne/Desktop/RESULTS/All_quast_results.ods
@@ -100,8 +100,13 @@ del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
 ### b. Mise en pratique de snippy
+Si vous avez réussi à obtenir vos propres fastq trimés allez dans votre dossier:
 
-`cd '/home/anne/Bureau/RESULTS/FASTQ_trim'`
+`cd '/home/anne/Desktop/fastq_sub'` 
+
+Sinon allez dans ce dossier:
+
+`cd '/home/anne/Desktop/RESULTS/FASTQ_trim'`
 
 
 #### i. On va mapper avec snippy nos reads trimmés contre un génome de ref annoté (fichier .gbk)
@@ -125,20 +130,22 @@ complex | Combination of snp/mnp | ATTC => GTTA
 
 `SA17_trim_R2.fq.gz`
 
-* on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité
+* on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité -> à votre avis pourquoi ?
 
 #### ii. contre la référence `MAGE_plasm_MGH78578.gbk` 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
-`snippy --outdir snippy_SA17vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
+`snippy --outdir snippy_SA17vsMGH --ref MAGE_plasm_MGH78578.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
 
-`snippy --outdir snippy_KpS13vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
+`snippy --outdir snippy_KpS13vsMGH --ref MAGE_plasm_MGH78578.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
 
-`snippy --outdir snippy_BJ-CH1vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
+`snippy --outdir snippy_BJ-CH1vsMGH --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
 
 **The snps.txt file in the SNIPPY output contains summary information -> open it !**
 
 **Open the snps.tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
+
+(on peut modifier l'extension .tab en .tsv pour que le fichier suivre directement dans LibrOffice Calc)
 
 
 ## 4. Utiliser snippy pour faire une phylogénie basée sur les SNPs communs
@@ -152,7 +159,7 @@ SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in
 For the phylogeny we ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
 
 
-### Visualiser l'arbre 
+### Visualiser l'arbre basé sur les core SNPs
 
 Open Dendroscope (icon on the desktop), go to File>Open and choose `core_vsMGH.aln_phyml_tree.txt`
 
