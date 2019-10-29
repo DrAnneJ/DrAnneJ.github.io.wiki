@@ -151,50 +151,20 @@ have the same nucleotide in every sample ("monomorphic") or some samples can be 
 SNIPPY will concatenate the core SNPs, i.e. ignoring sites that are identical in all isolates and in the reference.
 For the phylogeny we ignore the complications of "ins", "del" variant types, and just use variant sites, these are the "core SNP genome".
 
-### a. Lancer la recherche des core SNPs pour la ref MGH avec snippy-core:
 
-`cd '/home/anne/Bureau/RESULTS/snippy_results'`
-
-The ‘–aformat’ argument determines the alignment output format. We need a phylip format as input our next tool (phyml)
-Rq: PHYLogeny Inference Package (PHYLIP) is a free computational phylogenetics package of programs
-
-`snippy-core --aformat=phylip --prefix core_vsMGH snippy_SA17vsMGH snippy_KpS13vsMGH snippy_BJ-CH1vsMGH snippy_NTUHKvsMGH`
-
-Ouvrez le fichier .aln et le fichier .full.aln -> quelle est la différence ?
-
-### b. Lancer le calcul d'un arbre à partir de l'alignement des core SNPs avec phyml:
-
-`cd '/home/anne/Bureau/RESULTS/snippy_results/core_vsMGH'` 
-
-`phyml -i 'core_vsMGH.aln'`
-
-Compute fast branch supports on the most likely tree
-Printing the most likely tree in file `core_vsMGH.aln_phyml_tree.txt`
-Ouvrir le fichier tree.txt: the tree is written in a bracket annotation, the Newick format. In order to make sense of it we can better view this in a tree viewer.
-
-### c. Visualiser l'arbre 
+### Visualiser l'arbre 
 
 Open Dendroscope (icon on the desktop), go to File>Open and choose `core_vsMGH.aln_phyml_tree.txt`
 
-Il y a de nombreuses options pour modifier l'aspect de l'arbre.
-
-### d. Lancer la recherche des core SNPs pour la ref NTUHK
-
-`snippy-core --aformat=phylip --prefix core_vsNTUHK snippy_SA17vsNTUHK snippy_KpS13vsNTUHK snippy_BJ-CH1vsNTUHK snippy_MGHvsNTUHK`
-
-`phyml -i 'core_vsNTUHK.aln'`
-
 Open Dendroscope choose `core_vsNTUHK.aln_phyml_tree.txt`
+
+Il y a de nombreuses options pour modifier l'aspect de l'arbre.
 
 **Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
-Rq2: les unmapped reads snps.unmapped.fastq.gz générés par le mapping de snippy peuvent aussi être assemblés et annotés (en général phages et plasmides)
+Un des meilleurs outils de visualisation d'arbre est iTOL
 
----------------
-**A la fin sortez de l'environnement python 2.7 en tapant la commande suivante dans le terminal:**
-
-
-`source deactivate`
+[https://itol.embl.de/upload.cgi](https://itol.embl.de/upload.cgi)
 
 --------------
 
