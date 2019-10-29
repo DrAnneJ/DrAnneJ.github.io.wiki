@@ -130,9 +130,9 @@ La sortie --report est délimitée par des tabulations, avec une ligne par taxon
 
 Allez dans le folder où se trouvent les reads à nettoyer:
 
-`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+`cd '/home/anne/Desktop/fastq_sub'`
 
-**Copiez seulement la ligne correspondant à votre souche /!\\**
+**Copiez seulement la ligne correspondant à votre souche /!\\** puis "enter"
 
 `trimmomatic PE -phred33 BJ-CH1_ERR562356_sub_1.fastq.gz BJ-CH1_ERR562356_sub_2.fastq.gz BJ-CH1_trim_R1.fq.gz /dev/null BJ-CH1_trim_R2.fq.gz /dev/null ILLUMINACLIP:trimmomatic.fa:1:30:11 LEADING:10 TRAILING:10 MINLEN:30`
 
@@ -163,7 +163,9 @@ Allez dans le folder où se trouvent les reads à nettoyer:
 
 ## 5. Vérifiez avec fastqc les statistiques et le graph de qualité pour R1 et R2 avant et après trimming
 
-Ouvrez fastqc 
+Ouvrez fastqc en tapant "fastqc" puis "enter" dans votre terminal
+
+Sélectionnez les fichiers fastq de départ et ceux après trimming
 
 Rq: pour voir tous les fichiers (.fastq et .fq) changez le filtre en fastq files.
 
