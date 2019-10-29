@@ -50,36 +50,25 @@ Allez voir le fichier icarus.html
 
 **copiez collez le fichier report.tsv qui contient les infos importantes sur votre assemblage megahit**
 
-### b. Quast sur l'assemblage publié
+### b. Quast sur d'autres assemblages
 
-**EXPLIQUER CLAIREMENT que l'on utilise quast pour EVALUER 3 assemblages différents**
+**quast permet de comparer des assemblages différents pour choisir le meilleur**
+
+Pour nos 3 souches, il existe des assemblages réalisés avec l'outil CLC qui ont été publié, nous les avons téléchargés afin de les comparer à notre assemblage megahit
 
 Total DNA was extracted by the phenol-chloroform method. Libraries were constructed using Nextera technology and sequenced on an Illumina’s HiSeq-2000 using a 2 x 100 nucleotides (nt) paired-end strategy. All reads were processed to remove low quality or artefactual nucleotides, using sequentially sickle (github.com/najoshi/sickle), AlienTrimmer (1), and fqDuplicate (ftp.pasteur.fr/pub/gensoft/projects/fqtools). Read pairs were assembled using clc_novo_assemble (www.clcbio.com/products/clc-genomics-workbench) with a minimum contig size of 500 nt.
 
-`cd '/home/anne/Bureau/FASTQ_ref_Kp/bigsdb_assemblies'`
+Nous avons aussi réalisé un assemblage avec l'oultil spades
 
-**A la place de * mettez le nom de votre souche ! ou glisser/déposer le fichier de l'assemblage**
+**Donc nous avons 3 assemblages réalisés avec 3 outils différents**
+Les résultats de quast sont dans le tableau /home/anne/Desktop/RESULTS/All_quast_results.ods
 
-`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_bigsdb *.fas`
-
-**Copier les resultats du fichier report.txt pour l'assemblage clc dans un tableur Calc.**
-
-### c. Quast sur l'assemblage spades
-
-`cd '/home/anne/Bureau/FASTQ_ref_Kp/spades_assemblies'`
-
-**A la place de * mettez le nom de votre souche ! ou glisser/déposer le fichier de l'assemblage**
-
-`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_spades *.fasta`
-
-**Copier les resultats du fichier report.txt pour l'assemblage spades dans un tableur Calc.**
-
-### d. Comparer dans un tableau les résultats
+### c. Comparer les résultats
 
 **Regarder le nombre de contigs et la longueur totale**
 **Quels sont les meilleurs assemblages ?**
 
-Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsampling' pour gagner du temps et on a trimmé différement on ne peut donc pas obtenir les exactement les mêmes assemblages)
+**Rq: on a fait les assemblages Megahit et Spades sur une partie des reads ('subsampling' pour gagner du temps et on a trimmé différemment on ne peut donc pas obtenir les exactement les mêmes assemblages)**
 
 ## 3. Mapping avec snippy
 
@@ -111,26 +100,16 @@ del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
 ### b. Mise en pratique de snippy
-**ça ne marche pas il faut faire une nouvelle install d'abricate avec conda2 au lieu de 3 ? A tester**
-Il faut utiliser python 2.7 au lieu de 3.2:
-
-`conda create -n py27 python=2.7 anaconda`
-
-puis:
-`source activate py27`
-
-puis:
 
 `cd '/home/anne/Bureau/RESULTS/FASTQ_trim'`
 
 
-#### i. On va mapper nos reads trimmés contre un génome de ref annoté (fichier .gbk) avec snippy
+#### i. On va mapper avec snippy nos reads trimmés contre un génome de ref annoté (fichier .gbk)
 
-* Nous avons 2 génomes de ref:
+* Nous avons 1 génome de ref:
 
 `MAGE_plasm_MGH78578.gbk`
 
-`MAGE_plasm_NTUHK2044.gbk`
 
 * reads trimmés
 
@@ -148,14 +127,6 @@ puis:
 
 * on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité
 
-`MAGE_plasm_NTUHK2044.fa`
-
-`MAGE_plasm_MGH78578.fa`
-
-
-**Pour faire la phylogénie nous aurons besoin des dossiers snippy qui ont été générés en utilisant la même référence**
-* a set of Snippy folders which used the same `--ref` sequence.
-
 #### ii. contre la référence `MAGE_plasm_MGH78578.gbk` 
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
@@ -165,27 +136,10 @@ puis:
 
 `snippy --outdir snippy_BJ-CH1vsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
 
-`snippy --outdir snippy_NTUHKvsMGH --unmapped --ref MAGE_plasm_MGH78578.gbk --ctgs MAGE_plasm_NTUHK2044.fa`
-
-#### iii. contre la référence `MAGE_plasm_NTUHK2044.gbk`
-**Copiez seulement la ligne correspondant à votre souche /!\\**
-
-`snippy --outdir snippy_SA17vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 SA17_trim_R1.fq.gz --pe2 SA17_trim_R2.fq.gz`
-
-`snippy --outdir snippy_KpS13vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 KpS13_trim_R1.fq.gz --pe2 KpS13_trim_R2.fq.gz`
-
-`snippy --outdir snippy_BJ-CH1vsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --pe1 BJ-CH1_trim_R1.fq.gz --pe2 BJ-CH1_trim_R2.fq.gz`
-
-`snippy --outdir snippy_MGHvsNTUHK --unmapped --ref MAGE_plasm_NTUHK2044.gbk --ctgs MAGE_plasm_MGH78578.fa`
-
-
-#### iv. Aller dans le folder avec les résultats pour toutes les souches:
-
-`cd '/home/anne/Bureau/RESULTS/snippy_results'`
-
 **The snps.txt file in the SNIPPY output contains summary information -> open it !**
 
 **Open the snps.tab file [with gedit then ctrlA ctrlC open LibrOffice Calc and ctrlV] -> understand the output !**
+
 
 ## 4. Utiliser snippy pour faire une phylogénie basée sur les SNPs communs
 
