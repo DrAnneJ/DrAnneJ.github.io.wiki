@@ -7,7 +7,11 @@ Utiliser les reads nettoyés `(_trim_R1.fq.gz et _trim_R2.fq.gz)`
 
 avec default settings (k list: 21,41,61,81,99)
 
-**Copiez seulement la ligne correspondant à votre souche /!\\**
+Allez dans le dossier des fastq trimés
+
+`cd '/home/anne/Desktop/fastq_sub'`
+
+**Copiez seulement la ligne correspondant à votre souche /!\\** puis "enter"
 
 `megahit -1 BJ-CH1_trim_R1.fq.gz -2 BJ-CH1_trim_R2.fq.gz --out-dir BJ-CH1_megahit --min-contig-len 500`
 
@@ -17,16 +21,18 @@ avec default settings (k list: 21,41,61,81,99)
 
 **Rq: assemblage avec spades 3.9.0: ne pas le faire car prends du temps...les résultats se trouvent dans le dossier Spades_assemblies**
 
+Le résultat final de l'assemblage est nommé "final.contigs.fa" et doit faire la taille attendue pour un génome de Kp.
+
 
 ## 2. Evaluer la qualité des assemblages
 ### a. Quast sur l'assemblage megahit
 
 QUAST: QUality ASsessment Tool for Genome Assemblies
-Version: 4.6.3
+Version: 5.0.2
 
 Usage: 
 
-`python /home/anne/Bureau/quast-4.6.3/quast.py [options] <files_with_contigs>`
+`python /home/anne/miniconda2/bin/quast [options] <files_with_contigs>`
 
 **ALLEZ DANS LE FOLDER AVEC LES ASSEMBLIES avec cd**
 
