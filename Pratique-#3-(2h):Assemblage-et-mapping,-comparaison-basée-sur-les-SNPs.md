@@ -36,15 +36,19 @@ Usage:
 
 **ALLEZ DANS LE FOLDER AVEC LES ASSEMBLIES avec cd**
 
+`cd '/home/anne/Desktop/Megahit_assemblies'`
+
 **Copiez seulement la ligne correspondant à votre souche /!\\**
 
-`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_BJ-CH1_megahit '/home/anne/Bureau/FASTQ_ref_Kp/BJ-CH1_megahit/final.contigs.fa'`
+`python /home/anne/miniconda2/bin/quast -o quast_results_BJ-CH1_megahit -r MAGE_plasm_MGH78578.fa BJ-CH1_megahit_contigs.fa`
 
-`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_KpS13_megahit '/home/anne/Bureau/FASTQ_ref_Kp/KpS13_megahit/final.contigs.fa'`
+`python /home/anne/miniconda2/bin/quast -o quast_results_KpS13_megahit -r MAGE_plasm_MGH78578.fa KpS13_megahit_contigs.fa`
 
-`/home/anne/Bureau/quast-4.6.3/quast.py -o quast_results_SA17_megahit '/home/anne/Bureau/FASTQ_ref_Kp/SA17_megahit/final.contigs.fa'`
+`python /home/anne/miniconda2/bin/quast -o uast_results_SA17_megahit -r MAGE_plasm_MGH78578.fa SA17_megahit_contigs.fa`
 
-**Copier les resultats du fichier report.txt pour l'assemblage megahit dans un tableur Calc.**
+Allez voir le fichier icarus.html
+
+**copiez collez le fichier report.tsv qui contient les infos importantes sur votre assemblage megahit**
 
 ### b. Quast sur l'assemblage publié
 
