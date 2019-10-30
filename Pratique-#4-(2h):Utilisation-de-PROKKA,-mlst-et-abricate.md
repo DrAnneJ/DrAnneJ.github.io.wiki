@@ -28,13 +28,32 @@ File > Open file manager
 
 uploader le fichier .gff généré par PROKKA
 
+Sinon allez dans '/home/anne/Desktop/RESULTS/PROKKA' 
+
 click droit: "show product" et "show gene name"
+
+"Go to" > Navigator permet de chercher par nom ou séquences
 
 ## 3. Déterminer le mlst sur les assemblages
 Les databases d'allèles ont été téléchargés au préalable ainsi que les profils avec leur correspondance en terme de ST 
 (en général le profil: 1 1 1 1 1 1 1 correspond à un ST1)
 
+Allez dans le folder où se trouve votre assemblage:
+
+`cd '/home/anne/Desktop/fastq_sub'`
+
+Sinon allez dans:
+
+cd '/home/anne/Desktop/Megahit_assemblies' 
+
 `mlst --scheme kpneumoniae nom_de_votre_assemblage.fa > mlst_nom_de_votre_souche.txt`
+
+`mlst --scheme kpneumoniae BJ-CH1_megahit_contigs.fa > mlst_BJ-CH1.txt`
+
+`mlst --scheme kpneumoniae KpS13_megahit_contigs.fa > mlst_KpS13.txt`
+
+`mlst --scheme kpneumoniae SA17_megahit_contigs.fa > mlst_SA17.txt`
+
 
 Quel est le ST de votre souche ? reportez le dans votre compte-rendu
 
@@ -47,6 +66,13 @@ Une des databases les plus utilisées est resFinder
 Challenges and opportunities for whole-genome sequencing–based surveillance of antibiotic resistance
 
 `abricate nom_de_votre_assemblage.fa > abricate_resfinder_nom_de_votre_souche.txt`
+
+`abricate BJ-CH1_megahit_contigs.fa > abricate_resfinder_BJ-CH1.txt`
+
+`abricate KpS13_megahit_contigs.fa > abricate_resfinder_KpS13.txt`
+
+`abricate SA17_megahit_contigs.fa > abricate_resfinder_SA17.txt`
+
 
 Rq: par défaut abricate cherche dans la database resfinder
 
@@ -85,6 +111,15 @@ PRODUCT | aminoglycoside O-phosphotransferase APH(3')-IIIa | Gene product (if av
 ## 5. Identifier les gènes de virulence sur les assemblages
 Une des databases les plus utilisées est VFDB
 
+[http://www.mgc.ac.cn/cgi-bin/VFs/genus.cgi?Genus=Klebsiella](http://www.mgc.ac.cn/cgi-bin/VFs/genus.cgi?Genus=Klebsiella)
+
 `abricate --db vfdb nom_de_votre_assemblage.fa > abricate_vfdb_nom_de_votre_souche.txt`
+
+`abricate --db vfdb BJ-CH1_megahit_contigs.fa > abricate_vfdb_BJ-CH1.txt`
+
+`abricate --db vfdb KpS13_megahit_contigs.fa > abricate_vfdb_KpS13.txt`
+
+`abricate --db vfdb SA17_megahit_contigs.fa > abricate_vfdb_SA17.txt`
+
 
 Quels sont les gènes de virulence de votre souche ? reportez le dans votre compte-rendu en interprétant (bibliographie)
