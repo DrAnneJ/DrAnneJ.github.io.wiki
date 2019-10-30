@@ -165,13 +165,23 @@ Open Dendroscope (icon on the desktop), go to File>Open and choose `core_vsMGH.a
 
 Open Dendroscope choose `core_vsNTUHK.aln_phyml_tree.txt`
 
+Ce fichier texte est en fait au format NEWICK. [https://en.wikipedia.org/wiki/Newick_format](https://en.wikipedia.org/wiki/Newick_format)
+
 Il y a de nombreuses options pour modifier l'aspect de l'arbre.
 
 **Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
+Nous avons recemment investigué une vraie épidemie à Salmonella Para-Typhi. Ouvrez le fichier tree_paratyphi_A.newick
+
+Choisissez "Draw as rectangular phylogram" au lieu de "cladogram"
+
+The main difference between cladogram and phylogenetic tree is that **cladogram is an evolutionary tree with branches with equal distance**, showing the relationship between a group of clades whereas **phylogram is an evolutionary tree showing an estimate of phylogeny where the distance of the each branch is proportional to the amount of inferred evolutionary change**.  
+
 Un des meilleurs outils de visualisation d'arbre est iTOL
 
 [https://itol.embl.de/upload.cgi](https://itol.embl.de/upload.cgi)
+
+Copiez collez le contenu du fichier Newick et jouez avec les options de iTOL
 
 --------------
 
