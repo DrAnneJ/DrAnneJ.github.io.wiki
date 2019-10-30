@@ -171,7 +171,7 @@ Il y a de nombreuses options pour modifier l'aspect de l'arbre.
 
 **Rq1: ces souches sont très éloignées les unes des autres on peut juste dire que NTUHK, KpS13 et SA17 sont plus proches entre elles qu'elles ne le sont de BJ-CH1 et MGH. En pratique si vous recherchez une épidémie les souches seront très proches (quelques SNPs et non des milliers comme ici). La phylogénie moléculaire est une discipline à part entière...**
 
-Nous avons recemment investigué une vraie épidemie à Salmonella Para-Typhi. Ouvrez le fichier tree_paratyphi_A.newick
+Nous avons récemment investigué une vraie épidémie à Salmonella Para-Typhi. Ouvrez le fichier tree_paratyphi_A.newick
 
 Choisissez "Draw as rectangular phylogram" au lieu de "cladogram"
 
@@ -189,24 +189,26 @@ Copiez collez le contenu du fichier Newick et jouez avec les options de iTOL
 
 Snippy a généré 2 fichiers de mapping que nous allons explorer (leur nom doit être identique et ils doivent être dans le même folder): **snps.bam** et **snps.bam.bai**
 
-**Ouvrir TABLET en cliquant sur l’icône (boule rouge)**
+**Ouvrir TABLET en tapant "tablet" puis "enter" dans le terminal**
 
 ### 1- fasta assembly file
 the .FASTA file for your reference genome sequence, it can be loaded by clicking on 
 "Open Assembly" from the Ribbon Bar
 
 The Primary assembly file refers to the main file containing your alignment data (.bam) 
+
+`/home/anne/Desktop/Tablet_files/BJ1vsMGH_snps.bam`
+
 The Reference/consensus file refers to reference data (.fasta)
 
-`/home/anne/Bureau/Tablet_files/BJ1vsMGH_snps.bam`
-`/home/anne/Bureau/Tablet_files/MGHref.fasta`
+`/home/anne/Desktop/Tablet_files/MGHref.fasta`
 
 ### 2- GFF3 file
 if you have the gene annotation file, it can be loaded 
 
-`/home/anne/Bureau/FASTQ_ref_Kp/MAGE_plasm_MGH78578.gff`
-
 Select Import Features from the Ribbon Bar to import a GFF3 formatted file containing additional feature information that you want to associated with an assembly.
+
+`/home/anne/Desktop/Tablet_files/MAGE_plasm_MGH78578.gff`
 
 Once a feature file has been loaded, the Features Browser tab will become active whenever a contig is selected that contains features.
 
@@ -214,11 +216,12 @@ Once a feature file has been loaded, the Features Browser tab will become active
 Faire un click droit au niveau de la fenêtre CIGAR -> select visible tracks -> décocher CIGAR et cocher CDS
 Read packing -> padded (paired end)
 
-Colour schemes -> choisir direction
+Dézoomez pour voir le mapping des reads sur la référence
 
-Right click on the main area and select "collapsed" and "view as pairs"
+Colour schemes -> choisir "Direction"
 
 This view allows you to understand how paired-reads work !!
+
 
 ### 4- Chercher des régions non couvertes
 
@@ -232,14 +235,22 @@ To obtain the sequence you can right click and select ‘Copy reference subseque
 ex: `KPN_01428`, `KPN_03404` (on peut aller directement au gène d'intérêt en allant sur le 2ème onglet)
 phage, pili
 
-Aller sur MAGE et explorer ces gènes en tapant le numero du gène dans VIEW puis enter
+Aller sur MAGE
 
-Exercice: trouvez un gène présent dans la référence qui est absent dans votre mapping et donner sa fonction probable
+[http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?O_id=897](http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?O_id=897)
+
+et explorer les gènes `KPN_01428`, `KPN_03404` en tapant le numero du gène dans VIEW puis enter
+
+Exercice: trouvez un autre gène présent dans la référence qui est absent dans votre mapping et donner sa fonction probable
 
 ### 5- Identify SNPs manually
 
 Passer à Colour shemes "nucleotides"
 Jouer sur le Zoom et sur Variants pour mieux les visualisezr
+
+Colour schemes -> choisir "Variants"
+
+Cherchez des vrais et des faux variants
 
 * Can you find any interesting SNPs? Which genes (if any) are they in? How reliable do they look? 
 (Hint – look at the number of reads mapping, their orientation - which strand they are on and how good the base- calls are).
