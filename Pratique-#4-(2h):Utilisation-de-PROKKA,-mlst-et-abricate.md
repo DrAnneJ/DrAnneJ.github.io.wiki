@@ -2,7 +2,11 @@
 
 Allez dans le folder où se trouve votre assemblage:
 
-`cd '/home/anne/Bureau/FASTQ_ref_Kp'`
+`cd '/home/anne/Desktop/fastq_sub'`
+
+Sinon allez dans:
+
+cd '/home/anne/Desktop/Megahit_assemblies' 
 
 **Annoter votre assemblage en modifiant comme il faut la commande suivante:**
 
