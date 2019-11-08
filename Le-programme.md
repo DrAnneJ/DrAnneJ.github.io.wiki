@@ -21,16 +21,15 @@
 ------
 **Matin**
 ------
-#### 5. Notions de bases sur le séquençage (Théorie 1h A. Bridier-Nahmias)
-
-#### 5. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie 1h A. Jamet)
-#### 6. Assemblage et mapping, comparaison basée sur les SNPs (Pratique #3 (2h))
+#### 6. Notions de bases sur le séquençage (Théorie 45 min A. Bridier-Nahmias)
+#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie 45 min A. Bridier-Nahmias)
+#### 8. Assemblage et mapping, comparaison basée sur les SNPs (Pratique #3 (1h30))
 
 ------
 **Après-midi**
 ------
-#### 7. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie 1h A. Jamet)
-#### 8. Utilisation de PROKKA, mlst et abricate (Pratique #4 (2h))
+#### 9. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie 1h A. Jamet)
+#### 10. Utilisation de PROKKA, mlst et abricate (Pratique #4 (2h))
 
 
 
