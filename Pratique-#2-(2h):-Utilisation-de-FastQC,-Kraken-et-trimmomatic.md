@@ -104,7 +104,7 @@ Nous allons vérifier les reads avec Kraken.
 
 **Copiez seulement la ligne correspondant à votre souche /!\\** puis "enter"
 
-`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_BJ-CH1.tsv fastq_sub/BJ-CH1_ERR562356_sub_1.fastq.gz`
+`kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_BJ-CH1.tsv BJ-CH1_ERR562356_sub_1.fastq.gz`
 
 `kraken2 --db /home/anne/minikraken2_v2_8GB_201904_UPDATE --quick --memory-mapping --report kraken-report_KpS13.tsv KpS13_ERR560502_sub_1.fastq.gz`
 
