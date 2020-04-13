@@ -27,9 +27,9 @@
 ------
 **Après-midi**
 ------
-#### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ Pratique #3 (1h30))
+#### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h30))
 #### 9. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie) (30min) A. Jamet)
-#### 10. Utilisation de PROKKA, mlst et abricate (AJ Pratique #4 (1h))
+#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h))
 
 
 
