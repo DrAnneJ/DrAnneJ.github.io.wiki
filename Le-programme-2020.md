@@ -23,15 +23,14 @@
 ------
 **Matin**
 ------
-#### 6. Notions de bases sur le séquençage (Théorie (1h30) A. Bridier-Nahmias)
-#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie (1h30) A. Bridier-Nahmias)
-
+#### 8. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie AJ (1h)) 10h à 11h
+#### 9. Assemblage et mapping (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h30)) 11h à 12h30
 ------
 **Après-midi**
 ------
-#### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h30))
-#### 9. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie) (30min) A. Jamet)
-#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h))
+
+#### 10. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie AJ (30min)) 13h30 à 14h
+#### 11. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h)) 14h à 15h
 
 
 
