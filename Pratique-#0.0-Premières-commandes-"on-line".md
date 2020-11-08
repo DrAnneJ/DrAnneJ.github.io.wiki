@@ -1,3 +1,6 @@
+
+
+
 # Ouvrez le terminal
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
 
