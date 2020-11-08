@@ -1,4 +1,4 @@
-
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/terminal.png)
 
 
 # Ouvrez le terminal
