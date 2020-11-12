@@ -6,6 +6,7 @@
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/commandes2.png)
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/conseil.png)
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/cahier.png)
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/5_Class_1_Unix_Cheat_Sheet_final_0.pdf)
 # Ouvrez le terminal
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
 
