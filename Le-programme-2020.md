@@ -22,6 +22,7 @@
 #### 4. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (AJ [Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%230-Premi%C3%A8res-commandes-2020) (1h)) 13h30 à 14h30
 #### 5. Exploration des databases de génomes bactériens et récupération de séquences publiques (AJ [Pratique #1](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%231-(1h):-Exploration-des-databases-de-g%C3%A9nomes-bact%C3%A9riens-et-r%C3%A9cup%C3%A9ration-de-s%C3%A9quences-publiques) (1h)) 14h30 à 15h30
 #### 6. Présentation du workflow (AJ Théorie 30min) 15h30 à 16h
+[PPT Worflow](https://github.com/DrAnneJ/Articles_upload/blob/master/3-WORKFLOWS_2020.pdf)
 #### 7. Utilisation de FastQC, Kraken et trimmomatic (AJ [Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic) (1h30)) 16h à 17h30
 
 ------
