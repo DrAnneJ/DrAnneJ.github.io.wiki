@@ -9,9 +9,12 @@
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/linux_cheatsheet.png)
 # Ouvrez le terminal
 exemples en ligne:
+
 [terminal1](https://cocalc.com/doc/terminal.html)
+
 [terminal2](https://www.masswerk.at/jsuix/index.html)
-[VM Ubuntu](https://www.onworks.net/runos/create-os.html?os=ubuntu-16.04.6-desktop-i386&home=init)
+
+man man[VM Ubuntu](https://www.onworks.net/runos/create-os.html?os=ubuntu-16.04.6-desktop-i386&home=init)
 
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
 
@@ -62,13 +65,6 @@ cela dépend des commandes, en général c'est l'option -h ou --help
 ## Les chemins absolus ou relatifs
 le chemin absolu c'est depuis la racine (/) et le chemin relatif depuis l'endroit où l'on se trouve quand on fait `pwd`
 
-## Se déplacer avec la commande cd ("change directory")
-
-`cd /chemin/vers/répertoire`
-
-le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
-
-Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
 ## La commande ls pour connaitre le contenu d'un répertoire
 
 `ls`
@@ -79,9 +75,32 @@ en général on utilise ls avec des options
 
 `ls --help`
 
+## Se déplacer avec la commande cd ("change directory")
+
+`cd /chemin/vers/répertoire`
+
+le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
+
+Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
+
 `cd /chemin/vers/répertoire`
 
 `ls -1aSh`
+
+-a, --all
+    do not ignore entries starting with . 
+
+-h, --human-readable
+    with -l, print sizes in human readable format (e.g., 1K 234M 2G) 
+
+-l
+    use a long listing format 
+
+-s, --size
+    print the allocated size of each file 
+
+-S
+    sort by file size 
 
 ## Concaténer des fichiers
 1. Allez sur le bureau
