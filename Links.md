@@ -2,10 +2,14 @@ And don’t forget, google is your friend!! Ask google before you induce a bioin
 ------
 ## Bioinformatics tools used in the TP
 
+#### On-line tools
+##### https://www.patricbrc.org/
+##### https://cge.cbs.dtu.dk/services/
+
 #### Install virtualbox on your personnal computer
 https://www.virtualbox.org/
-#### Download the virtual machine
-https://filesender.renater.fr/?s=download&token=81e5c05c-fe75-42f7-9e92-b833a9e469e0
+#### Download a virtual machine
+http://environmentalomics.org/bio-linux-download/
 
 #### Genoscope
 http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
