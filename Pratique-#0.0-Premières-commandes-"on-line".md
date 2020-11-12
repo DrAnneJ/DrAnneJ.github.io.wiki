@@ -75,23 +75,13 @@ en général on utilise ls avec des options
 
 `ls --help`
 
-## Se déplacer avec la commande cd ("change directory")
-
-`cd /chemin/vers/répertoire`
-
-le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
-
-Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
-
-`cd /chemin/vers/répertoire`
-
-`ls -1aSh`
+`ls -laSh`
 
 -a, --all
     do not ignore entries starting with . 
 
 -h, --human-readable
-    with -l, print sizes in human readable format (e.g., 1K 234M 2G) 
+    (with -l) print sizes in human readable format (e.g., 1K 234M 2G) 
 
 -l
     use a long listing format 
@@ -102,12 +92,38 @@ Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine
 -S
     sort by file size 
 
+## Se déplacer avec la commande cd ("change directory")
+
+`cd /chemin/vers/répertoire`
+
+le plus simple est de glisser-déposer votre folder (=directory=dossier=répertoire) dans le terminal
+
+Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine 
+
+`cd /chemin/vers/répertoire`
+
+`ls -laSh`
+
 ## Concaténer des fichiers
 1. Allez sur le bureau
 
 `cd '/home/anne/Desktop'`
 
-2. Crééz 3 fichiers text et un dossier
+La commande `echo` "répète ce que vous lui dite" si vous ne précisez rien cela "répète" dans le terminal
+
+Le signe `>` redirige vers où vous voulez (par exemple un fichier)
+
+La commande `cat` imprime le contenu d'un fichier si vous ne précisez rien cela "imprime" dans le terminal 
+
+**Faite un test en faisant: attention aux espaces et à la casse !!!!!**
+
+`echo 'bonjour'`
+
+`echo 'bonjour' > fichierbonjour.txt`
+
+`cat fichierbonjour.txt`
+
+2. Créez 3 fichiers text et un dossier
 
 `echo aaaaaaaaa > a.txt`
 
@@ -117,17 +133,31 @@ Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine
 
 `mkdir text`
 
+`ls`
+
 `ls text`
 
 3. Déplacez les fichiers dans le dossier puis placez vous dans le dossier
 
 `mv a.txt b.txt c.txt text`
 
+`ls`
+
 `ls text`
 
 `cd '/home/anne/Desktop/text'`
 
+`cd text`
+
+**Observez que le prompt change**
+
 `ls`
+
+Vous pouvez remonter d'un cran dans l'arborescence des fichiers en faisant:
+
+`cd ..`
+
+**Observez que le prompt change, vous pouvez vérifier où vous êtes avec `pwd`**
 
 4. Concaténez les fichiers a.txt et b.txt avec >
 
@@ -136,6 +166,18 @@ Avec `pwd` vous pouvez vérifier votre nouvelle localisation dans la racine
 5. Concaténez le fichier c.txt à la suite de ab.txt avec >>
 
 `cat ab.txt c.txt >> abc.txt`
+
+Vérifier ce que contient le fichier abc.txt
+
+`cat abc.txt`
+
+Vous pouvez éditer un fichier text avec l'outil `nano` (sortir de `nano` avec `Ctrl+x`)
+
+`nano abc.txt`
+
+Vérifier ce que contient le fichier modifié abc.txt
+
+`cat abc.txt`
 
 Intérêt en pratique: vous avez 500 fichiers ".fasta" de séquences dans un même dossier et vous les regroupez en 1 seul fichier "multifasta"
 
