@@ -8,14 +8,22 @@
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/cahier.png)
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/linux_cheatsheet.png)
 # Ouvrez le terminal
+exemples en ligne:
+[terminal1](https://cocalc.com/doc/terminal.html)
+[terminal2](https://www.masswerk.at/jsuix/index.html)
+[VM Ubuntu](https://www.onworks.net/runos/create-os.html?os=ubuntu-16.04.6-desktop-i386&home=init)
+
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
 
 **ATTENTION ctrl+c sans le shift arrête tous les processus en cours dans le terminal !**
+
+**Flèche vers le haut: rappel de la dernière commande / Tab: complétion de la ligne de commande si possible**
 
 ## Vérifiez quel shell vous utilisez par défaut
 `echo $SHELL`
 
 sh: "bourne shell"
+
 bash: "bourne again shell"
 
 ## Tapez votre première commande "pwd" puis faite "enter"
