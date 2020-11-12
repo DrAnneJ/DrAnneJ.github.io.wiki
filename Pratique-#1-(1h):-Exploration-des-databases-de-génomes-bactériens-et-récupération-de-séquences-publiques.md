@@ -40,6 +40,8 @@ Intérêts des génomes de référence:
 * utiliser la séquence des génomes de référence complètement séquencés
 * utiliser la séquence des génomes de référence incomplets ("drafts")
 
+[PPT DB](https://github.com/DrAnneJ/Articles_upload/blob/master/2-Cours_DB.pdf)
+
 ## 2.  Utilisation de la database NCBI
 **Presque tous les génomes séquencés sont disponibles sur cette database mais ils sont à la fois difficile à trouver (si on ne possède pas leur numéro d'accession exact) et difficile à télécharger**
 
