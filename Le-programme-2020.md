@@ -9,6 +9,7 @@
 ------
 #### 1. Introduction (AJ Théorie 30min) 10h à 10h30
 [Support_module.pdf](https://github.com/DrAnneJ/Articles_upload/blob/master/Support_module_Jamet_2018-09-24.pdf)
+
 [PPT Intro](https://github.com/DrAnneJ/Articles_upload/blob/master/1-Cours_INTRO_2020.pdf)
 #### 2. Notions de bases sur le séquençage (Théorie (1h30) A. Bridier-Nahmias) 10h30 à 12h
 [Cours univ Angers](http://biochimej.univ-angers.fr/Page2/COURS/9ModulGenFoncVeg/5MethEtudGenFonc/1MethodeSEQUENGAGE/1SEQUENGAGE.htm)
