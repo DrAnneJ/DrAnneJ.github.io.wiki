@@ -1,3 +1,4 @@
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/logo_workshop.jpg)
 ---------
 # Programme
 ---------
