@@ -12,11 +12,18 @@
 
 **ATTENTION ctrl+c sans le shift arrête tous les processus en cours dans le terminal !**
 
-## Vérifiez quel shell vous utilisez
+## Vérifiez quel shell vous utilisez par défaut
 `echo $SHELL`
+
+sh: "bourne shell"
+bash: "bourne again shell"
 
 ## Tapez votre première commande "pwd" puis faite "enter"
 `pwd`
+
+exemple:
+/home/user/DOSSIER 
+
 
 Maintenant essayez `Pwd`
 ## Tapez votre deuxième commande "man"
