@@ -48,7 +48,7 @@ Noter le nom de la souche et son MLST
 
 sélectionner les 2 fichiers fastq R1 et R2 correspondant à votre souche
 
-**Vous aller comparer les fichiers R1 et R2.**
+**Vous allez comparer les fichiers R1 et R2.**
 
 Examinez les différents graphiques et métriques qui sont générés. Dans quelle mesure sont-ils semblables ?
 Notez que le nombre de reads rapportés dans les deux fichiers est toujours identique. 
