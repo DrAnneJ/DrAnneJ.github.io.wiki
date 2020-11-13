@@ -1,4 +1,6 @@
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/terminal.png)
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/termlinux_chrome.png)
+https://github.com/DrAnneJ/Articles_upload/blob/master/termlinux_chrome2.png
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/unix.png)
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/dir_tree.png)
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/shell.png)
