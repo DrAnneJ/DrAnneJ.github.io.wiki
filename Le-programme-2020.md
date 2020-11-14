@@ -32,7 +32,7 @@
 ------
 #### 8. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie AJ (1h)) 10h à 11h
 [PPT Assembly-Mapping](https://github.com/DrAnneJ/Articles_upload/blob/master/Cours3_workshop_2020.pdf)
-#### 9. Assemblage et mapping (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h30)) 11h à 12h30
+#### 9. Assemblage et mapping (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs-2020) (1h30)) 11h à 12h30
 ------
 **Après-midi**
 ------
