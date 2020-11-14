@@ -45,18 +45,20 @@ Noter le nom de la souche et son MLST
 
 * Utilisation de fastqc sur Patric:
 
-![](https://github.com/DrAnneJ/Articles_upload/blob/master/Patric_fastqutils.png)
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/patric_QC_TRIM.png)
 
 `fastqc` [FastQC](https://www.patricbrc.org/app/FastqUtil)
 
 sélectionner les 2 fichiers fastq R1 et R2 correspondant à votre souche
 
-Vous allez
+Vous allez faire un **pipeline**
 1. Évaluez leur qualité (fichiers "bruts")
 2. Les nettoyer (Trim)
 3. Évaluez à nouveau leur qualité (fichiers "trimmed")
 
-**Vous allez comparer les fichiers R1 et R2.**
+**Vous allez comparer les fichiers R1 et R2 AVANT trimming.**
+
+**Regarder les fichiers .html générés par FastQC**
 
 Examinez les différents graphiques et métriques qui sont générés. Dans quelle mesure sont-ils semblables ?
 Notez que le nombre de reads rapportés dans les deux fichiers est toujours identique. 
@@ -106,8 +108,6 @@ To cut down on the amount of information in the final plot any sequences with mo
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
 
 ## 3. Analyser la qualité des reads "trimmed"
-
-![](https://github.com/DrAnneJ/Articles_upload/blob/master/patric_fastqc_trim.png)
 
 **Reporter les valeurs importantes pour la qualité de vos reads AVANT et APRES trimming dans votre cahier de manip.**
 
