@@ -20,7 +20,10 @@ Nous allons vérifier les reads avec Kraken.
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/Patric_taxonomy.png)
 [Kraken2 Patric](https://www.patricbrc.org/app/TaxonomicClassification)
 
-La sortie --report est délimitée par des tabulations, avec une ligne par taxon (le choix de l'extension .tsv au lieu de .txt permet au fichier d'être ouvert par défaut par libroffice calc). Les items, de gauche à droite, sont les suivants :
+Allez voir le resultat `report.txt`
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/Patric_krake_report.png)
+
+La sortie --report est délimitée par des tabulations, avec une ligne par taxon. Les items, de gauche à droite, sont les suivants :
 
 * Percentage of reads covered by the clade rooted at this taxon
 * Number of reads covered by the clade rooted at this taxon
@@ -47,6 +50,11 @@ Noter le nom de la souche et son MLST
 `fastqc` [FastQC](https://www.patricbrc.org/app/FastqUtil)
 
 sélectionner les 2 fichiers fastq R1 et R2 correspondant à votre souche
+
+Vous allez
+1. Évaluez leur qualité (fichiers "bruts")
+2. Les nettoyer (Trim)
+3. Évaluez à nouveau leur qualité (fichiers "trimmed")
 
 **Vous allez comparer les fichiers R1 et R2.**
 
@@ -97,8 +105,11 @@ To cut down on the amount of information in the final plot any sequences with mo
 ### h. Overrepresented Sequences
 A normal high-throughput library will contain a diverse set of sequences, with no individual sequence making up a tiny fraction of the whole. Finding that a single sequence is very overrepresented in the set either means that it is highly biologically significant, or indicates that the library is contaminated, or not as diverse as you expected.
 
+## 3. Analyser la qualité des reads "trimmed"
 
-**Reporter les valeurs importantes pour la qualité de vos reads dans votre cahier de manip.**
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/patric_fastqc_trim.png)
+
+**Reporter les valeurs importantes pour la qualité de vos reads AVANT et APRES trimming dans votre cahier de manip.**
 
 
 Remarque : **Généralement, lorsque vous soumettez des données brutes Illumina à NCBI ou EBI, vous soumettez des données non filtrées, alors ne supprimez pas vos fichiers fastq originaux !**
