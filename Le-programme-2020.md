@@ -39,7 +39,7 @@
 
 #### 10. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie AJ (30min)) 13h30 à 14h
 [PPT Annotation](https://github.com/DrAnneJ/Articles_upload/blob/master/Cours4_workshop_2020.pdf)
-#### 11. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):-Annotation-(RAST,-CARD,-VFDB,-MLST)-2020) (1h)) 14h à 15h
+#### 11. Annotation des génomes, résistance et virulence (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):-Annotation-(RAST,-CARD,-VFDB,-MLST)-2020) (1h)) 14h à 15h
 
 
 
