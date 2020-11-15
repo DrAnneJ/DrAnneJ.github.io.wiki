@@ -34,6 +34,8 @@ credit image: Werner Ruppitsch
 Aller sur le site:
 [CGE MLST 2.0](https://cge.cbs.dtu.dk/services/MLST/)
 
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/cge_mlst.png)
+
 **Renseigner correctement l'espèce et le type de data (fastq ou contigs)**
 
 Quel est le ST de votre souche ? reportez le dans votre compte-rendu
@@ -44,6 +46,8 @@ Les databases les plus utilisées sont resFinder et CARD
 Vous pouvez utiliser le site CGE ou Patric
 
 [CGE ResFinder](https://cge.cbs.dtu.dk/services/ResFinder/)
+
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/cge_resfinder.png)
 
 ![](https://github.com/DrAnneJ/Articles_upload/blob/master/Patric_card_mapping.png)
 
