@@ -66,7 +66,7 @@ Quels sont les gènes de résistance de votre souche ? reportez le dans votre co
 ## 5. Identifier les gènes de virulence
 Une des databases les plus utilisées est VFDB
 
-[http://www.mgc.ac.cn/cgi-bin/VFs/genus.cgi?Genus=Klebsiella](http://www.mgc.ac.cn/cgi-bin/VFs/genus.cgi?Genus=Klebsiella)
+[VFDB site](http://www.mgc.ac.cn/cgi-bin/VFs/v5/main.cgi)
 
 
 
