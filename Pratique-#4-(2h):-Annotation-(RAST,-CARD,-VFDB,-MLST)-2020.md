@@ -68,7 +68,7 @@ Une des databases les plus utilisées est VFDB
 
 [VFDB site](http://www.mgc.ac.cn/cgi-bin/VFs/v5/main.cgi)
 
-
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/patric_vfdb.png)
 
 
 Quels sont les gènes de virulence de votre souche ? reportez le dans votre compte-rendu en interprétant (bibliographie)
