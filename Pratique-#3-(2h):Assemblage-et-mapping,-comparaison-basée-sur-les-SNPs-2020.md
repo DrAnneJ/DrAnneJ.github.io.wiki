@@ -27,6 +27,7 @@ QUAST: QUality ASsessment Tool for Genome Assemblies
 
 ### a. L'identification des SNPs ("SNPs Calling")
 
+![](https://github.com/DrAnneJ/Articles_upload/blob/master/Patric_snp.png)
 
 **Les différents types de variants sont:**
 
@@ -38,19 +39,15 @@ ins  | Insertion | ATT => AGTT
 del  | Deletion | ACGG => ACG
 complex | Combination of snp/mnp | ATTC => GTTA
 
+Allez voir `all.var.html`
 
 * on peut aussi chercher les snps sur des contigs, dans ce cas on ne peut pas évaluer leur qualité -> à votre avis pourquoi ?
 
 
 --------------
 
-## 4. Utiliser TABLET pour visualiser un mapping
-
-Exercice: trouvez un SNP de qualité et reporter sa position et le gène dans lequel il se trouve
-
 * Identify errors: Note that sequencing errors in Illumina data are quite common. We rely on depth of sequencing to average out these errors. This is why people often mention that a minimum median coverage of 20-30x across the genome is required for accurate SNP-calling with Illumina data.
 
-Exercice: trouvez un faux SNP (erreur de séquençage) et reporter sa position et le gène dans lequel il se trouve
 
 **Recap: SNP/Indel identification**
 
@@ -60,7 +57,7 @@ Exercice: trouvez un faux SNP (erreur de séquençage) et reporter sa position e
 
 3. Genuine SNPs/Indels should be supported by a good (i.e. 20-30x)
 
-depth of coverage (at least 90% concordant)
+4. depth of coverage (at least 90% concordant)
 
 5. Very important mutations (i.e. ones relied upon in a paper) should be
 confirmed via PCR/Sanger sequencing.
