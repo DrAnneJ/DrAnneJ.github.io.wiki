@@ -12,6 +12,8 @@
 # Ouvrez le terminal
 exemples en ligne:
 
+A tester++++ [https://sandbox.bio/tutorials?id=terminal-basics&step=1](https://sandbox.bio/tutorials?id=terminal-basics&step=1)
+
 [terminal1](https://cocalc.com/doc/terminal.html)
 
 [terminal2](https://www.masswerk.at/jsuix/index.html)
