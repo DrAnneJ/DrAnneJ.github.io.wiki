@@ -6,8 +6,8 @@
 ------
 **Matin**
 ------
-#### 1. Introduction (AJ Théorie 30min) et Notions de bases sur les fichiers de séquences (ABN Théorie 1h)
-#### 2. Notions de bases sur l'utilisation de la ligne de commande et des outils bioinformatiques (ABN [Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%230-Premi%C3%A8res-commandes) (1h30))
+#### 1. Introduction (AJ Théorie 30min)
+#### 2. Notions de bases sur l'utilisation de la ligne de commande, les fichiers de séquences et le séquençage (ABN [Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%230-Premi%C3%A8res-commandes) (2h))
 
 ------
 **Après-midi**
