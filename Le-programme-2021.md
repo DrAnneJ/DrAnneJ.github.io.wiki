@@ -9,7 +9,7 @@
 #### 1. Introduction (AJ Théorie 30min)
 [Support_module.pdf](https://github.com/DrAnneJ/Articles_upload/blob/master/Support_module_Jamet_2018-09-24.pdf)
 
-[PPT Intro](https://github.com/DrAnneJ/Articles_upload/blob/master/1-Cours_INTRO_2020.pdf)
+[PPT Intro](https://github.com/DrAnneJ/Articles_upload/blob/master/1-Cours_INTRO_2021.pdf)
 
 #### 2. Notions de bases sur l'utilisation de la ligne de commande, les fichiers de séquences et le séquençage (ABN [Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%230-Premi%C3%A8res-commandes) (2h))
 
