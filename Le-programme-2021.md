@@ -13,27 +13,23 @@
 
 #### 2. Notions de bases sur l'utilisation de la ligne de commande, les fichiers de séquences et le séquençage (ABN [Théorie-Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/%23Th%C3%A9orie-Pratique-Premi%C3%A8res-commandes-2021) (2h))
 
+#### 3. Exploration des databases de génomes bactériens et récupération de séquences publiques (AJ [Pratique #1](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%231-(1h):-Exploration-des-databases-de-g%C3%A9nomes-bact%C3%A9riens-et-r%C3%A9cup%C3%A9ration-de-s%C3%A9quences-publiques) (30min))
+
 ------
 **Après-midi**
 ------
-#### 3. Exploration des databases de génomes bactériens et récupération de séquences publiques (AJ [Pratique #1](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%231-(1h):-Exploration-des-databases-de-g%C3%A9nomes-bact%C3%A9riens-et-r%C3%A9cup%C3%A9ration-de-s%C3%A9quences-publiques) (1h))
 #### 4. Présentation du workflow (AJ Théorie 30min)
-#### 5. Utilisation de FastQC, Kraken et trimmomatic (AJ [Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic) (2h))
+#### 5. Utilisation de FastQC, Kraken et trimmomatic (AJ [Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic) (1h))
+#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie (1h) AJ)
+#### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h))
 
 ------
 ## J2
 ------
 **Matin**
 ------
-#### 6. Notions de bases sur le séquençage (Théorie (1h30) A. Bridier-Nahmias)
-#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie (1h30) A. Bridier-Nahmias)
-
-------
-**Après-midi**
-------
-#### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h30))
 #### 9. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie) (30min) A. Jamet)
-#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h))
+#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h30))
 
 
 
