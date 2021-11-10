@@ -29,7 +29,11 @@
 **Matin**
 ------
 #### 9. Notions de bases sur l'analyse des génomes (annotation, MLST, gènes de résistance et de virulence) (Théorie) (30min) A. Jamet)
-#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h30))
+#### 10. Utilisation de PROKKA, mlst et abricate (AJ [Pratique #4](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):Utilisation-de-PROKKA,-mlst-et-abricate) (1h))
+#### 11. Utilisation d'outils en ligne: [PATRIC](https://www.patricbrc.org/) [GALAXY](https://usegalaxy.org/) [CGE](https://www.genomicepidemiology.org/services/)
 
+[Assembler en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs-2020)
+
+[Annotation en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%234-(2h):-Annotation-(RAST,-CARD,-VFDB,-MLST)-2020)
 
 
