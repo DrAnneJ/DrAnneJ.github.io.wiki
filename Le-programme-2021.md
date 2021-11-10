@@ -11,7 +11,7 @@
 
 [PPT Intro](https://github.com/DrAnneJ/Articles_upload/blob/master/1-Cours_INTRO_2021.pdf)
 
-#### 2. Notions de bases sur l'utilisation de la ligne de commande, les fichiers de séquences et le séquençage (ABN [Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%230-Premi%C3%A8res-commandes) (2h))
+#### 2. Notions de bases sur l'utilisation de la ligne de commande, les fichiers de séquences et le séquençage (ABN [Théorie-Pratique #0](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/%23Th%C3%A9orie-Pratique-Premi%C3%A8res-commandes-2021) (2h))
 
 ------
 **Après-midi**
