@@ -105,7 +105,7 @@ Allez dans "File" puis "Open file manager", permettez la recherche dans "All fil
 
 a. Aller sur (faite un clic droit et ouvrez une nouvelle fenêtre):
 
-[www.genoscope.cns.fr/agc/microscope/home/index.php](www.genoscope.cns.fr/agc/microscope/home/index.php)
+[https://mage.genoscope.cns.fr/microscope/mage/viewer.php](https://mage.genoscope.cns.fr/microscope/mage/viewer.php)
 
 b. choisir la souche de Kp que l'on veut télécharger dans la "loupe"
 
