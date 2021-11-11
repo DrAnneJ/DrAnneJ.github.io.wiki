@@ -19,6 +19,8 @@
 **Après-midi**
 ------
 #### 4. Présentation du workflow (AJ Théorie 30min)
+
+[PPT WORKFLOW](https://github.com/DrAnneJ/Articles_upload/blob/master/3-WORKFLOWS.pdf)
 #### 5. Utilisation de FastQC, Kraken et trimmomatic (AJ [Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic) (1h))
 #### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie (1h) AJ)
 #### 8. Assemblage et mapping, comparaison basée sur les SNPs (AJ [Pratique #3](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%233-(2h):Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs) (1h))
