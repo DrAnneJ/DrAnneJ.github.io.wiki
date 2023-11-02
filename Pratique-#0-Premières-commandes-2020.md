@@ -12,13 +12,15 @@
 # Ouvrez le terminal
 exemples en ligne:
 
-A tester++++ [https://sandbox.bio/tutorials?id=terminal-basics&step=1](https://sandbox.bio/tutorials?id=terminal-basics&step=1)
+A tester++++ 
+
+[Sandbox.bio](https://sandbox.bio/tutorials?id=terminal-basics&step=1)
 
 [terminal1](https://cocalc.com/doc/terminal.html)
 
 [terminal2](https://www.masswerk.at/jsuix/index.html)
 
-man man[VM Ubuntu](https://www.onworks.net/runos/create-os.html?os=ubuntu-16.04.6-desktop-i386&home=init)
+[VM Ubuntu](https://www.onworks.net/runos/create-os.html?os=ubuntu-16.04.6-desktop-i386&home=init)
 
 **Pour copier/coller dans le terminal faire ctrl+shift+c/ctrl+shift+v**
 
