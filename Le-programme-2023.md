@@ -23,15 +23,19 @@
 ------
 
 
-#### 4. Exploration des databases de génomes bactériens et récupération de séquences publiques ([Pratique #1](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%231-(1h):-Exploration-des-databases-de-g%C3%A9nomes-bact%C3%A9riens-et-r%C3%A9cup%C3%A9ration-de-s%C3%A9quences-publiques))
+#### 4. Exploration des databases de génomes bactériens et récupération de séquences publiques 
+
+([Pratique #1](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%231-(1h):-Exploration-des-databases-de-g%C3%A9nomes-bact%C3%A9riens-et-r%C3%A9cup%C3%A9ration-de-s%C3%A9quences-publiques))
 
 #### 5. Présentation du workflow
 
-[PPT WORKFLOW](https://github.com/DrAnneJ/Articles_upload/blob/master/3-WORKFLOWS.pdf)
+([PPT WORKFLOW](https://github.com/DrAnneJ/Articles_upload/blob/master/3-WORKFLOWS.pdf))
 
-#### 6. Utilisation de FastQC, Kraken et trimmomatic ([Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic))
+#### 6. Utilisation de FastQC, Kraken et trimmomatic 
 
-#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (Théorie)
+([Pratique #2](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/Pratique-%232-(2h):-Utilisation-de-FastQC,-Kraken-et-trimmomatic))
+
+#### 7. Notions de bases sur l'analyse des génomes (assemblage, mapping, comparaison de souches) (théorie)
 
 [PPT Analyse 1](https://github.com/DrAnneJ/Articles_upload/blob/master/Cours3_workshop_2020.pdf)
 
