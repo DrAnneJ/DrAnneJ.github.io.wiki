@@ -63,7 +63,7 @@
 
 [FastQC et Kraken en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/PATRIC%E2%80%901-Utilisation-de-FastQC-et-Kraken)
 
-[FastQC et mapping en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/PATRIC%E2%80%902-Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs)
+[Assemblage et mapping en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/PATRIC%E2%80%902-Assemblage-et-mapping,-comparaison-bas%C3%A9e-sur-les-SNPs)
 
 [Annotation en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/PATRIC%E2%80%903-Annotation-(RAST,-CARD,-VFDB,-MLST))
 
