@@ -3,8 +3,13 @@ And don’t forget, google is your friend!! Ask google before you induce a bioin
 ## Bioinformatics tools used in the TP
 
 #### On-line tools
-##### https://www.patricbrc.org/
-##### https://cge.cbs.dtu.dk/services/
+https://github.com/
+https://www.ncbi.nlm.nih.gov/
+https://www.bv-brc.org/
+https://www.genomicepidemiology.org/
+https://mage.genoscope.cns.fr/
+https://usegalaxy.eu/
+
 
 #### Install virtualbox on your personnal computer
 https://www.virtualbox.org/
@@ -12,7 +17,7 @@ https://www.virtualbox.org/
 http://environmentalomics.org/bio-linux-download/
 
 #### Genoscope
-http://www.genoscope.cns.fr/agc/microscope/mage/viewer.php?
+https://mage.genoscope.cns.fr/
 #### fastqc
 https://www.bioinformatics.babraham.ac.uk/projects/fastqc/
 
