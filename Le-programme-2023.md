@@ -53,7 +53,13 @@
 **Après-midi**
 ------
 
-#### 10. Utilisation d'outils en ligne: [PATRIC](https://www.bv-brc.org/) [GALAXY](https://usegalaxy.eu/) [CGE](https://www.genomicepidemiology.org/services/)
+#### 10. Utilisation d'outils en ligne: 
+
+[PATRIC](https://www.bv-brc.org/) 
+
+[GALAXY](https://usegalaxy.eu/) 
+
+[CGE](https://www.genomicepidemiology.org/services/)
 
 [FastQC et Kraken en ligne](https://github.com/DrAnneJ/DrAnneJ.github.io/wiki/PATRIC%E2%80%901-Utilisation-de-FastQC-et-Kraken)
 
