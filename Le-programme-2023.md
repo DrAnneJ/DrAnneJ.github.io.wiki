@@ -1,3 +1,9 @@
+Remarques pour année prochaine:
+firefox version trop vieille empeche navigation sur certains sites
+possibilité d'aller sur tous les sites avec la machine l'utes (codes d'accès donnés le jour j)
+dans les fichiers pour partie online: ajouter les assemblages et un fastq de metagenomique
+
+
 ---------
 # Programme
 ---------
