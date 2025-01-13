@@ -1,9 +1,3 @@
-Remarques pour année prochaine:
-firefox version trop vieille empeche navigation sur certains sites
-possibilité d'aller sur tous les sites avec la machine l'utes (codes d'accès donnés le jour j)
-dans les fichiers pour partie online: ajouter les assemblages (mis dans https://github.com/DrAnneJ/Articles_upload/tree/master et un fastq de metagenomique cf wetransfer https://we.tl/t-DolHJAEw3W)
-
-
 ---------
 # Programme
 ---------
