@@ -61,7 +61,7 @@
 **Après-midi**
 ------
 
-#### 10. Utilisation d'outils en ligne: 
+#### 10. Il est possible d'utiliser des outils en ligne: 
 
 [PATRIC](https://www.bv-brc.org/) 
 
